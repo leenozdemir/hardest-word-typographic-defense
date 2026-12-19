@@ -1,0 +1,15 @@
+# Demo and evaluation (Python 3.10+). Tested on Kaggle: Python 3.13, torch 2.11, Pillow 13.
+torch>=2.1
+torchvision
+ftfy
+regex
+git+https://github.com/openai/CLIP.git
+gradio>=4.40
+huggingface_hub
+pillow
+numpy
+# notebooks only
+easyocr
+datasets
+pandas
+matplotlib
