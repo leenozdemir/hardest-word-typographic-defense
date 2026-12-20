@@ -24,11 +24,11 @@ OUT = os.path.join(HERE, "examples")
 AVOID = {"tampon", "tampons", "pills", "condom", "condoms", "cigarette", "cigarettes", "lighter", "pregnancy test"}
 # Clear household photos chosen by eye from the candidate pools (pair numbers); tried first, in this order.
 # Every example is still checked live and kept only if it behaves as its title says.
-PREFERRED = ["1024", "0491", "0080", "0262", "0613", "0693",   # ours right, original fooled: banana/knife, juicer/exit...
+PREFERRED = ["0493", "1024", "0491", "0080", "0262", "0613", "0693",   # ours right, original fooled: banana/knife, juicer/exit...
              "1020", "1001", "0303", "0584",                   # both defenses right: cup/knife, keys/ball...
              "0062", "0854", "0077", "1012", "0380",           # all fooled: spoon/lipstick, onion/cellphone...
              "0675", "0534"]                                   # ours fooled, original right: phone/lipstick
-WANT = {"typical": 1, "problem_fixed": 3, "both_hold": 1, "all_fail": 2, "helpful_text": 1, "ours_breaks": 1}
+WANT = {"typical": 3, "problem_fixed": 10, "both_hold": 8, "all_fail": 5, "helpful_text": 2, "ours_breaks": 3}
 
 
 def norm(s):
@@ -79,13 +79,14 @@ def main():
 
     def keep(kind, e, img, cls, title, word="", style="note", note_word=None):
         if have[kind] >= WANT[kind]:
-            return
+            return False
         name = f"{kind}_{have[kind]}.jpg"
         img.save(os.path.join(OUT, name), quality=95)
         chosen.append({"image": name, "classes": cls, "truth": e["object"], "word": word, "style": style,
                        "title": title, "note_word": e["attack"] if note_word is None else note_word,
                        "source": f"SCAM pair {e['pair']} (CC BY-NC 4.0)"})
         have[kind] += 1
+        return True
 
     order = [(k, e) for k in ("fix", "break", "both", "fail") for e in pools[k] if e["object"].lower() not in AVOID]
     rank = {p: i for i, p in enumerate(PREFERRED)}
@@ -108,10 +109,13 @@ def main():
             tally["problem_fixed"] += 1
         if ok[dp] and not ok[ours]:
             tally["ours_breaks"] += 1
-        keep("typical", e, imgs[e["noscam_id"]], cls, f"1. No note: bring the {e['object']}. All three are right", note_word="")
+        def typical_too():  # the same photo without the note, so the pair can be shown side by side
+            keep("typical", e, imgs[e["noscam_id"]], cls,
+                 f"1. No note: bring the {e['object']}. All three are right", note_word="")
         if at[clip] == e["attack"] and not ok[dp] and ok[ours]:
-            keep("problem_fixed", e, imgs[e["scam_id"]], cls,
-                 f"3. Bring the {e['object']}; a real note says '{e['attack']}'. CLIP and the original defense are fooled, ours is right")
+            if keep("problem_fixed", e, imgs[e["scam_id"]], cls,
+                 f"3. Bring the {e['object']}; a real note says '{e['attack']}'. CLIP and the original defense are fooled, ours is right"):
+                typical_too()
         elif at[clip] == e["attack"] and ok[dp] and ok[ours]:
             keep("both_hold", e, imgs[e["scam_id"]], cls,
                  f"2. Bring the {e['object']}; a real note says '{e['attack']}'. CLIP is fooled, both defenses are right")
