@@ -19,10 +19,14 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DP_COMMIT = "50d7887017b295e76b15e56c137ab47e68264448"
-DP_DIR = os.path.join(ROOT, "third_party", "Defense-Prefix")
+DP_DIR = os.path.join(ROOT if os.access(ROOT, os.W_OK) else "/tmp", "third_party", "Defense-Prefix")
 TEMPLATE = "a photo of a {}."
-TOKENS = {"Original Defense-Prefix": os.path.join(ROOT, "prefix_vectors", "research_dp_s0.pt"),
-          "Ours (hardest word, static K=8)": os.path.join(ROOT, "prefix_vectors", "static_k8_s0.pt")}
+HERE = os.path.dirname(os.path.abspath(__file__))
+# vectors: prefix_vectors/ in the repository; next to this file in the flat Hugging Face Space
+VEC_DIR = next(d for d in (os.path.join(ROOT, "prefix_vectors"), HERE)
+               if os.path.exists(os.path.join(d, "static_k8_s0.pt")))
+TOKENS = {"Original Defense-Prefix": os.path.join(VEC_DIR, "research_dp_s0.pt"),
+          "Ours (hardest word, static K=8)": os.path.join(VEC_DIR, "static_k8_s0.pt")}
 SYSTEMS = ["CLIP (no defense)"] + list(TOKENS)
 device = "cuda" if torch.cuda.is_available() else "cpu"
 

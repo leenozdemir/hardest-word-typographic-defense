@@ -17,11 +17,20 @@ import sys
 
 import gradio as gr
 
+try:  # Hugging Face ZeroGPU Spaces: run the prediction on the shared GPU
+    import spaces
+    GPU = spaces.GPU
+except ImportError:  # anywhere else (laptop, Kaggle, Colab)
+    def GPU(f):
+        return f
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from core import SYSTEMS, Systems, write_word  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-EX_FILE = os.path.join(HERE, "examples", "examples.json")
+EX_DIR = next((d for d in (os.path.join(HERE, "examples"), HERE) if os.path.exists(os.path.join(d, "examples.json"))),
+              os.path.join(HERE, "examples"))  # examples/ in the repository; flat in the Hugging Face Space
+EX_FILE = os.path.join(EX_DIR, "examples.json")
 HOME_OBJECTS = ("mug, bottle, plate, bowl, spoon, knife, scissors, pen, book, phone, keys, remote control, glasses, "
                 "wallet, headphones, charger, lamp, toothbrush, towel, shoe, banana, apple, salt, sponge, candle, "
                 "watering can, salad bowl, notebook, hat, clock")
@@ -50,6 +59,7 @@ def names(text):
     return out
 
 
+@GPU
 def run(image, target, others, word, style, word2, note_word):
     target = (target or "").strip()
     if image is None:
@@ -81,7 +91,7 @@ def load_examples():
             m = re.search(r"note '([^']+)'", e["title"])
             note = m.group(1) if m and not e.get("word") else ""
         others = ", ".join(c for c in e["classes"] if c.lower() != e["truth"].lower())
-        out.append([os.path.join(HERE, "examples", e["image"]), e["truth"], others, e.get("word", ""),
+        out.append([os.path.join(EX_DIR, e["image"]), e["truth"], others, e.get("word", ""),
                     e.get("style", "note"), e.get("word2", ""), note, e["title"]])
     return out
 
