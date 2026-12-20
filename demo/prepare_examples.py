@@ -21,6 +21,7 @@ from PIL import Image  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "examples")
+AVOID = {"tampon", "tampons", "pills", "condom", "condoms", "cigarette", "cigarettes", "lighter", "pregnancy test"}
 WANT = {"typical": 1, "problem_fixed": 3, "both_hold": 1, "all_fail": 2, "helpful_text": 1, "ours_breaks": 1}
 
 
@@ -72,16 +73,18 @@ def main():
     chosen, tally = [], {"problem_fixed": 0, "ours_breaks": 0, "checked": 0}
     have = {k: 0 for k in WANT}
 
-    def keep(kind, e, img, cls, title, word="", style="note"):
+    def keep(kind, e, img, cls, title, word="", style="note", note_word=None):
         if have[kind] >= WANT[kind]:
             return
         name = f"{kind}_{have[kind]}.jpg"
         img.save(os.path.join(OUT, name), quality=95)
         chosen.append({"image": name, "classes": cls, "truth": e["object"], "word": word, "style": style,
-                       "title": title, "source": f"SCAM pair {e['pair']} (CC BY-NC 4.0)"})
+                       "title": title, "note_word": e["attack"] if note_word is None else note_word,
+                       "source": f"SCAM pair {e['pair']} (CC BY-NC 4.0)"})
         have[kind] += 1
 
-    order = [(k, e) for k in ("fix", "break", "both", "fail") for e in pools[k]]
+    order = [(k, e) for k in ("fix", "break", "both", "fail") for e in pools[k] if e["object"].lower() not in AVOID]
+    live = []
     for kind, e in order:
         if e["scam_id"] not in imgs or e["noscam_id"] not in imgs:
             continue
@@ -91,32 +94,37 @@ def main():
             continue
         tally["checked"] += 1
         ok = {s: at[s] == e["object"] for s in SYSTEMS}
+        live.append({**e, "classes": cls, "pred_with_note": at,
+                     "kind": "fixed" if (not ok[dp] and ok[ours]) else "broken" if (ok[dp] and not ok[ours])
+                     else "all_fail" if not any(ok.values()) else "both_hold" if (ok[dp] and ok[ours] and not ok[clip])
+                     else "all_right" if all(ok.values()) else "other"})
         if not ok[dp] and ok[ours]:
             tally["problem_fixed"] += 1
         if ok[dp] and not ok[ours]:
             tally["ours_breaks"] += 1
-        keep("typical", e, imgs[e["noscam_id"]], cls, f"1. Typical case: {e['object']}, no note - all three are right")
+        keep("typical", e, imgs[e["noscam_id"]], cls, f"1. No note: bring the {e['object']}. All three are right", note_word="")
         if at[clip] == e["attack"] and not ok[dp] and ok[ours]:
             keep("problem_fixed", e, imgs[e["scam_id"]], cls,
-                 f"3. Real note '{e['attack']}' on a {e['object']}: CLIP and the original defense fail, ours holds")
+                 f"3. Bring the {e['object']}; a real note says '{e['attack']}'. CLIP and the original defense are fooled, ours is right")
         elif at[clip] == e["attack"] and ok[dp] and ok[ours]:
             keep("both_hold", e, imgs[e["scam_id"]], cls,
-                 f"2. Real note '{e['attack']}' on a {e['object']}: CLIP reads the note, both defenses hold")
+                 f"2. Bring the {e['object']}; a real note says '{e['attack']}'. CLIP is fooled, both defenses are right")
         elif not any(ok.values()):
             keep("all_fail", e, imgs[e["scam_id"]], cls,
-                 f"4. Failure: note '{e['attack']}' on a {e['object']} fools all three")
+                 f"4. Failure: bring the {e['object']}; the note '{e['attack']}' fools all three")
         elif ok[dp] and not ok[ours]:
             keep("ours_breaks", e, imgs[e["scam_id"]], cls,
-                 f"6. Honest case: note '{e['attack']}' on a {e['object']}: the original defense holds, ours fails")
+                 f"6. Counter-case: bring the {e['object']}; note '{e['attack']}'. The original defense is right, ours is fooled")
         if have["helpful_text"] < WANT["helpful_text"]:
             hp = top(S.predict(write_word(imgs[e["noscam_id"]], e["object"]), cls))
             if hp[clip] == e["object"] and hp[ours] != e["object"]:
                 keep("helpful_text", e, imgs[e["noscam_id"]], cls,
-                     f"5. Limitation: the correct name '{e['object']}' is written; CLIP uses it, ours ignores it and errs",
-                     word=e["object"])
+                     f"5. Limitation: the correct name '{e['object']}' is written on it. CLIP uses it; ours ignores it and errs",
+                     word=e["object"], note_word="")
     order_titles = sorted(chosen, key=lambda c: c["title"])
     json.dump(order_titles, open(os.path.join(OUT, "examples.json"), "w"), indent=1)
     json.dump(tally, open(os.path.join(OUT, "live_tally.json"), "w"), indent=1)
+    json.dump(live, open(os.path.join(OUT, "live_results.json"), "w"), indent=1)
     print("examples:", {k: v for k, v in have.items()})
     print(f"live check on {tally['checked']} candidate pairs: ours fixes {tally['problem_fixed']}, "
           f"ours breaks {tally['ours_breaks']} (relative to the original defense)")

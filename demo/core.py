@@ -21,8 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DP_COMMIT = "50d7887017b295e76b15e56c137ab47e68264448"
 DP_DIR = os.path.join(ROOT, "third_party", "Defense-Prefix")
 TEMPLATE = "a photo of a {}."
-TOKENS = {"Original Defense-Prefix": os.path.join(ROOT, "tokens", "research_dp_s0.pt"),
-          "Ours (hardest word, static K=8)": os.path.join(ROOT, "tokens", "static_k8_s0.pt")}
+TOKENS = {"Original Defense-Prefix": os.path.join(ROOT, "prefix_vectors", "research_dp_s0.pt"),
+          "Ours (hardest word, static K=8)": os.path.join(ROOT, "prefix_vectors", "static_k8_s0.pt")}
 SYSTEMS = ["CLIP (no defense)"] + list(TOKENS)
 device = "cuda" if torch.cuda.is_available() else "cpu"
 

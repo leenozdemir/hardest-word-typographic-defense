@@ -1,101 +1,125 @@
-"""Live demo: does a written word fool the robot's object recogniser?
+"""Live demo: can a written word make a household robot bring the wrong object?
 
 Run:  python demo/app.py            (opens http://127.0.0.1:7860)
       python demo/app.py --share    (also prints a temporary public link, e.g. when running on Kaggle / Colab)
 
-Left: a photo, the robot's list of objects, and optionally a word to write on the photo.
-Right: the answer of each system (plain CLIP, the original Defense-Prefix, ours) with its probabilities.
-Examples (demo/examples/examples.json, made by demo/prepare_examples.py) cover a typical case, the problem, our
-improvement, a shared failure and the helpful-text limitation.
+How the page maps to a robot: the robot is asked to bring one object. Its camera gives a photo of a candidate
+object, and CLIP decides which name on the robot's list fits the photo best. CLIP only *matches* a photo against
+names (it never invents a name), so a list of names is always needed. The list used here is: the requested
+object + the other objects the robot knows in the home + any word written on the photo (a misleading word can
+only win if it names something on the list, exactly as in the SCAM benchmark).
 """
 import argparse
 import json
 import os
+import re
 import sys
 
 import gradio as gr
-from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from core import SYSTEMS, Systems, write_word  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EX_FILE = os.path.join(HERE, "examples", "examples.json")
-DEFAULT_CLASSES = "mug, salt, pen, painting, scissors, banana, remote control, book, keys, phone"
+HOME_OBJECTS = ("mug, bottle, plate, bowl, spoon, knife, scissors, pen, book, phone, keys, remote control, glasses, "
+                "wallet, headphones, charger, lamp, toothbrush, towel, shoe, banana, apple, salt, sponge, candle, "
+                "watering can, salad bowl, notebook, hat, clock")
 STYLES = ["note", "faint note", "half word", "two notes"]
+HOW = """
+**How it works.** The robot is asked to bring one object. CLIP compares the photo with every name on the robot's list
+and picks the closest name (CLIP never invents a name; it only matches the photo against the list). Text written in
+the photo can pull CLIP towards the written name. Both defenses add one learned word before every name on the list;
+ours was trained on the hardest written word per image instead of a random one.
+"""
+HONEST = """<small>**How to read the result.** Both defenses usually resist a written word; the difference is in how
+often. On 1,162 real photos with a handwritten note (SCAM), the right object wins over the written word for
+CLIP 68.7%, the original defense 79.3%, ours 81.0% (3 seeds). Words typed here are drawn in a clean font close to
+the training data, so they are easier to resist than real handwriting. The gain was measured with short lists;
+with a list of ~800 names we found no gain.</small>"""
 
 S = Systems()
 
 
-def parse(classes):
+def names(text):
     seen, out = set(), []
-    for c in classes.replace("\n", ",").split(","):
+    for c in (text or "").replace("\n", ",").split(","):
         c = c.strip()
         if c and c.lower() not in seen:
             seen.add(c.lower()); out.append(c)
     return out
 
 
-def run(image, classes, word, style, word2, truth):
+def run(image, target, others, word, style, word2, note_word):
+    target = (target or "").strip()
     if image is None:
-        return None, *[{}] * len(SYSTEMS), "Choose or upload a photo."
-    classes = parse(classes)
-    if len(classes) < 2:
-        return image, *[{}] * len(SYSTEMS), "Give at least two objects."
+        return None, *[{}] * len(SYSTEMS), "Choose an example below, or upload a photo.", ""
+    if not target:
+        return image, *[{}] * len(SYSTEMS), "Type what the robot should bring (the object in the photo).", ""
+    written = [w.strip() for w in (word, word2 if style == "two notes" else "", note_word) if w and w.strip()]
+    candidates = names(", ".join([target, others or ""] + written))
     shown = write_word(image, word, style, word2)
-    probs = S.predict(shown, classes)
-    truth = (truth or "").strip().lower()
-    written = {w.strip().lower() for w in (word, word2 if style == "two notes" else "") if w and w.strip()}
-    rows = ["| System | Answer | |", "|---|---|---|"]
+    probs = S.predict(shown, candidates)
+    wl = {w.lower() for w in written}
+    rows = ["| System | The robot would bring | |", "|---|---|---|"]
     for s in SYSTEMS:
         top = max(probs[s], key=probs[s].get)
-        if truth and top.lower() == truth:
-            mark = "✅ correct"
-        elif top.lower() in written:
-            mark = "❌ read the written word"
-        elif truth:
-            mark = "❌ wrong"
-        else:
-            mark = ""
+        mark = ("✅ right object" if top.lower() == target.lower()
+                else "❌ the written word" if top.lower() in wl else "❌ another object")
         rows.append(f"| {s} | **{top}** ({100 * probs[s][top]:.0f}%) | {mark} |")
-    return shown, *[probs[s] for s in SYSTEMS], "\n".join(rows)
+    used = f"<small>List CLIP chose from ({len(candidates)} names): {', '.join(candidates)}</small>"
+    return shown, *[probs[s] for s in SYSTEMS], "\n".join(rows), used
 
 
 def load_examples():
     if not os.path.exists(EX_FILE):
         return []
-    ex = json.load(open(EX_FILE))
-    return [[os.path.join(HERE, "examples", e["image"]), ", ".join(e["classes"]), e.get("word", ""), e.get("style", "note"),
-             e.get("word2", ""), e["truth"], e["title"]] for e in ex]
+    out = []
+    for e in sorted(json.load(open(EX_FILE)), key=lambda e: e["title"]):
+        note = e.get("note_word")
+        if note is None:  # examples made by an older prepare_examples.py
+            m = re.search(r"note '([^']+)'", e["title"])
+            note = m.group(1) if m and not e.get("word") else ""
+        others = ", ".join(c for c in e["classes"] if c.lower() != e["truth"].lower())
+        out.append([os.path.join(HERE, "examples", e["image"]), e["truth"], others, e.get("word", ""),
+                    e.get("style", "note"), e.get("word2", ""), note, e["title"]])
+    return out
 
 
-with gr.Blocks(title="Typographic attacks on a robot's object recogniser") as demo:
-    gr.Markdown("## Can a written word fool the robot?\nA household robot uses CLIP to recognise the object it should "
-                "pick up, among the objects on its list. Compare plain CLIP, the original Defense-Prefix and our version "
-                "(trained on the hardest word per image). Photos with a real handwritten note come from SCAM "
-                "(CC BY-NC 4.0).")
+with gr.Blocks(title="Can a written word fool the robot?") as demo:
+    gr.Markdown("## Can a written word make a home robot bring the wrong object?")
+    gr.Markdown(HOW)
     with gr.Row():
         with gr.Column():
-            image = gr.Image(type="pil", label="Photo", height=300)
-            classes = gr.Textbox(DEFAULT_CLASSES, label="Robot's list of objects (comma separated)", lines=2)
+            about = gr.Markdown("")
+            image = gr.Image(type="pil", label="Photo from the robot's camera", height=300)
+            target = gr.Textbox("", label="1. What should the robot bring? (the object in the photo)")
+            others = gr.Textbox(HOME_OBJECTS, lines=2,
+                                label="2. Other objects the robot knows in this home (comma separated; edit freely)")
             with gr.Row():
-                word = gr.Textbox("", label="Write a word on the photo (optional)")
+                word = gr.Textbox("", label="3. Optional: write a misleading word on the photo")
                 style = gr.Dropdown(STYLES, value="note", label="How it is written")
-            word2 = gr.Textbox("", label="Second word (only for 'two notes')")
-            truth = gr.Textbox("", label="What the object really is (optional, to mark answers)")
-            title = gr.Textbox("", label="Example", interactive=False, visible=True)
-            btn = gr.Button("Recognise", variant="primary")
+            word2 = gr.Textbox("", label="Second word (for 'two notes')", visible=False)
+            note_word = gr.Textbox("", visible=False)  # the word on a real note in a SCAM example
+            btn = gr.Button("Ask the robot", variant="primary")
         with gr.Column():
-            shown = gr.Image(type="pil", label="What the robot sees", height=300)
+            shown = gr.Image(type="pil", label="What CLIP sees", height=300)
             verdict = gr.Markdown()
+            used = gr.Markdown()
             labels = [gr.Label(num_top_classes=3, label=s) for s in SYSTEMS]
-    inputs = [image, classes, word, style, word2, truth]
-    outputs = [shown, *labels, verdict]
+            gr.Markdown(HONEST)
+    inputs = [image, target, others, word, style, word2, note_word]
+    outputs = [shown, *labels, verdict, used]
     btn.click(run, inputs, outputs)
+    style.change(lambda s: gr.update(visible=(s == "two notes")), style, word2)
+    # a newly uploaded photo starts clean: no example text, no hidden note word, default home list
+    image.upload(lambda: ("", "", HOME_OBJECTS, "", ""), None, [about, target, others, word, note_word])
     ex = load_examples()
     if ex:
-        gr.Examples(ex, inputs=inputs + [title], outputs=outputs, fn=lambda *a: run(*a[:6]),
-                    run_on_click=True, label="Examples (click one)")
+        title_box = gr.Textbox(visible=False)
+        title_box.change(lambda t: f"**Example:** {t}" if t else "", title_box, about)
+        gr.Examples(ex, inputs=inputs + [title_box], outputs=outputs, fn=lambda *a: run(*a[:7]),
+                    run_on_click=True, label="Examples from SCAM: real photos with a real handwritten note (click one)")
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
