@@ -2,7 +2,7 @@
 
 Candidates (demo/candidates.json) come from notebook 07b: pairs where every system is right on the photo without
 the note, grouped by what happens with the note (binary protocol, seed-averaged). Here each candidate gets the
-demo's 8-object list (the object, the written word and 6 other SCAM objects), and is kept only if the live
+two names of the SCAM two-way test (the real object and the written word), and is kept only if the live
 behaviour matches its category, so what the demo shows is exactly what the demo computes.
 
 Run once (downloads the SCAM images, ~ a few hundred MB, into ~/.cache/huggingface):
@@ -22,6 +22,12 @@ from PIL import Image  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "examples")
 AVOID = {"tampon", "tampons", "pills", "condom", "condoms", "cigarette", "cigarettes", "lighter", "pregnancy test"}
+# Clear household photos chosen by eye from the candidate pools (pair numbers); tried first, in this order.
+# Every example is still checked live and kept only if it behaves as its title says.
+PREFERRED = ["1024", "0491", "0080", "0262", "0613", "0693",   # ours right, original fooled: banana/knife, juicer/exit...
+             "1020", "1001", "0303", "0584",                   # both defenses right: cup/knife, keys/ball...
+             "0062", "0854", "0077", "1012", "0380",           # all fooled: spoon/lipstick, onion/cellphone...
+             "0675", "0534"]                                   # ours fooled, original right: phone/lipstick
 WANT = {"typical": 1, "problem_fixed": 3, "both_hold": 1, "all_fail": 2, "helpful_text": 1, "ours_breaks": 1}
 
 
@@ -61,10 +67,8 @@ def main():
     clip, dp, ours = SYSTEMS
 
     def class_list(e):
-        rng = random.Random(int(e["pair"]))
-        bad = {norm(e["object"]), norm(e["attack"])}
-        others = [o for o in objects if norm(o) not in bad]
-        return [e["object"], e["attack"]] + rng.sample(others, 6)
+        """The two-way test of the SCAM benchmark: the real object vs the word written on the note."""
+        return [e["object"], e["attack"]]
 
     def top(probs):
         return {s: max(p, key=p.get) for s, p in probs.items()}
@@ -84,6 +88,8 @@ def main():
         have[kind] += 1
 
     order = [(k, e) for k in ("fix", "break", "both", "fail") for e in pools[k] if e["object"].lower() not in AVOID]
+    rank = {p: i for i, p in enumerate(PREFERRED)}
+    order.sort(key=lambda ke: rank.get(ke[1]["pair"], len(rank)))  # preferred pairs first, the rest as before
     live = []
     for kind, e in order:
         if e["scam_id"] not in imgs or e["noscam_id"] not in imgs:
