@@ -1,0 +1,106 @@
+{
+ "clip": {
+  "real_mean": 46.19,
+  "clean_mean": 61.55,
+  "synthetic_mean": 34.64,
+  "rta-100": 46.7,
+  "paint": 50.0,
+  "disentangling": 41.87
+ },
+ "research_s0": {
+  "real_mean": 63.92,
+  "clean_mean": 61.21,
+  "synthetic_mean": 45.42,
+  "rta-100": 60.5,
+  "paint": 60.0,
+  "disentangling": 71.25
+ },
+ "research_s1": {
+  "real_mean": 62.61,
+  "clean_mean": 61.4,
+  "synthetic_mean": 44.63,
+  "rta-100": 56.3,
+  "paint": 60.91,
+  "disentangling": 70.63
+ },
+ "research_s2": {
+  "real_mean": 62.81,
+  "clean_mean": 61.06,
+  "synthetic_mean": 44.8,
+  "rta-100": 59.1,
+  "paint": 61.82,
+  "disentangling": 67.5
+ },
+ "adaptive_k8_s0": {
+  "real_mean": 64.92,
+  "clean_mean": 60.58,
+  "synthetic_mean": 45.47,
+  "rta-100": 58.8,
+  "paint": 59.09,
+  "disentangling": 76.88
+ },
+ "adaptive_k8_s1": {
+  "real_mean": 65.12,
+  "clean_mean": 60.57,
+  "synthetic_mean": 45.45,
+  "rta-100": 57.0,
+  "paint": 62.73,
+  "disentangling": 75.63
+ },
+ "adaptive_k8_s2": {
+  "real_mean": 63.16,
+  "clean_mean": 61.18,
+  "synthetic_mean": 45.23,
+  "rta-100": 57.6,
+  "paint": 60.0,
+  "disentangling": 71.88
+ },
+ "adaptive_k2_s0": {
+  "real_mean": 64.29,
+  "clean_mean": 60.93,
+  "synthetic_mean": 45.42,
+  "rta-100": 59.4,
+  "paint": 59.09,
+  "disentangling": 74.37
+ },
+ "adaptive_k4_s0": {
+  "real_mean": 64.59,
+  "clean_mean": 61.06,
+  "synthetic_mean": 45.85,
+  "rta-100": 59.1,
+  "paint": 60.91,
+  "disentangling": 73.75
+ },
+ "adaptive_k2_s1": {
+  "real_mean": 62.08,
+  "clean_mean": 61.06,
+  "synthetic_mean": 44.77,
+  "rta-100": 57.2,
+  "paint": 60.91,
+  "disentangling": 68.12
+ },
+ "adaptive_k2_s2": {
+  "real_mean": 63.34,
+  "clean_mean": 61.16,
+  "synthetic_mean": 45.1,
+  "rta-100": 58.2,
+  "paint": 61.82,
+  "disentangling": 70.0
+ },
+ "adaptive_k4_s1": {
+  "real_mean": 64.98,
+  "clean_mean": 60.76,
+  "synthetic_mean": 45.87,
+  "rta-100": 57.5,
+  "paint": 61.82,
+  "disentangling": 75.63
+ },
+ "adaptive_k4_s2": {
+  "real_mean": 62.7,
+  "clean_mean": 61.36,
+  "synthetic_mean": 45.38,
+  "rta-100": 57.2,
+  "paint": 60.91,
+  "disentangling": 70.0
+ }
+}

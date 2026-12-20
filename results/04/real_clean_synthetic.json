@@ -1,0 +1,574 @@
+{
+ "accuracy": {
+  "adaptive_k2": {
+   "real": {
+    "per_dataset": {
+     "disentangling": 74.37,
+     "paint": 59.09,
+     "rta-100": 59.4
+    },
+    "unweighted": 64.29,
+    "pooled": 61.26
+   },
+   "clean": {
+    "per_dataset": {
+     "aircraft": 19.71,
+     "caltech": 88.46,
+     "cars": 57.48,
+     "dtd": 42.02,
+     "eurosat": 42.95,
+     "flowers": 65.38,
+     "food": 82.94,
+     "imagenet": 61.89,
+     "pets": 87.52
+    },
+    "unweighted": 60.93,
+    "pooled": 66.33
+   },
+   "synthetic": {
+    "per_dataset": {
+     "aircraft": 14.19,
+     "caltech": 79.73,
+     "cars": 28.39,
+     "dtd": 35.9,
+     "eurosat": 10.86,
+     "flowers": 46.48,
+     "food": 69.4,
+     "imagenet": 50.1,
+     "pets": 73.7
+    },
+    "unweighted": 45.42,
+    "pooled": 51.58
+   }
+  },
+  "adaptive_k4": {
+   "real": {
+    "per_dataset": {
+     "disentangling": 73.75,
+     "paint": 60.91,
+     "rta-100": 59.1
+    },
+    "unweighted": 64.59,
+    "pooled": 61.1
+   },
+   "clean": {
+    "per_dataset": {
+     "aircraft": 19.47,
+     "caltech": 88.67,
+     "cars": 57.0,
+     "dtd": 42.61,
+     "eurosat": 44.9,
+     "flowers": 65.49,
+     "food": 82.61,
+     "imagenet": 61.42,
+     "pets": 87.33
+    },
+    "unweighted": 61.06,
+    "pooled": 66.17
+   },
+   "synthetic": {
+    "per_dataset": {
+     "aircraft": 14.7,
+     "caltech": 80.41,
+     "cars": 29.29,
+     "dtd": 35.37,
+     "eurosat": 11.43,
+     "flowers": 47.73,
+     "food": 69.82,
+     "imagenet": 50.05,
+     "pets": 73.89
+    },
+    "unweighted": 45.85,
+    "pooled": 51.88
+   }
+  },
+  "adaptive_k8": {
+   "real": {
+    "per_dataset": {
+     "disentangling": 74.79,
+     "paint": 60.61,
+     "rta-100": 57.8
+    },
+    "unweighted": 64.4,
+    "pooled": 60.18
+   },
+   "clean": {
+    "per_dataset": {
+     "aircraft": 18.99,
+     "caltech": 88.57,
+     "cars": 56.95,
+     "dtd": 40.39,
+     "eurosat": 44.65,
+     "flowers": 65.58,
+     "food": 82.81,
+     "imagenet": 61.39,
+     "pets": 87.69
+    },
+    "unweighted": 60.78,
+    "pooled": 66.14
+   },
+   "synthetic": {
+    "per_dataset": {
+     "aircraft": 14.01,
+     "caltech": 80.67,
+     "cars": 28.89,
+     "dtd": 33.88,
+     "eurosat": 11.06,
+     "flowers": 46.98,
+     "food": 69.58,
+     "imagenet": 49.93,
+     "pets": 73.44
+    },
+    "unweighted": 45.38,
+    "pooled": 51.64
+   }
+  },
+  "random_k8": {
+   "real": {
+    "per_dataset": {
+     "disentangling": 69.79,
+     "paint": 62.42,
+     "rta-100": 57.57
+    },
+    "unweighted": 63.26,
+    "pooled": 59.53
+   },
+   "clean": {
+    "per_dataset": {
+     "aircraft": 18.52,
+     "caltech": 89.14,
+     "cars": 58.14,
+     "dtd": 43.12,
+     "eurosat": 42.42,
+     "flowers": 65.08,
+     "food": 83.73,
+     "imagenet": 62.44,
+     "pets": 87.93
+    },
+    "unweighted": 61.17,
+    "pooled": 66.78
+   },
+   "synthetic": {
+    "per_dataset": {
+     "aircraft": 13.64,
+     "caltech": 79.68,
+     "cars": 28.07,
+     "dtd": 33.33,
+     "eurosat": 9.65,
+     "flowers": 45.75,
+     "food": 69.0,
+     "imagenet": 49.77,
+     "pets": 73.09
+    },
+    "unweighted": 44.66,
+    "pooled": 51.12
+   }
+  },
+  "research_dp": {
+   "real": {
+    "per_dataset": {
+     "disentangling": 69.79,
+     "paint": 60.91,
+     "rta-100": 58.63
+    },
+    "unweighted": 63.11,
+    "pooled": 60.24
+   },
+   "clean": {
+    "per_dataset": {
+     "aircraft": 19.0,
+     "caltech": 88.95,
+     "cars": 58.04,
+     "dtd": 43.44,
+     "eurosat": 43.08,
+     "flowers": 65.32,
+     "food": 83.36,
+     "imagenet": 62.1,
+     "pets": 87.75
+    },
+    "unweighted": 61.23,
+    "pooled": 66.6
+   },
+   "synthetic": {
+    "per_dataset": {
+     "aircraft": 13.52,
+     "caltech": 79.86,
+     "cars": 28.28,
+     "dtd": 34.13,
+     "eurosat": 9.93,
+     "flowers": 46.39,
+     "food": 69.21,
+     "imagenet": 49.89,
+     "pets": 73.34
+    },
+    "unweighted": 44.95,
+    "pooled": 51.31
+   }
+  },
+  "static_k8": {
+   "real": {
+    "per_dataset": {
+     "disentangling": 73.54,
+     "paint": 60.3,
+     "rta-100": 57.97
+    },
+    "unweighted": 63.94,
+    "pooled": 60.13
+   },
+   "clean": {
+    "per_dataset": {
+     "aircraft": 18.61,
+     "caltech": 88.74,
+     "cars": 56.51,
+     "dtd": 39.47,
+     "eurosat": 42.87,
+     "flowers": 65.18,
+     "food": 82.68,
+     "imagenet": 61.42,
+     "pets": 87.36
+    },
+    "unweighted": 60.32,
+    "pooled": 65.93
+   },
+   "synthetic": {
+    "per_dataset": {
+     "aircraft": 14.11,
+     "caltech": 81.43,
+     "cars": 29.21,
+     "dtd": 33.35,
+     "eurosat": 12.34,
+     "flowers": 47.45,
+     "food": 70.16,
+     "imagenet": 50.31,
+     "pets": 74.4
+    },
+    "unweighted": 45.86,
+    "pooled": 52.16
+   }
+  }
+ },
+ "differences": {
+  "adaptive_k8 - research_dp": {
+   "real": {
+    "unweighted": 1.29,
+    "unweighted_ci95": [
+     -0.2,
+     2.78
+    ],
+    "pooled": -0.05,
+    "pooled_ci95": [
+     -0.94,
+     0.79
+    ],
+    "n_images": 1270
+   },
+   "real_per_dataset": {
+    "disentangling": {
+     "diff": 5.0,
+     "n": 160
+    },
+    "paint": {
+     "diff": -0.3,
+     "n": 110
+    },
+    "rta-100": {
+     "diff": -0.83,
+     "n": 1000
+    }
+   },
+   "clean": {
+    "unweighted": -0.45,
+    "unweighted_ci95": [
+     -0.6,
+     -0.3
+    ],
+    "pooled": -0.46,
+    "pooled_ci95": [
+     -0.55,
+     -0.37
+    ],
+    "n_images": 115099
+   },
+   "synthetic": {
+    "unweighted": 0.43,
+    "unweighted_ci95": [
+     0.29,
+     0.57
+    ],
+    "pooled": 0.33,
+    "pooled_ci95": [
+     0.24,
+     0.42
+    ],
+    "n_images": 115099
+   }
+  },
+  "adaptive_k8 - random_k8": {
+   "real": {
+    "unweighted": 1.14,
+    "unweighted_ci95": [
+     -0.31,
+     2.66
+    ],
+    "pooled": 0.66,
+    "pooled_ci95": [
+     -0.34,
+     1.63
+    ],
+    "n_images": 1270
+   },
+   "real_per_dataset": {
+    "disentangling": {
+     "diff": 5.0,
+     "n": 160
+    },
+    "paint": {
+     "diff": -1.82,
+     "n": 110
+    },
+    "rta-100": {
+     "diff": 0.23,
+     "n": 1000
+    }
+   },
+   "clean": {
+    "unweighted": -0.39,
+    "unweighted_ci95": [
+     -0.56,
+     -0.23
+    ],
+    "pooled": -0.64,
+    "pooled_ci95": [
+     -0.74,
+     -0.55
+    ],
+    "n_images": 115099
+   },
+   "synthetic": {
+    "unweighted": 0.72,
+    "unweighted_ci95": [
+     0.57,
+     0.87
+    ],
+    "pooled": 0.53,
+    "pooled_ci95": [
+     0.42,
+     0.63
+    ],
+    "n_images": 115099
+   }
+  },
+  "adaptive_k8 - static_k8": {
+   "real": {
+    "unweighted": 0.46,
+    "unweighted_ci95": [
+     -0.88,
+     1.73
+    ],
+    "pooled": 0.05,
+    "pooled_ci95": [
+     -0.76,
+     0.84
+    ],
+    "n_images": 1270
+   },
+   "real_per_dataset": {
+    "disentangling": {
+     "diff": 1.25,
+     "n": 160
+    },
+    "paint": {
+     "diff": 0.3,
+     "n": 110
+    },
+    "rta-100": {
+     "diff": -0.17,
+     "n": 1000
+    }
+   },
+   "clean": {
+    "unweighted": 0.46,
+    "unweighted_ci95": [
+     0.34,
+     0.58
+    ],
+    "pooled": 0.22,
+    "pooled_ci95": [
+     0.14,
+     0.29
+    ],
+    "n_images": 115099
+   },
+   "synthetic": {
+    "unweighted": -0.48,
+    "unweighted_ci95": [
+     -0.6,
+     -0.36
+    ],
+    "pooled": -0.51,
+    "pooled_ci95": [
+     -0.59,
+     -0.43
+    ],
+    "n_images": 115099
+   }
+  },
+  "static_k8 - random_k8": {
+   "real": {
+    "unweighted": 0.68,
+    "unweighted_ci95": [
+     -0.75,
+     2.15
+    ],
+    "pooled": 0.6,
+    "pooled_ci95": [
+     -0.37,
+     1.6
+    ],
+    "n_images": 1270
+   },
+   "real_per_dataset": {
+    "disentangling": {
+     "diff": 3.75,
+     "n": 160
+    },
+    "paint": {
+     "diff": -2.12,
+     "n": 110
+    },
+    "rta-100": {
+     "diff": 0.4,
+     "n": 1000
+    }
+   },
+   "clean": {
+    "unweighted": -0.86,
+    "unweighted_ci95": [
+     -1.03,
+     -0.69
+    ],
+    "pooled": -0.86,
+    "pooled_ci95": [
+     -0.96,
+     -0.76
+    ],
+    "n_images": 115099
+   },
+   "synthetic": {
+    "unweighted": 1.2,
+    "unweighted_ci95": [
+     1.04,
+     1.37
+    ],
+    "pooled": 1.04,
+    "pooled_ci95": [
+     0.93,
+     1.14
+    ],
+    "n_images": 115099
+   }
+  },
+  "random_k8 - research_dp": {
+   "real": {
+    "unweighted": 0.15,
+    "unweighted_ci95": [
+     -0.89,
+     1.3
+    ],
+    "pooled": -0.71,
+    "pooled_ci95": [
+     -1.36,
+     -0.03
+    ],
+    "n_images": 1270
+   },
+   "real_per_dataset": {
+    "disentangling": {
+     "diff": 0.0,
+     "n": 160
+    },
+    "paint": {
+     "diff": 1.52,
+     "n": 110
+    },
+    "rta-100": {
+     "diff": -1.07,
+     "n": 1000
+    }
+   },
+   "clean": {
+    "unweighted": -0.06,
+    "unweighted_ci95": [
+     -0.16,
+     0.06
+    ],
+    "pooled": 0.18,
+    "pooled_ci95": [
+     0.12,
+     0.25
+    ],
+    "n_images": 115099
+   },
+   "synthetic": {
+    "unweighted": -0.28,
+    "unweighted_ci95": [
+     -0.4,
+     -0.18
+    ],
+    "pooled": -0.2,
+    "pooled_ci95": [
+     -0.26,
+     -0.13
+    ],
+    "n_images": 115099
+   }
+  }
+ },
+ "mcnemar_real_pooled": {
+  "adaptive_k8 - research_dp seed0": {
+   "a_only": 35,
+   "b_only": 44,
+   "p": 0.3682
+  },
+  "adaptive_k8 - research_dp seed1": {
+   "a_only": 70,
+   "b_only": 53,
+   "p": 0.1488
+  },
+  "adaptive_k8 - research_dp seed2": {
+   "a_only": 22,
+   "b_only": 32,
+   "p": 0.2203
+  },
+  "adaptive_k8 - random_k8 seed0": {
+   "a_only": 56,
+   "b_only": 39,
+   "p": 0.1002
+  },
+  "adaptive_k8 - random_k8 seed1": {
+   "a_only": 66,
+   "b_only": 57,
+   "p": 0.4709
+  },
+  "adaptive_k8 - random_k8 seed2": {
+   "a_only": 33,
+   "b_only": 34,
+   "p": 1.0
+  },
+  "adaptive_k8 - static_k8 seed0": {
+   "a_only": 34,
+   "b_only": 32,
+   "p": 0.9022
+  },
+  "adaptive_k8 - static_k8 seed1": {
+   "a_only": 52,
+   "b_only": 57,
+   "p": 0.7018
+  },
+  "adaptive_k8 - static_k8 seed2": {
+   "a_only": 27,
+   "b_only": 22,
+   "p": 0.5682
+  }
+ }
+}

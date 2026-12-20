@@ -1,0 +1,11 @@
+{
+ "device": "cuda",
+ "ocr_per_image": {
+  "p50_ms": 95.76,
+  "p95_ms": 138.94,
+  "mean_ms": 103.06,
+  "n": 100
+ },
+ "peak_gpu_mem_mb": 282.5,
+ "peak_cpu_rss_mb": 1614.9
+}

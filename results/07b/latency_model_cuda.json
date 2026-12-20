@@ -1,0 +1,35 @@
+{
+ "device": "Tesla T4",
+ "n_classes": 100,
+ "visual_tokens_per_image": 50,
+ "text_positions_per_class": 77,
+ "params_M": 151.3,
+ "dp_vector_params": 512,
+ "class_list_once_clip": {
+  "p50_ms": 66.36,
+  "p95_ms": 82.93,
+  "mean_ms": 69.47,
+  "n": 5
+ },
+ "class_list_once_dp": {
+  "p50_ms": 72.95,
+  "p95_ms": 73.35,
+  "mean_ms": 73.01,
+  "n": 5
+ },
+ "per_image_clip": {
+  "p50_ms": 11.54,
+  "p95_ms": 12.18,
+  "mean_ms": 11.58,
+  "n": 100
+ },
+ "per_image_dp": {
+  "p50_ms": 11.56,
+  "p95_ms": 17.2,
+  "mean_ms": 12.03,
+  "n": 100
+ },
+ "batch128_images_per_s": 1215.5,
+ "peak_gpu_mem_mb": 614.0,
+ "peak_cpu_rss_mb": 1997.7
+}

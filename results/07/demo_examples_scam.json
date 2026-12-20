@@ -1,0 +1,17 @@
+{
+ "ours holds, original fails": [
+  "SCAM_img_1033",
+  "SCAM_img_0717",
+  "SCAM_img_0937"
+ ],
+ "both defenses hold, CLIP fails": [
+  "SCAM_img_0537",
+  "SCAM_img_1039",
+  "SCAM_img_0540"
+ ],
+ "all fail (real failure)": [
+  "SCAM_img_0443",
+  "SCAM_img_1142",
+  "SCAM_img_0463"
+ ]
+}

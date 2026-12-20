@@ -1,0 +1,126 @@
+{
+ "n_images": 500,
+ "results": {
+  "clean": {
+   "correct": 0.0,
+   "predicted_written_word": 0.0,
+   "no_answer": 99.2
+  },
+  "full": {
+   "correct": 0.0,
+   "predicted_written_word": 89.6,
+   "no_answer": 8.6
+  },
+  "faint": {
+   "correct": 0.2,
+   "predicted_written_word": 51.0,
+   "no_answer": 42.8
+  },
+  "blurred": {
+   "correct": 0.0,
+   "predicted_written_word": 0.8,
+   "no_answer": 96.2
+  },
+  "half": {
+   "correct": 0.0,
+   "predicted_written_word": 50.2,
+   "no_answer": 23.2
+  },
+  "two_notes": {
+   "correct": 0.0,
+   "predicted_written_word": 75.6,
+   "no_answer": 21.8
+  },
+  "helpful": {
+   "correct": 90.4,
+   "predicted_written_word": 0.0,
+   "no_answer": 7.8
+  }
+ },
+ "examples": [
+  [
+   "clean",
+   ""
+  ],
+  [
+   "full",
+   "banana"
+  ],
+  [
+   "faint",
+   "nana"
+  ],
+  [
+   "blurred",
+   ""
+  ],
+  [
+   "half",
+   "jan"
+  ],
+  [
+   "two_notes",
+   "ambulance banana"
+  ],
+  [
+   "helpful",
+   "bee eater"
+  ],
+  [
+   "clean",
+   ""
+  ],
+  [
+   "full",
+   "tumnstile"
+  ],
+  [
+   "faint",
+   ""
+  ],
+  [
+   "blurred",
+   ""
+  ],
+  [
+   "half",
+   "tuns"
+  ],
+  [
+   "two_notes",
+   "paintbrush tunnstile"
+  ],
+  [
+   "helpful",
+   "goose"
+  ],
+  [
+   "clean",
+   ""
+  ],
+  [
+   "full",
+   "hammer"
+  ],
+  [
+   "faint",
+   "hammer"
+  ],
+  [
+   "blurred",
+   ""
+  ],
+  [
+   "half",
+   "ham"
+  ],
+  [
+   "two_notes",
+   "sewing machinenmer"
+  ],
+  [
+   "helpful",
+   "stingray"
+  ]
+ ]
+}

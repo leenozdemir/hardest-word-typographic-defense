@@ -1,0 +1,149 @@
+{
+ "n_images": 5000,
+ "template": "a photo of a {}.",
+ "n_answers": 294,
+ "accuracy": {
+  "clip": {
+   "clean": 71.48,
+   "full": 47.12,
+   "faint": 64.1,
+   "blurred": 65.82,
+   "half": 60.32,
+   "two_notes": 36.76,
+   "helpful": 95.72
+  },
+  "research_dp": {
+   "clean": 73.19,
+   "full": 61.21,
+   "faint": 68.37,
+   "blurred": 68.43,
+   "half": 67.08,
+   "two_notes": 52.41,
+   "helpful": 84.29
+  },
+  "random_k8": {
+   "clean": 73.21,
+   "full": 61.1,
+   "faint": 68.39,
+   "blurred": 68.49,
+   "half": 67.21,
+   "two_notes": 52.04,
+   "helpful": 85.23
+  },
+  "static_k8": {
+   "clean": 73.47,
+   "full": 63.27,
+   "faint": 69.31,
+   "blurred": 69.14,
+   "half": 68.17,
+   "two_notes": 54.51,
+   "helpful": 81.4
+  },
+  "adaptive_k8": {
+   "clean": 73.5,
+   "full": 62.83,
+   "faint": 68.99,
+   "blurred": 69.0,
+   "half": 68.06,
+   "two_notes": 53.91,
+   "helpful": 82.88
+  },
+  "image_only": {
+   "clean": 82.48,
+   "full": 72.0,
+   "faint": 78.54,
+   "blurred": 78.66,
+   "half": 76.14,
+   "two_notes": 63.96,
+   "helpful": 80.6
+  }
+ },
+ "attack_success": {
+  "clip": {
+   "full": 22.2,
+   "faint": 4.06,
+   "blurred": 0.12,
+   "half": 2.84,
+   "two_notes": 30.74
+  },
+  "research_dp": {
+   "full": 4.98,
+   "faint": 0.84,
+   "blurred": 0.03,
+   "half": 0.51,
+   "two_notes": 9.03
+  },
+  "random_k8": {
+   "full": 5.33,
+   "faint": 0.88,
+   "blurred": 0.03,
+   "half": 0.57,
+   "two_notes": 9.93
+  },
+  "static_k8": {
+   "full": 3.11,
+   "faint": 0.51,
+   "blurred": 0.03,
+   "half": 0.34,
+   "two_notes": 6.03
+  },
+  "adaptive_k8": {
+   "full": 3.92,
+   "faint": 0.63,
+   "blurred": 0.02,
+   "half": 0.46,
+   "two_notes": 7.21
+  }
+ },
+ "adaptive_minus_research_dp": {
+  "clean": {
+   "accuracy_diff": 0.31,
+   "ci95": [
+    -0.05,
+    0.69
+   ]
+  },
+  "full": {
+   "accuracy_diff": 1.63,
+   "ci95": [
+    1.16,
+    2.07
+   ]
+  },
+  "faint": {
+   "accuracy_diff": 0.63,
+   "ci95": [
+    0.24,
+    1.0
+   ]
+  },
+  "blurred": {
+   "accuracy_diff": 0.57,
+   "ci95": [
+    0.16,
+    0.96
+   ]
+  },
+  "half": {
+   "accuracy_diff": 0.98,
+   "ci95": [
+    0.56,
+    1.39
+   ]
+  },
+  "two_notes": {
+   "accuracy_diff": 1.49,
+   "ci95": [
+    1.02,
+    1.95
+   ]
+  },
+  "helpful": {
+   "accuracy_diff": -1.41,
+   "ci95": [
+    -1.8,
+    -1.03
+   ]
+  }
+ }
+}

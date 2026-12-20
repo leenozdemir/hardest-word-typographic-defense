@@ -1,0 +1,10 @@
+{
+ "device": "cpu",
+ "ocr_per_image": {
+  "p50_ms": 1368.21,
+  "p95_ms": 1838.8,
+  "mean_ms": 1421.75,
+  "n": 30
+ },
+ "peak_cpu_rss_mb": 1210.5
+}

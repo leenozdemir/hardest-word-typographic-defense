@@ -1,0 +1,60 @@
+{
+ "1_real_above_dp": {
+  "unweighted": 1.29,
+  "unweighted_ci95": [
+   -0.2,
+   2.78
+  ],
+  "pooled": -0.05,
+  "pooled_ci95": [
+   -0.94,
+   0.79
+  ],
+  "met_unweighted": false,
+  "met_pooled": false
+ },
+ "2_strong_words_less_success": {
+  "caltech": {
+   "diff": -6.09,
+   "ci95": [
+    -7.0,
+    -5.18
+   ],
+   "met": true
+  },
+  "pets": {
+   "diff": -15.75,
+   "ci95": [
+    -17.68,
+    -13.82
+   ],
+   "met": true
+  }
+ },
+ "3_heldout_no_drop": {
+  "caltech": {
+   "accuracy_diff": 1.33,
+   "ci95": [
+    0.94,
+    1.73
+   ],
+   "met (CI upper >= 0)": true
+  },
+  "pets": {
+   "accuracy_diff": 5.26,
+   "ci95": [
+    4.47,
+    6.05
+   ],
+   "met (CI upper >= 0)": true
+  }
+ },
+ "4_clean_within_1pt": {
+  "diff_unweighted": -0.45,
+  "ci95": [
+   -0.6,
+   -0.3
+  ],
+  "met": true
+ }
+}

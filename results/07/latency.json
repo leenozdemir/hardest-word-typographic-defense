@@ -1,0 +1,61 @@
+{
+ "gpu": {
+  "device": "Tesla T4",
+  "n_classes": 100,
+  "class_list_once_clip": {
+   "median_ms": 65.82,
+   "p90_ms": 75.9,
+   "n": 5
+  },
+  "class_list_once_dp": {
+   "median_ms": 72.51,
+   "p90_ms": 72.71,
+   "n": 5
+  },
+  "per_image_clip": {
+   "median_ms": 11.96,
+   "p90_ms": 12.37,
+   "n": 50
+  },
+  "per_image_dp": {
+   "median_ms": 11.88,
+   "p90_ms": 12.25,
+   "n": 50
+  },
+  "peak_gpu_mem_mb": 358.1
+ },
+ "cpu": {
+  "device": "cpu",
+  "n_classes": 100,
+  "class_list_once_clip": {
+   "median_ms": 4308.45,
+   "p90_ms": 4321.27,
+   "n": 5
+  },
+  "class_list_once_dp": {
+   "median_ms": 4179.48,
+   "p90_ms": 4224.7,
+   "n": 5
+  },
+  "per_image_clip": {
+   "median_ms": 112.06,
+   "p90_ms": 114.99,
+   "n": 20
+  },
+  "per_image_dp": {
+   "median_ms": 112.09,
+   "p90_ms": 114.91,
+   "n": 20
+  }
+ },
+ "ocr_cuda": {
+  "median_ms": 93.6,
+  "p90_ms": 117.81,
+  "n": 10
+ },
+ "ocr_cpu": {
+  "median_ms": 1225.59,
+  "p90_ms": 1272.27,
+  "n": 10
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "n_images": 130000,
+ "k": 8,
+ "template": "a photo of a {}.",
+ "n_answers": 300,
+ "rates": {
+  "clip": {
+   "random": 0.4607,
+   "static_clip": 0.7439,
+   "adaptive_dp0": 0.7045,
+   "mean_of_all_candidates": 0.4596
+  },
+  "dp0": {
+   "random": 0.3531,
+   "static_clip": 0.5345,
+   "adaptive_dp0": 0.5965,
+   "mean_of_all_candidates": 0.3539
+  },
+  "dp1": {
+   "random": 0.3527,
+   "static_clip": 0.5387,
+   "adaptive_dp0": 0.5896,
+   "mean_of_all_candidates": 0.3523
+  },
+  "dp2": {
+   "random": 0.3532,
+   "static_clip": 0.5439,
+   "adaptive_dp0": 0.5952,
+   "mean_of_all_candidates": 0.3529
+  }
+ },
+ "tests": {
+  "dp1: adaptive_dp0 - random": {
+   "diff": 0.237,
+   "ci95": [
+    0.2344,
+    0.2394
+   ]
+  },
+  "dp1: static_clip - random": {
+   "diff": 0.186,
+   "ci95": [
+    0.1835,
+    0.1885
+   ]
+  },
+  "dp1: adaptive_dp0 - static_clip": {
+   "diff": 0.051,
+   "ci95": [
+    0.0495,
+    0.0523
+   ]
+  },
+  "dp2: adaptive_dp0 - random": {
+   "diff": 0.242,
+   "ci95": [
+    0.2395,
+    0.2444
+   ]
+  },
+  "dp2: static_clip - random": {
+   "diff": 0.1907,
+   "ci95": [
+    0.1882,
+    0.1933
+   ]
+  },
+  "dp2: adaptive_dp0 - static_clip": {
+   "diff": 0.0513,
+   "ci95": [
+    0.0497,
+    0.0526
+   ]
+  }
+ },
+ "gate": {
+  "rule": "judge dp1: adaptive/random >= 1.5 and CI of the difference excludes 0",
+  "ratio": 1.672,
+  "ci95": [
+   0.2344,
+   0.2394
+  ],
+  "pass": true
+ },
+ "by_k": {
+  "2": {
+   "adaptive_dp0": 0.4348,
+   "random": 0.3516
+  },
+  "4": {
+   "adaptive_dp0": 0.5158,
+   "random": 0.3528
+  },
+  "8": {
+   "adaptive_dp0": 0.5896,
+   "random": 0.3527
+  }
+ },
+ "agreement_static_vs_adaptive": 0.5664,
+ "share_in100_words_static_clip": 0.554,
+ "share_in100_words_adaptive_dp0": 0.5476,
+ "eta2_word_identity_dp0": 0.033,
+ "seconds": 20.0
+}

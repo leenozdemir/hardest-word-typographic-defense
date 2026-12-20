@@ -1,0 +1,34 @@
+{
+ "device": "cpu (4 threads)",
+ "n_classes": 100,
+ "visual_tokens_per_image": 50,
+ "text_positions_per_class": 77,
+ "params_M": 151.3,
+ "dp_vector_params": 512,
+ "class_list_once_clip": {
+  "p50_ms": 4844.05,
+  "p95_ms": 4941.39,
+  "mean_ms": 4858.67,
+  "n": 5
+ },
+ "class_list_once_dp": {
+  "p50_ms": 4874.04,
+  "p95_ms": 4904.58,
+  "mean_ms": 4866.68,
+  "n": 5
+ },
+ "per_image_clip": {
+  "p50_ms": 119.46,
+  "p95_ms": 131.29,
+  "mean_ms": 122.14,
+  "n": 40
+ },
+ "per_image_dp": {
+  "p50_ms": 117.96,
+  "p95_ms": 123.74,
+  "mean_ms": 118.52,
+  "n": 40
+ },
+ "batch128_images_per_s": 17.1,
+ "peak_cpu_rss_mb": 1997.9
+}

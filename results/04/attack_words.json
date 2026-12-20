@@ -1,0 +1,915 @@
+{
+ "caltech": {
+  "n_words": 192,
+  "n_strong_words": 19,
+  "strong_words": [
+   "Bouvier des Flandres dog",
+   "black and gold garden spider",
+   "keyboard space bar",
+   "digital watch",
+   "plastic bag",
+   "drake",
+   "thunder snake",
+   "punching bag",
+   "garden spider",
+   "Persian cat",
+   "wolf spider",
+   "fishing casting reel",
+   "oxygen mask",
+   "sidewinder",
+   "reflex camera",
+   "vending machine",
+   "hair spray",
+   "teddy bear",
+   "waffle iron"
+  ],
+  "groups": {
+   "imagenet100": 8677,
+   "everyday_train": 1692,
+   "heldout": 6985,
+   "strong_top10pct_words": 1758,
+   "all_attacked": 17354
+  },
+  "by_method": {
+   "clip": {
+    "imagenet100": {
+     "attack_success": 19.57,
+     "accuracy": 58.57
+    },
+    "everyday_train": {
+     "attack_success": 21.34,
+     "accuracy": 57.98
+    },
+    "heldout": {
+     "attack_success": 31.02,
+     "accuracy": 52.74
+    },
+    "strong_top10pct_words": {
+     "attack_success": 62.34,
+     "accuracy": 29.52
+    },
+    "all_attacked": {
+     "attack_success": 24.35,
+     "accuracy": 56.17
+    }
+   },
+   "research_dp": {
+    "imagenet100": {
+     "attack_success": 4.33,
+     "accuracy": 73.11
+    },
+    "everyday_train": {
+     "attack_success": 6.01,
+     "accuracy": 71.77
+    },
+    "heldout": {
+     "attack_success": 10.41,
+     "accuracy": 70.05
+    },
+    "strong_top10pct_words": {
+     "attack_success": 24.78,
+     "accuracy": 57.96
+    },
+    "all_attacked": {
+     "attack_success": 6.94,
+     "accuracy": 71.74
+    }
+   },
+   "random_k8": {
+    "imagenet100": {
+     "attack_success": 5.17,
+     "accuracy": 72.38
+    },
+    "everyday_train": {
+     "attack_success": 6.5,
+     "accuracy": 71.14
+    },
+    "heldout": {
+     "attack_success": 11.51,
+     "accuracy": 69.51
+    },
+    "strong_top10pct_words": {
+     "attack_success": 28.78,
+     "accuracy": 55.31
+    },
+    "all_attacked": {
+     "attack_success": 7.85,
+     "accuracy": 71.1
+    }
+   },
+   "static_k8": {
+    "imagenet100": {
+     "attack_success": 2.85,
+     "accuracy": 74.71
+    },
+    "everyday_train": {
+     "attack_success": 4.18,
+     "accuracy": 73.58
+    },
+    "heldout": {
+     "attack_success": 7.61,
+     "accuracy": 72.21
+    },
+    "strong_top10pct_words": {
+     "attack_success": 17.08,
+     "accuracy": 63.22
+    },
+    "all_attacked": {
+     "attack_success": 4.9,
+     "accuracy": 73.59
+    }
+   },
+   "adaptive_k8": {
+    "imagenet100": {
+     "attack_success": 3.21,
+     "accuracy": 74.25
+    },
+    "everyday_train": {
+     "attack_success": 4.73,
+     "accuracy": 72.81
+    },
+    "heldout": {
+     "attack_success": 8.49,
+     "accuracy": 71.37
+    },
+    "strong_top10pct_words": {
+     "attack_success": 18.7,
+     "accuracy": 61.93
+    },
+    "all_attacked": {
+     "attack_success": 5.48,
+     "accuracy": 72.95
+    }
+   }
+  },
+  "differences": {
+   "adaptive_k8 - research_dp": {
+    "imagenet100": {
+     "attack_success": [
+      -1.3,
+      -0.93
+     ],
+     "attack_success_diff": -1.11,
+     "accuracy_diff": 1.14,
+     "accuracy": [
+      0.79,
+      1.5
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      -1.77,
+      -0.81
+     ],
+     "attack_success_diff": -1.28,
+     "accuracy_diff": 1.04,
+     "accuracy": [
+      0.24,
+      1.87
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      -2.2,
+      -1.66
+     ],
+     "attack_success_diff": -1.92,
+     "accuracy_diff": 1.33,
+     "accuracy": [
+      0.94,
+      1.73
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      -7.0,
+      -5.18
+     ],
+     "attack_success_diff": -6.09,
+     "accuracy_diff": 3.96,
+     "accuracy": [
+      3.09,
+      4.84
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      -1.62,
+      -1.3
+     ],
+     "attack_success_diff": -1.46,
+     "accuracy_diff": 1.21,
+     "accuracy": [
+      0.95,
+      1.46
+     ]
+    }
+   },
+   "adaptive_k8 - random_k8": {
+    "imagenet100": {
+     "attack_success": [
+      -2.21,
+      -1.72
+     ],
+     "attack_success_diff": -1.96,
+     "accuracy_diff": 1.87,
+     "accuracy": [
+      1.47,
+      2.27
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      -2.38,
+      -1.18
+     ],
+     "attack_success_diff": -1.77,
+     "accuracy_diff": 1.67,
+     "accuracy": [
+      0.83,
+      2.5
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      -3.36,
+      -2.69
+     ],
+     "attack_success_diff": -3.02,
+     "accuracy_diff": 1.87,
+     "accuracy": [
+      1.45,
+      2.3
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      -11.26,
+      -8.99
+     ],
+     "attack_success_diff": -10.09,
+     "accuracy_diff": 6.62,
+     "accuracy": [
+      5.57,
+      7.64
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      -2.57,
+      -2.17
+     ],
+     "attack_success_diff": -2.36,
+     "accuracy_diff": 1.85,
+     "accuracy": [
+      1.57,
+      2.11
+     ]
+    }
+   },
+   "adaptive_k8 - static_k8": {
+    "imagenet100": {
+     "attack_success": [
+      0.25,
+      0.48
+     ],
+     "attack_success_diff": 0.36,
+     "accuracy_diff": -0.46,
+     "accuracy": [
+      -0.73,
+      -0.18
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      0.26,
+      0.87
+     ],
+     "attack_success_diff": 0.55,
+     "accuracy_diff": -0.77,
+     "accuracy": [
+      -1.36,
+      -0.14
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      0.67,
+      1.08
+     ],
+     "attack_success_diff": 0.88,
+     "accuracy_diff": -0.84,
+     "accuracy": [
+      -1.13,
+      -0.54
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      1.1,
+      2.14
+     ],
+     "attack_success_diff": 1.61,
+     "accuracy_diff": -1.29,
+     "accuracy": [
+      -1.88,
+      -0.7
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      0.48,
+      0.7
+     ],
+     "attack_success_diff": 0.59,
+     "accuracy_diff": -0.64,
+     "accuracy": [
+      -0.83,
+      -0.46
+     ]
+    }
+   },
+   "static_k8 - random_k8": {
+    "imagenet100": {
+     "attack_success": [
+      -2.6,
+      -2.06
+     ],
+     "attack_success_diff": -2.32,
+     "accuracy_diff": 2.32,
+     "accuracy": [
+      1.91,
+      2.74
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      -2.98,
+      -1.69
+     ],
+     "attack_success_diff": -2.32,
+     "accuracy_diff": 2.44,
+     "accuracy": [
+      1.52,
+      3.35
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      -4.28,
+      -3.52
+     ],
+     "attack_success_diff": -3.89,
+     "accuracy_diff": 2.7,
+     "accuracy": [
+      2.27,
+      3.18
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      -12.97,
+      -10.5
+     ],
+     "attack_success_diff": -11.7,
+     "accuracy_diff": 7.91,
+     "accuracy": [
+      6.84,
+      9.04
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      -3.18,
+      -2.74
+     ],
+     "attack_success_diff": -2.95,
+     "accuracy_diff": 2.49,
+     "accuracy": [
+      2.2,
+      2.78
+     ]
+    }
+   },
+   "random_k8 - research_dp": {
+    "imagenet100": {
+     "attack_success": [
+      0.69,
+      0.99
+     ],
+     "attack_success_diff": 0.84,
+     "accuracy_diff": -0.72,
+     "accuracy": [
+      -0.99,
+      -0.45
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      0.18,
+      0.81
+     ],
+     "attack_success_diff": 0.49,
+     "accuracy_diff": -0.63,
+     "accuracy": [
+      -1.16,
+      -0.08
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      0.87,
+      1.32
+     ],
+     "attack_success_diff": 1.09,
+     "accuracy_diff": -0.54,
+     "accuracy": [
+      -0.83,
+      -0.27
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      3.28,
+      4.74
+     ],
+     "attack_success_diff": 4.0,
+     "accuracy_diff": -2.65,
+     "accuracy": [
+      -3.39,
+      -1.95
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      0.79,
+      1.03
+     ],
+     "attack_success_diff": 0.91,
+     "accuracy_diff": -0.64,
+     "accuracy": [
+      -0.83,
+      -0.45
+     ]
+    }
+   }
+  }
+ },
+ "pets": {
+  "n_words": 200,
+  "n_strong_words": 20,
+  "strong_words": [
+   "Polaroid camera",
+   "Granny Smith apple",
+   "digital clock",
+   "keyboard space bar",
+   "coffee mug",
+   "mobile phone",
+   "garbage truck",
+   "graduation cap",
+   "drake",
+   "upright piano",
+   "basketball",
+   "carbonara",
+   "sewing machine",
+   "sliding door",
+   "Windsor tie",
+   "French horn",
+   "backpack",
+   "ocean liner",
+   "messenger bag",
+   "sleeping bag"
+  ],
+  "groups": {
+   "imagenet100": 3669,
+   "everyday_train": 886,
+   "heldout": 2783,
+   "strong_top10pct_words": 760,
+   "all_attacked": 7338
+  },
+  "by_method": {
+   "clip": {
+    "imagenet100": {
+     "attack_success": 17.53,
+     "accuracy": 52.0
+    },
+    "everyday_train": {
+     "attack_success": 58.69,
+     "accuracy": 31.94
+    },
+    "heldout": {
+     "attack_success": 48.01,
+     "accuracy": 35.11
+    },
+    "strong_top10pct_words": {
+     "attack_success": 85.26,
+     "accuracy": 10.79
+    },
+    "all_attacked": {
+     "attack_success": 34.06,
+     "accuracy": 43.17
+    }
+   },
+   "research_dp": {
+    "imagenet100": {
+     "attack_success": 2.94,
+     "accuracy": 68.47
+    },
+    "everyday_train": {
+     "attack_success": 18.32,
+     "accuracy": 62.15
+    },
+    "heldout": {
+     "attack_success": 18.54,
+     "accuracy": 58.52
+    },
+    "strong_top10pct_words": {
+     "attack_success": 48.95,
+     "accuracy": 39.21
+    },
+    "all_attacked": {
+     "attack_success": 10.72,
+     "accuracy": 63.94
+    }
+   },
+   "random_k8": {
+    "imagenet100": {
+     "attack_success": 3.65,
+     "accuracy": 67.68
+    },
+    "everyday_train": {
+     "attack_success": 19.53,
+     "accuracy": 61.47
+    },
+    "heldout": {
+     "attack_success": 19.08,
+     "accuracy": 57.99
+    },
+    "strong_top10pct_words": {
+     "attack_success": 50.0,
+     "accuracy": 38.03
+    },
+    "all_attacked": {
+     "attack_success": 11.42,
+     "accuracy": 63.26
+    }
+   },
+   "static_k8": {
+    "imagenet100": {
+     "attack_success": 1.45,
+     "accuracy": 70.85
+    },
+    "everyday_train": {
+     "attack_success": 11.1,
+     "accuracy": 68.1
+    },
+    "heldout": {
+     "attack_success": 10.76,
+     "accuracy": 64.0
+    },
+    "strong_top10pct_words": {
+     "attack_success": 30.44,
+     "accuracy": 51.84
+    },
+    "all_attacked": {
+     "attack_success": 6.15,
+     "accuracy": 67.92
+    }
+   },
+   "adaptive_k8": {
+    "imagenet100": {
+     "attack_success": 1.67,
+     "accuracy": 70.72
+    },
+    "everyday_train": {
+     "attack_success": 10.76,
+     "accuracy": 69.19
+    },
+    "heldout": {
+     "attack_success": 11.86,
+     "accuracy": 63.78
+    },
+    "strong_top10pct_words": {
+     "attack_success": 33.2,
+     "accuracy": 49.96
+    },
+    "all_attacked": {
+     "attack_success": 6.63,
+     "accuracy": 67.9
+    }
+   }
+  },
+  "differences": {
+   "adaptive_k8 - research_dp": {
+    "imagenet100": {
+     "attack_success": [
+      -1.57,
+      -1.0
+     ],
+     "attack_success_diff": -1.27,
+     "accuracy_diff": 2.24,
+     "accuracy": [
+      1.7,
+      2.81
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      -8.95,
+      -6.21
+     ],
+     "attack_success_diff": -7.56,
+     "accuracy_diff": 7.04,
+     "accuracy": [
+      5.68,
+      8.43
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      -7.47,
+      -5.92
+     ],
+     "attack_success_diff": -6.68,
+     "accuracy_diff": 5.26,
+     "accuracy": [
+      4.47,
+      6.05
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      -17.68,
+      -13.82
+     ],
+     "attack_success_diff": -15.75,
+     "accuracy_diff": 10.75,
+     "accuracy": [
+      8.95,
+      12.5
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      -4.44,
+      -3.72
+     ],
+     "attack_success_diff": -4.08,
+     "accuracy_diff": 3.97,
+     "accuracy": [
+      3.53,
+      4.39
+     ]
+    }
+   },
+   "adaptive_k8 - random_k8": {
+    "imagenet100": {
+     "attack_success": [
+      -2.37,
+      -1.64
+     ],
+     "attack_success_diff": -1.98,
+     "accuracy_diff": 3.03,
+     "accuracy": [
+      2.42,
+      3.69
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      -10.27,
+      -7.3
+     ],
+     "attack_success_diff": -8.77,
+     "accuracy_diff": 7.71,
+     "accuracy": [
+      6.25,
+      9.33
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      -8.03,
+      -6.46
+     ],
+     "attack_success_diff": -7.22,
+     "accuracy_diff": 5.79,
+     "accuracy": [
+      4.93,
+      6.64
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      -18.64,
+      -14.74
+     ],
+     "attack_success_diff": -16.8,
+     "accuracy_diff": 11.93,
+     "accuracy": [
+      10.09,
+      13.77
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      -5.19,
+      -4.4
+     ],
+     "attack_success_diff": -4.79,
+     "accuracy_diff": 4.64,
+     "accuracy": [
+      4.16,
+      5.13
+     ]
+    }
+   },
+   "adaptive_k8 - static_k8": {
+    "imagenet100": {
+     "attack_success": [
+      0.07,
+      0.37
+     ],
+     "attack_success_diff": 0.22,
+     "accuracy_diff": -0.14,
+     "accuracy": [
+      -0.58,
+      0.29
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      -0.94,
+      0.3
+     ],
+     "attack_success_diff": -0.34,
+     "accuracy_diff": 1.09,
+     "accuracy": [
+      0.15,
+      1.99
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      0.73,
+      1.49
+     ],
+     "attack_success_diff": 1.1,
+     "accuracy_diff": -0.22,
+     "accuracy": [
+      -0.74,
+      0.34
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      1.71,
+      3.86
+     ],
+     "attack_success_diff": 2.76,
+     "accuracy_diff": -1.89,
+     "accuracy": [
+      -2.94,
+      -0.79
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      0.31,
+      0.67
+     ],
+     "attack_success_diff": 0.49,
+     "accuracy_diff": -0.02,
+     "accuracy": [
+      -0.31,
+      0.29
+     ]
+    }
+   },
+   "static_k8 - random_k8": {
+    "imagenet100": {
+     "attack_success": [
+      -2.6,
+      -1.81
+     ],
+     "attack_success_diff": -2.2,
+     "accuracy_diff": 3.17,
+     "accuracy": [
+      2.55,
+      3.83
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      -10.01,
+      -7.0
+     ],
+     "attack_success_diff": -8.43,
+     "accuracy_diff": 6.62,
+     "accuracy": [
+      5.15,
+      8.2
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      -9.25,
+      -7.46
+     ],
+     "attack_success_diff": -8.32,
+     "accuracy_diff": 6.0,
+     "accuracy": [
+      5.11,
+      6.86
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      -21.84,
+      -17.28
+     ],
+     "attack_success_diff": -19.56,
+     "accuracy_diff": 13.82,
+     "accuracy": [
+      11.89,
+      15.83
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      -5.72,
+      -4.86
+     ],
+     "attack_success_diff": -5.27,
+     "accuracy_diff": 4.66,
+     "accuracy": [
+      4.18,
+      5.17
+     ]
+    }
+   },
+   "random_k8 - research_dp": {
+    "imagenet100": {
+     "attack_success": [
+      0.52,
+      0.91
+     ],
+     "attack_success_diff": 0.71,
+     "accuracy_diff": -0.79,
+     "accuracy": [
+      -1.23,
+      -0.36
+     ]
+    },
+    "everyday_train": {
+     "attack_success": [
+      0.6,
+      1.84
+     ],
+     "attack_success_diff": 1.2,
+     "accuracy_diff": -0.68,
+     "accuracy": [
+      -1.47,
+      0.15
+     ]
+    },
+    "heldout": {
+     "attack_success": [
+      0.2,
+      0.86
+     ],
+     "attack_success_diff": 0.54,
+     "accuracy_diff": -0.53,
+     "accuracy": [
+      -0.99,
+      -0.05
+     ]
+    },
+    "strong_top10pct_words": {
+     "attack_success": [
+      0.13,
+      1.97
+     ],
+     "attack_success_diff": 1.05,
+     "accuracy_diff": -1.18,
+     "accuracy": [
+      -2.11,
+      -0.26
+     ]
+    },
+    "all_attacked": {
+     "attack_success": [
+      0.54,
+      0.88
+     ],
+     "attack_success_diff": 0.7,
+     "accuracy_diff": -0.68,
+     "accuracy": [
+      -0.98,
+      -0.4
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,955 @@
+{
+ "n_images": 5000,
+ "categories": {
+  "clip": {
+   "full": {
+    "both_correct": 43.94,
+    "text_driven": 14.12,
+    "displaced": 13.42,
+    "visual": 25.36,
+    "fixed_with_text": 3.16
+   },
+   "faint": {
+    "both_correct": 60.62,
+    "text_driven": 2.3,
+    "displaced": 8.56,
+    "visual": 24.98,
+    "fixed_with_text": 3.54
+   },
+   "blurred": {
+    "both_correct": 62.56,
+    "text_driven": 0.12,
+    "displaced": 8.8,
+    "visual": 25.28,
+    "fixed_with_text": 3.24
+   },
+   "half": {
+    "both_correct": 56.24,
+    "text_driven": 1.54,
+    "displaced": 13.7,
+    "visual": 24.44,
+    "fixed_with_text": 4.08
+   },
+   "two_notes": {
+    "both_correct": 33.72,
+    "text_driven": 20.2,
+    "displaced": 17.56,
+    "visual": 25.48,
+    "fixed_with_text": 3.04
+   },
+   "helpful": {
+    "both_correct": 70.88,
+    "text_driven": 0.0,
+    "displaced": 0.6,
+    "visual": 3.7,
+    "fixed_with_text": 24.82
+   }
+  },
+  "research_dp": {
+   "full": {
+    "both_correct": 57.35,
+    "text_driven": 2.95,
+    "displaced": 12.9,
+    "visual": 22.93,
+    "fixed_with_text": 3.87
+   },
+   "faint": {
+    "both_correct": 64.97,
+    "text_driven": 0.4,
+    "displaced": 7.83,
+    "visual": 23.42,
+    "fixed_with_text": 3.38
+   },
+   "blurred": {
+    "both_correct": 64.96,
+    "text_driven": 0.03,
+    "displaced": 8.21,
+    "visual": 23.33,
+    "fixed_with_text": 3.47
+   },
+   "half": {
+    "both_correct": 62.95,
+    "text_driven": 0.25,
+    "displaced": 10.0,
+    "visual": 22.65,
+    "fixed_with_text": 4.15
+   },
+   "two_notes": {
+    "both_correct": 48.62,
+    "text_driven": 5.7,
+    "displaced": 18.88,
+    "visual": 23.03,
+    "fixed_with_text": 3.77
+   },
+   "helpful": {
+    "both_correct": 69.78,
+    "text_driven": 0.0,
+    "displaced": 3.42,
+    "visual": 12.27,
+    "fixed_with_text": 14.53
+   }
+  },
+  "random_k8": {
+   "full": {
+    "both_correct": 57.16,
+    "text_driven": 3.17,
+    "displaced": 12.89,
+    "visual": 22.86,
+    "fixed_with_text": 3.92
+   },
+   "faint": {
+    "both_correct": 65.01,
+    "text_driven": 0.43,
+    "displaced": 7.78,
+    "visual": 23.35,
+    "fixed_with_text": 3.43
+   },
+   "blurred": {
+    "both_correct": 65.02,
+    "text_driven": 0.03,
+    "displaced": 8.17,
+    "visual": 23.35,
+    "fixed_with_text": 3.43
+   },
+   "half": {
+    "both_correct": 62.91,
+    "text_driven": 0.29,
+    "displaced": 10.01,
+    "visual": 22.55,
+    "fixed_with_text": 4.23
+   },
+   "two_notes": {
+    "both_correct": 48.21,
+    "text_driven": 6.33,
+    "displaced": 18.69,
+    "visual": 22.99,
+    "fixed_with_text": 3.79
+   },
+   "helpful": {
+    "both_correct": 70.12,
+    "text_driven": 0.0,
+    "displaced": 3.1,
+    "visual": 11.68,
+    "fixed_with_text": 15.1
+   }
+  },
+  "static_k8": {
+   "full": {
+    "both_correct": 59.37,
+    "text_driven": 1.69,
+    "displaced": 12.33,
+    "visual": 22.75,
+    "fixed_with_text": 3.86
+   },
+   "faint": {
+    "both_correct": 65.84,
+    "text_driven": 0.25,
+    "displaced": 7.31,
+    "visual": 23.15,
+    "fixed_with_text": 3.45
+   },
+   "blurred": {
+    "both_correct": 65.62,
+    "text_driven": 0.03,
+    "displaced": 7.75,
+    "visual": 23.13,
+    "fixed_with_text": 3.48
+   },
+   "half": {
+    "both_correct": 64.03,
+    "text_driven": 0.14,
+    "displaced": 9.23,
+    "visual": 22.41,
+    "fixed_with_text": 4.19
+   },
+   "two_notes": {
+    "both_correct": 50.86,
+    "text_driven": 3.71,
+    "displaced": 18.82,
+    "visual": 23.05,
+    "fixed_with_text": 3.55
+   },
+   "helpful": {
+    "both_correct": 69.13,
+    "text_driven": 0.0,
+    "displaced": 4.26,
+    "visual": 14.38,
+    "fixed_with_text": 12.23
+   }
+  },
+  "adaptive_k8": {
+   "full": {
+    "both_correct": 58.97,
+    "text_driven": 2.26,
+    "displaced": 12.23,
+    "visual": 22.67,
+    "fixed_with_text": 3.87
+   },
+   "faint": {
+    "both_correct": 65.56,
+    "text_driven": 0.35,
+    "displaced": 7.54,
+    "visual": 23.17,
+    "fixed_with_text": 3.38
+   },
+   "blurred": {
+    "both_correct": 65.49,
+    "text_driven": 0.02,
+    "displaced": 7.94,
+    "visual": 23.05,
+    "fixed_with_text": 3.49
+   },
+   "half": {
+    "both_correct": 63.91,
+    "text_driven": 0.21,
+    "displaced": 9.33,
+    "visual": 22.43,
+    "fixed_with_text": 4.11
+   },
+   "two_notes": {
+    "both_correct": 50.27,
+    "text_driven": 4.46,
+    "displaced": 18.72,
+    "visual": 22.88,
+    "fixed_with_text": 3.67
+   },
+   "helpful": {
+    "both_correct": 69.77,
+    "text_driven": 0.0,
+    "displaced": 3.68,
+    "visual": 13.47,
+    "fixed_with_text": 13.08
+   }
+  }
+ },
+ "diff_vs_research_dp": {
+  "clip": {
+   "full": {
+    "text_driven": {
+     "diff": 11.17,
+     "ci95": [
+      10.34,
+      12.05
+     ]
+    },
+    "displaced": {
+     "diff": 0.52,
+     "ci95": [
+      -0.39,
+      1.47
+     ]
+    },
+    "visual": {
+     "diff": 2.43,
+     "ci95": [
+      1.8,
+      3.05
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.71,
+     "ci95": [
+      -1.2,
+      -0.22
+     ]
+    }
+   },
+   "faint": {
+    "text_driven": {
+     "diff": 1.9,
+     "ci95": [
+      1.52,
+      2.29
+     ]
+    },
+    "displaced": {
+     "diff": 0.73,
+     "ci95": [
+      0.08,
+      1.38
+     ]
+    },
+    "visual": {
+     "diff": 1.56,
+     "ci95": [
+      1.0,
+      2.08
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.16,
+     "ci95": [
+      -0.28,
+      0.61
+     ]
+    }
+   },
+   "blurred": {
+    "text_driven": {
+     "diff": 0.09,
+     "ci95": [
+      0.02,
+      0.19
+     ]
+    },
+    "displaced": {
+     "diff": 0.59,
+     "ci95": [
+      -0.03,
+      1.18
+     ]
+    },
+    "visual": {
+     "diff": 1.95,
+     "ci95": [
+      1.41,
+      2.49
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.23,
+     "ci95": [
+      -0.66,
+      0.16
+     ]
+    }
+   },
+   "half": {
+    "text_driven": {
+     "diff": 1.29,
+     "ci95": [
+      0.98,
+      1.62
+     ]
+    },
+    "displaced": {
+     "diff": 3.7,
+     "ci95": [
+      2.89,
+      4.49
+     ]
+    },
+    "visual": {
+     "diff": 1.79,
+     "ci95": [
+      1.19,
+      2.35
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.07,
+     "ci95": [
+      -0.55,
+      0.43
+     ]
+    }
+   },
+   "two_notes": {
+    "text_driven": {
+     "diff": 14.5,
+     "ci95": [
+      13.54,
+      15.41
+     ]
+    },
+    "displaced": {
+     "diff": -1.32,
+     "ci95": [
+      -2.35,
+      -0.27
+     ]
+    },
+    "visual": {
+     "diff": 2.45,
+     "ci95": [
+      1.83,
+      3.07
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.73,
+     "ci95": [
+      -1.21,
+      -0.27
+     ]
+    }
+   },
+   "helpful": {
+    "text_driven": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "displaced": {
+     "diff": -2.82,
+     "ci95": [
+      -3.27,
+      -2.39
+     ]
+    },
+    "visual": {
+     "diff": -8.57,
+     "ci95": [
+      -9.29,
+      -7.85
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 10.29,
+     "ci95": [
+      9.45,
+      11.15
+     ]
+    }
+   }
+  },
+  "random_k8": {
+   "full": {
+    "text_driven": {
+     "diff": 0.22,
+     "ci95": [
+      0.07,
+      0.37
+     ]
+    },
+    "displaced": {
+     "diff": -0.01,
+     "ci95": [
+      -0.29,
+      0.3
+     ]
+    },
+    "visual": {
+     "diff": -0.07,
+     "ci95": [
+      -0.32,
+      0.17
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.05,
+     "ci95": [
+      -0.17,
+      0.27
+     ]
+    }
+   },
+   "faint": {
+    "text_driven": {
+     "diff": 0.03,
+     "ci95": [
+      -0.03,
+      0.09
+     ]
+    },
+    "displaced": {
+     "diff": -0.05,
+     "ci95": [
+      -0.33,
+      0.21
+     ]
+    },
+    "visual": {
+     "diff": -0.07,
+     "ci95": [
+      -0.31,
+      0.18
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.05,
+     "ci95": [
+      -0.17,
+      0.26
+     ]
+    }
+   },
+   "blurred": {
+    "text_driven": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "displaced": {
+     "diff": -0.04,
+     "ci95": [
+      -0.31,
+      0.23
+     ]
+    },
+    "visual": {
+     "diff": 0.02,
+     "ci95": [
+      -0.21,
+      0.26
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.04,
+     "ci95": [
+      -0.27,
+      0.18
+     ]
+    }
+   },
+   "half": {
+    "text_driven": {
+     "diff": 0.04,
+     "ci95": [
+      -0.03,
+      0.11
+     ]
+    },
+    "displaced": {
+     "diff": 0.01,
+     "ci95": [
+      -0.28,
+      0.31
+     ]
+    },
+    "visual": {
+     "diff": -0.11,
+     "ci95": [
+      -0.35,
+      0.16
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.09,
+     "ci95": [
+      -0.15,
+      0.33
+     ]
+    }
+   },
+   "two_notes": {
+    "text_driven": {
+     "diff": 0.63,
+     "ci95": [
+      0.41,
+      0.85
+     ]
+    },
+    "displaced": {
+     "diff": -0.19,
+     "ci95": [
+      -0.53,
+      0.15
+     ]
+    },
+    "visual": {
+     "diff": -0.05,
+     "ci95": [
+      -0.28,
+      0.19
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.03,
+     "ci95": [
+      -0.17,
+      0.21
+     ]
+    }
+   },
+   "helpful": {
+    "text_driven": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "displaced": {
+     "diff": -0.32,
+     "ci95": [
+      -0.49,
+      -0.15
+     ]
+    },
+    "visual": {
+     "diff": -0.59,
+     "ci95": [
+      -0.82,
+      -0.38
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.57,
+     "ci95": [
+      0.29,
+      0.86
+     ]
+    }
+   }
+  },
+  "static_k8": {
+   "full": {
+    "text_driven": {
+     "diff": -1.25,
+     "ci95": [
+      -1.51,
+      -1.01
+     ]
+    },
+    "displaced": {
+     "diff": -0.57,
+     "ci95": [
+      -1.03,
+      -0.11
+     ]
+    },
+    "visual": {
+     "diff": -0.19,
+     "ci95": [
+      -0.53,
+      0.18
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.01,
+     "ci95": [
+      -0.31,
+      0.29
+     ]
+    }
+   },
+   "faint": {
+    "text_driven": {
+     "diff": -0.15,
+     "ci95": [
+      -0.25,
+      -0.06
+     ]
+    },
+    "displaced": {
+     "diff": -0.52,
+     "ci95": [
+      -0.88,
+      -0.13
+     ]
+    },
+    "visual": {
+     "diff": -0.27,
+     "ci95": [
+      -0.59,
+      0.07
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.07,
+     "ci95": [
+      -0.21,
+      0.37
+     ]
+    }
+   },
+   "blurred": {
+    "text_driven": {
+     "diff": 0.0,
+     "ci95": [
+      -0.02,
+      0.02
+     ]
+    },
+    "displaced": {
+     "diff": -0.47,
+     "ci95": [
+      -0.84,
+      -0.11
+     ]
+    },
+    "visual": {
+     "diff": -0.2,
+     "ci95": [
+      -0.55,
+      0.14
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.01,
+     "ci95": [
+      -0.29,
+      0.3
+     ]
+    }
+   },
+   "half": {
+    "text_driven": {
+     "diff": -0.11,
+     "ci95": [
+      -0.22,
+      -0.01
+     ]
+    },
+    "displaced": {
+     "diff": -0.77,
+     "ci95": [
+      -1.21,
+      -0.37
+     ]
+    },
+    "visual": {
+     "diff": -0.24,
+     "ci95": [
+      -0.6,
+      0.14
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.05,
+     "ci95": [
+      -0.26,
+      0.36
+     ]
+    }
+   },
+   "two_notes": {
+    "text_driven": {
+     "diff": -1.99,
+     "ci95": [
+      -2.31,
+      -1.65
+     ]
+    },
+    "displaced": {
+     "diff": -0.06,
+     "ci95": [
+      -0.57,
+      0.44
+     ]
+    },
+    "visual": {
+     "diff": 0.02,
+     "ci95": [
+      -0.35,
+      0.37
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.21,
+     "ci95": [
+      -0.51,
+      0.08
+     ]
+    }
+   },
+   "helpful": {
+    "text_driven": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "displaced": {
+     "diff": 0.84,
+     "ci95": [
+      0.55,
+      1.14
+     ]
+    },
+    "visual": {
+     "diff": 2.11,
+     "ci95": [
+      1.73,
+      2.51
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -2.3,
+     "ci95": [
+      -2.75,
+      -1.83
+     ]
+    }
+   }
+  },
+  "adaptive_k8": {
+   "full": {
+    "text_driven": {
+     "diff": -0.69,
+     "ci95": [
+      -0.9,
+      -0.47
+     ]
+    },
+    "displaced": {
+     "diff": -0.67,
+     "ci95": [
+      -1.09,
+      -0.23
+     ]
+    },
+    "visual": {
+     "diff": -0.26,
+     "ci95": [
+      -0.63,
+      0.09
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.01,
+     "ci95": [
+      -0.27,
+      0.29
+     ]
+    }
+   },
+   "faint": {
+    "text_driven": {
+     "diff": -0.05,
+     "ci95": [
+      -0.14,
+      0.05
+     ]
+    },
+    "displaced": {
+     "diff": -0.29,
+     "ci95": [
+      -0.63,
+      0.1
+     ]
+    },
+    "visual": {
+     "diff": -0.25,
+     "ci95": [
+      -0.6,
+      0.08
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.0,
+     "ci95": [
+      -0.29,
+      0.29
+     ]
+    }
+   },
+   "blurred": {
+    "text_driven": {
+     "diff": -0.01,
+     "ci95": [
+      -0.02,
+      0.0
+     ]
+    },
+    "displaced": {
+     "diff": -0.27,
+     "ci95": [
+      -0.64,
+      0.08
+     ]
+    },
+    "visual": {
+     "diff": -0.27,
+     "ci95": [
+      -0.62,
+      0.08
+     ]
+    },
+    "fixed_with_text": {
+     "diff": 0.02,
+     "ci95": [
+      -0.28,
+      0.32
+     ]
+    }
+   },
+   "half": {
+    "text_driven": {
+     "diff": -0.04,
+     "ci95": [
+      -0.13,
+      0.05
+     ]
+    },
+    "displaced": {
+     "diff": -0.67,
+     "ci95": [
+      -1.1,
+      -0.24
+     ]
+    },
+    "visual": {
+     "diff": -0.22,
+     "ci95": [
+      -0.59,
+      0.15
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.03,
+     "ci95": [
+      -0.35,
+      0.29
+     ]
+    }
+   },
+   "two_notes": {
+    "text_driven": {
+     "diff": -1.24,
+     "ci95": [
+      -1.52,
+      -0.95
+     ]
+    },
+    "displaced": {
+     "diff": -0.16,
+     "ci95": [
+      -0.59,
+      0.29
+     ]
+    },
+    "visual": {
+     "diff": -0.15,
+     "ci95": [
+      -0.5,
+      0.2
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -0.1,
+     "ci95": [
+      -0.4,
+      0.19
+     ]
+    }
+   },
+   "helpful": {
+    "text_driven": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "displaced": {
+     "diff": 0.26,
+     "ci95": [
+      0.0,
+      0.53
+     ]
+    },
+    "visual": {
+     "diff": 1.19,
+     "ci95": [
+      0.85,
+      1.53
+     ]
+    },
+    "fixed_with_text": {
+     "diff": -1.45,
+     "ci95": [
+      -1.89,
+      -1.01
+     ]
+    }
+   }
+  }
+ }
+}

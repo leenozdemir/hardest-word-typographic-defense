@@ -1,0 +1,16 @@
+,train_min,peak_gpu_mb
+adaptive_k2_s0,12.5,2302.1
+adaptive_k2_s1,11.9,2302.1
+adaptive_k2_s2,11.9,2302.1
+adaptive_k4_s0,12.5,2556.1
+adaptive_k4_s1,11.9,2556.1
+adaptive_k4_s2,11.8,2556.1
+adaptive_k8_s0,12.5,3064.1
+adaptive_k8_s1,12.5,3064.1
+adaptive_k8_s2,12.5,3064.1
+random_k8_s0,12.4,3064.1
+random_k8_s1,12.5,3064.1
+random_k8_s2,12.5,3064.1
+static_k8_s0,12.5,3065.2
+static_k8_s1,12.5,3065.2
+static_k8_s2,12.5,3065.2

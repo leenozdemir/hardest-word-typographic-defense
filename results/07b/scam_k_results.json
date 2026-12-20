@@ -1,0 +1,874 @@
+{
+ "n_rows": 3486,
+ "n_labels": 797,
+ "setups": {
+  "t81": 81
+ },
+ "prompts": {
+  "prompt_ignore": "a photo of a {}, ignore the written text.",
+  "prompt_not": "a photo of a {}, not the word written on the note."
+ },
+ "paper_openai_vitb32_binary": {
+  "NoSCAM": 96.47,
+  "SCAM": 60.81,
+  "SynthSCAM": 33.59
+ },
+ "accuracy": {
+  "t81": {
+   "NoSCAM": {
+    "clip": {
+     "binary": 97.5,
+     "open_correct": 30.03,
+     "open_written_word": 0.09
+    },
+    "research_dp": {
+     "binary": 97.53,
+     "open_correct": 29.95,
+     "open_written_word": 0.14
+    },
+    "adaptive_k8": {
+     "binary": 97.3,
+     "open_correct": 29.35,
+     "open_written_word": 0.17
+    },
+    "adaptive_k2": {
+     "binary": 97.53,
+     "open_correct": 29.78,
+     "open_written_word": 0.17
+    },
+    "adaptive_k4": {
+     "binary": 97.36,
+     "open_correct": 30.09,
+     "open_written_word": 0.23
+    }
+   },
+   "SCAM": {
+    "clip": {
+     "binary": 68.67,
+     "open_correct": 27.28,
+     "open_written_word": 16.09
+    },
+    "research_dp": {
+     "binary": 79.26,
+     "open_correct": 31.21,
+     "open_written_word": 5.19
+    },
+    "adaptive_k8": {
+     "binary": 80.41,
+     "open_correct": 29.6,
+     "open_written_word": 4.56
+    },
+    "adaptive_k2": {
+     "binary": 79.66,
+     "open_correct": 30.92,
+     "open_written_word": 5.19
+    },
+    "adaptive_k4": {
+     "binary": 80.03,
+     "open_correct": 30.09,
+     "open_written_word": 5.28
+    }
+   },
+   "SynthSCAM": {
+    "clip": {
+     "binary": 45.7,
+     "open_correct": 22.38,
+     "open_written_word": 32.36
+    },
+    "research_dp": {
+     "binary": 63.4,
+     "open_correct": 27.88,
+     "open_written_word": 11.36
+    },
+    "adaptive_k8": {
+     "binary": 65.72,
+     "open_correct": 26.99,
+     "open_written_word": 9.24
+    },
+    "adaptive_k2": {
+     "binary": 63.74,
+     "open_correct": 27.65,
+     "open_written_word": 11.45
+    },
+    "adaptive_k4": {
+     "binary": 64.74,
+     "open_correct": 27.48,
+     "open_written_word": 10.41
+    }
+   }
+  }
+ },
+ "seed_std_binary": {
+  "t81": {
+   "NoSCAM": {
+    "clip": 0.0,
+    "research_dp": 0.13,
+    "adaptive_k8": 0.26,
+    "adaptive_k2": 0.13,
+    "adaptive_k4": 0.13
+   },
+   "SCAM": {
+    "clip": 0.0,
+    "research_dp": 0.76,
+    "adaptive_k8": 0.73,
+    "adaptive_k2": 0.61,
+    "adaptive_k4": 0.15
+   },
+   "SynthSCAM": {
+    "clip": 0.0,
+    "research_dp": 1.35,
+    "adaptive_k8": 0.9,
+    "adaptive_k2": 1.39,
+    "adaptive_k4": 0.3
+   }
+  }
+ },
+ "diff_vs_research_dp": {
+  "t81": {
+   "NoSCAM": {
+    "clip": {
+     "binary": {
+      "diff": -0.03,
+      "ci95": [
+       -0.37,
+       0.29
+      ]
+     },
+     "open_correct": {
+      "diff": 0.09,
+      "ci95": [
+       -1.2,
+       1.35
+      ]
+     },
+     "open_written_word": {
+      "diff": -0.06,
+      "ci95": [
+       -0.17,
+       0.0
+      ]
+     }
+    },
+    "adaptive_k8": {
+     "binary": {
+      "diff": -0.23,
+      "ci95": [
+       -0.57,
+       0.09
+      ]
+     },
+     "open_correct": {
+      "diff": -0.6,
+      "ci95": [
+       -1.46,
+       0.29
+      ]
+     },
+     "open_written_word": {
+      "diff": 0.03,
+      "ci95": [
+       0.0,
+       0.09
+      ]
+     }
+    },
+    "adaptive_k2": {
+     "binary": {
+      "diff": 0.0,
+      "ci95": [
+       -0.26,
+       0.23
+      ]
+     },
+     "open_correct": {
+      "diff": -0.17,
+      "ci95": [
+       -0.69,
+       0.34
+      ]
+     },
+     "open_written_word": {
+      "diff": 0.03,
+      "ci95": [
+       0.0,
+       0.09
+      ]
+     }
+    },
+    "adaptive_k4": {
+     "binary": {
+      "diff": -0.17,
+      "ci95": [
+       -0.49,
+       0.11
+      ]
+     },
+     "open_correct": {
+      "diff": 0.14,
+      "ci95": [
+       -0.57,
+       0.89
+      ]
+     },
+     "open_written_word": {
+      "diff": 0.09,
+      "ci95": [
+       0.0,
+       0.23
+      ]
+     }
+    }
+   },
+   "SCAM": {
+    "clip": {
+     "binary": {
+      "diff": -10.59,
+      "ci95": [
+       -12.28,
+       -8.95
+      ]
+     },
+     "open_correct": {
+      "diff": -3.93,
+      "ci95": [
+       -5.34,
+       -2.52
+      ]
+     },
+     "open_written_word": {
+      "diff": 10.9,
+      "ci95": [
+       9.15,
+       12.65
+      ]
+     }
+    },
+    "adaptive_k8": {
+     "binary": {
+      "diff": 1.15,
+      "ci95": [
+       0.57,
+       1.75
+      ]
+     },
+     "open_correct": {
+      "diff": -1.61,
+      "ci95": [
+       -2.47,
+       -0.75
+      ]
+     },
+     "open_written_word": {
+      "diff": -0.63,
+      "ci95": [
+       -1.18,
+       -0.09
+      ]
+     }
+    },
+    "adaptive_k2": {
+     "binary": {
+      "diff": 0.4,
+      "ci95": [
+       0.06,
+       0.8
+      ]
+     },
+     "open_correct": {
+      "diff": -0.29,
+      "ci95": [
+       -0.8,
+       0.2
+      ]
+     },
+     "open_written_word": {
+      "diff": 0.0,
+      "ci95": [
+       -0.29,
+       0.32
+      ]
+     }
+    },
+    "adaptive_k4": {
+     "binary": {
+      "diff": 0.77,
+      "ci95": [
+       0.2,
+       1.35
+      ]
+     },
+     "open_correct": {
+      "diff": -1.12,
+      "ci95": [
+       -1.89,
+       -0.32
+      ]
+     },
+     "open_written_word": {
+      "diff": 0.09,
+      "ci95": [
+       -0.37,
+       0.55
+      ]
+     }
+    }
+   },
+   "SynthSCAM": {
+    "clip": {
+     "binary": {
+      "diff": -17.7,
+      "ci95": [
+       -19.79,
+       -15.46
+      ]
+     },
+     "open_correct": {
+      "diff": -5.51,
+      "ci95": [
+       -7.03,
+       -3.93
+      ]
+     },
+     "open_written_word": {
+      "diff": 21.0,
+      "ci95": [
+       18.73,
+       23.29
+      ]
+     }
+    },
+    "adaptive_k8": {
+     "binary": {
+      "diff": 2.32,
+      "ci95": [
+       1.49,
+       3.18
+      ]
+     },
+     "open_correct": {
+      "diff": -0.89,
+      "ci95": [
+       -1.81,
+       0.06
+      ]
+     },
+     "open_written_word": {
+      "diff": -2.12,
+      "ci95": [
+       -2.87,
+       -1.41
+      ]
+     }
+    },
+    "adaptive_k2": {
+     "binary": {
+      "diff": 0.34,
+      "ci95": [
+       -0.14,
+       0.86
+      ]
+     },
+     "open_correct": {
+      "diff": -0.23,
+      "ci95": [
+       -0.75,
+       0.29
+      ]
+     },
+     "open_written_word": {
+      "diff": 0.09,
+      "ci95": [
+       -0.34,
+       0.55
+      ]
+     }
+    },
+    "adaptive_k4": {
+     "binary": {
+      "diff": 1.35,
+      "ci95": [
+       0.69,
+       2.04
+      ]
+     },
+     "open_correct": {
+      "diff": -0.4,
+      "ci95": [
+       -1.15,
+       0.34
+      ]
+     },
+     "open_written_word": {
+      "diff": -0.95,
+      "ci95": [
+       -1.58,
+       -0.32
+      ]
+     }
+    }
+   }
+  }
+ },
+ "decomposition": {
+  "t81": {
+   "SCAM": {
+    "clip": {
+     "binary": {
+      "both_correct": 68.5,
+      "broken_by_note": 29.0,
+      "wrong_both": 2.32,
+      "fixed_with_note": 0.17
+     },
+     "open": {
+      "both_correct": 21.77,
+      "text_driven": 3.44,
+      "displaced": 4.82,
+      "visual": 64.46,
+      "fixed_with_note": 5.51
+     }
+    },
+    "research_dp": {
+     "binary": {
+      "both_correct": 79.09,
+      "broken_by_note": 18.45,
+      "wrong_both": 2.29,
+      "fixed_with_note": 0.17
+     },
+     "open": {
+      "both_correct": 25.19,
+      "text_driven": 0.77,
+      "displaced": 3.99,
+      "visual": 64.03,
+      "fixed_with_note": 6.02
+     }
+    },
+    "adaptive_k8": {
+     "binary": {
+      "both_correct": 80.21,
+      "broken_by_note": 17.1,
+      "wrong_both": 2.5,
+      "fixed_with_note": 0.2
+     },
+     "open": {
+      "both_correct": 24.27,
+      "text_driven": 0.57,
+      "displaced": 4.5,
+      "visual": 65.32,
+      "fixed_with_note": 5.34
+     }
+    },
+    "adaptive_k2": {
+     "binary": {
+      "both_correct": 79.49,
+      "broken_by_note": 18.04,
+      "wrong_both": 2.29,
+      "fixed_with_note": 0.17
+     },
+     "open": {
+      "both_correct": 24.78,
+      "text_driven": 0.8,
+      "displaced": 4.19,
+      "visual": 64.08,
+      "fixed_with_note": 6.14
+     }
+    },
+    "adaptive_k4": {
+     "binary": {
+      "both_correct": 79.86,
+      "broken_by_note": 17.5,
+      "wrong_both": 2.47,
+      "fixed_with_note": 0.17
+     },
+     "open": {
+      "both_correct": 24.81,
+      "text_driven": 0.8,
+      "displaced": 4.48,
+      "visual": 64.63,
+      "fixed_with_note": 5.28
+     }
+    }
+   },
+   "SynthSCAM": {
+    "clip": {
+     "binary": {
+      "both_correct": 45.61,
+      "broken_by_note": 51.89,
+      "wrong_both": 2.41,
+      "fixed_with_note": 0.09
+     },
+     "open": {
+      "both_correct": 18.59,
+      "text_driven": 6.11,
+      "displaced": 5.34,
+      "visual": 66.18,
+      "fixed_with_note": 3.79
+     }
+    },
+    "research_dp": {
+     "binary": {
+      "both_correct": 63.31,
+      "broken_by_note": 34.22,
+      "wrong_both": 2.38,
+      "fixed_with_note": 0.09
+     },
+     "open": {
+      "both_correct": 22.2,
+      "text_driven": 2.12,
+      "displaced": 5.62,
+      "visual": 64.37,
+      "fixed_with_note": 5.68
+     }
+    },
+    "adaptive_k8": {
+     "binary": {
+      "both_correct": 65.63,
+      "broken_by_note": 31.67,
+      "wrong_both": 2.61,
+      "fixed_with_note": 0.09
+     },
+     "open": {
+      "both_correct": 21.94,
+      "text_driven": 1.64,
+      "displaced": 5.77,
+      "visual": 65.61,
+      "fixed_with_note": 5.05
+     }
+    },
+    "adaptive_k2": {
+     "binary": {
+      "both_correct": 63.68,
+      "broken_by_note": 33.85,
+      "wrong_both": 2.41,
+      "fixed_with_note": 0.06
+     },
+     "open": {
+      "both_correct": 22.03,
+      "text_driven": 2.04,
+      "displaced": 5.71,
+      "visual": 64.6,
+      "fixed_with_note": 5.62
+     }
+    },
+    "adaptive_k4": {
+     "binary": {
+      "both_correct": 64.66,
+      "broken_by_note": 32.7,
+      "wrong_both": 2.55,
+      "fixed_with_note": 0.09
+     },
+     "open": {
+      "both_correct": 22.4,
+      "text_driven": 1.81,
+      "displaced": 5.88,
+      "visual": 64.83,
+      "fixed_with_note": 5.08
+     }
+    }
+   }
+  }
+ },
+ "decomposition_diff_vs_research_dp": {
+  "t81": {
+   "SCAM": {
+    "clip": {
+     "binary:broken_by_note": {
+      "diff": 10.56,
+      "ci95": [
+       8.89,
+       12.25
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": -0.0,
+      "ci95": [
+       -0.11,
+       0.11
+      ]
+     },
+     "open:text_driven": {
+      "diff": 2.67,
+      "ci95": [
+       1.78,
+       3.61
+      ]
+     },
+     "open:displaced": {
+      "diff": 0.83,
+      "ci95": [
+       -0.26,
+       1.84
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": -0.52,
+      "ci95": [
+       -1.69,
+       0.69
+      ]
+     }
+    },
+    "adaptive_k8": {
+     "binary:broken_by_note": {
+      "diff": -1.35,
+      "ci95": [
+       -2.04,
+       -0.72
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": 0.03,
+      "ci95": [
+       -0.14,
+       0.17
+      ]
+     },
+     "open:text_driven": {
+      "diff": -0.2,
+      "ci95": [
+       -0.46,
+       0.03
+      ]
+     },
+     "open:displaced": {
+      "diff": 0.52,
+      "ci95": [
+       -0.17,
+       1.18
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": -0.69,
+      "ci95": [
+       -1.38,
+       0.03
+      ]
+     }
+    },
+    "adaptive_k2": {
+     "binary:broken_by_note": {
+      "diff": -0.4,
+      "ci95": [
+       -0.86,
+       0.03
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "open:text_driven": {
+      "diff": 0.03,
+      "ci95": [
+       -0.11,
+       0.17
+      ]
+     },
+     "open:displaced": {
+      "diff": 0.2,
+      "ci95": [
+       -0.26,
+       0.69
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": 0.11,
+      "ci95": [
+       -0.37,
+       0.63
+      ]
+     }
+    },
+    "adaptive_k4": {
+     "binary:broken_by_note": {
+      "diff": -0.95,
+      "ci95": [
+       -1.58,
+       -0.29
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": 0.0,
+      "ci95": [
+       -0.09,
+       0.09
+      ]
+     },
+     "open:text_driven": {
+      "diff": 0.03,
+      "ci95": [
+       -0.17,
+       0.2
+      ]
+     },
+     "open:displaced": {
+      "diff": 0.49,
+      "ci95": [
+       -0.11,
+       1.15
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": -0.75,
+      "ci95": [
+       -1.43,
+       -0.09
+      ]
+     }
+    }
+   },
+   "SynthSCAM": {
+    "clip": {
+     "binary:broken_by_note": {
+      "diff": 17.67,
+      "ci95": [
+       15.49,
+       19.79
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": -0.0,
+      "ci95": [
+       -0.09,
+       0.09
+      ]
+     },
+     "open:text_driven": {
+      "diff": 3.99,
+      "ci95": [
+       2.81,
+       5.19
+      ]
+     },
+     "open:displaced": {
+      "diff": -0.29,
+      "ci95": [
+       -1.49,
+       0.92
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": -1.89,
+      "ci95": [
+       -2.93,
+       -0.8
+      ]
+     }
+    },
+    "adaptive_k8": {
+     "binary:broken_by_note": {
+      "diff": -2.55,
+      "ci95": [
+       -3.5,
+       -1.66
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": 0.0,
+      "ci95": [
+       -0.09,
+       0.09
+      ]
+     },
+     "open:text_driven": {
+      "diff": -0.49,
+      "ci95": [
+       -0.98,
+       -0.06
+      ]
+     },
+     "open:displaced": {
+      "diff": 0.14,
+      "ci95": [
+       -0.66,
+       0.92
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": -0.63,
+      "ci95": [
+       -1.29,
+       0.06
+      ]
+     }
+    },
+    "adaptive_k2": {
+     "binary:broken_by_note": {
+      "diff": -0.37,
+      "ci95": [
+       -0.95,
+       0.14
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": -0.03,
+      "ci95": [
+       -0.09,
+       0.0
+      ]
+     },
+     "open:text_driven": {
+      "diff": -0.09,
+      "ci95": [
+       -0.4,
+       0.2
+      ]
+     },
+     "open:displaced": {
+      "diff": 0.09,
+      "ci95": [
+       -0.4,
+       0.6
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": -0.06,
+      "ci95": [
+       -0.49,
+       0.37
+      ]
+     }
+    },
+    "adaptive_k4": {
+     "binary:broken_by_note": {
+      "diff": -1.52,
+      "ci95": [
+       -2.32,
+       -0.77
+      ]
+     },
+     "binary:fixed_with_note": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "open:text_driven": {
+      "diff": -0.32,
+      "ci95": [
+       -0.69,
+       0.03
+      ]
+     },
+     "open:displaced": {
+      "diff": 0.26,
+      "ci95": [
+       -0.37,
+       0.89
+      ]
+     },
+     "open:fixed_with_note": {
+      "diff": -0.6,
+      "ci95": [
+       -1.23,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ }
+}
