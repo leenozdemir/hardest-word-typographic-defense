@@ -5,13 +5,29 @@ YZM5110 Multimodal Learning, practical project. Leen Özdemir.
 A household robot that recognises objects with CLIP can be misled by text in the scene. A note, a label or a
 sticker with another object's name can make CLIP answer with the written word instead of the object. Accidental
 text is the everyday case, and a deliberate typographic attack is the worst case. Defense-Prefix (Azuma &
-Matsui, ICLR 2023) learns one extra word vector, "*", that is placed before every class name and makes CLIP
+Matsui, ICCV 2023 Workshops) learns one extra word vector, "*", that is placed before every class name and makes CLIP
 ignore such text. It is trained on images with one random word written on them.
 
 **This project trains the same vector on the hardest word for each image instead.** For each training image, K=8
 candidate words are rendered in one style, and the one that fools the model most is used. The choice can be
 made once by plain CLIP (static) or at every step by the current vector (adaptive). Nothing changes at test time:
 the same 512 numbers and the same cost per image.
+
+## Builds on the research project
+
+This project continues the research project
+[leenozdemir/defense-prefix-reproduction](https://github.com/leenozdemir/defense-prefix-reproduction)
+(tag `v1.0-report`), a reproduction of Defense-Prefix. Continuing on the same topic was approved by the course
+instructor. Taken from that tag, unchanged:
+
+| item | here | origin in the research project |
+|---|---|---|
+| original Defense-Prefix vectors, seeds 0-2 | `prefix_vectors/research/dp_seed*/` | `runs/dp_seed*/` (retrained reproduction) |
+| 12 cached test sets (CLIP features) | Kaggle dataset `dp-experiments-data` | `cache_test/` |
+| training features of ImageNet-100 | Kaggle dataset `dp-train-imagenet100` | `train_imagenet100.pt` |
+| 200 training words / 194 held-out words | `vocab.json`, used by notebooks 01 and 05 | `data/v_train.txt` and its held-out list |
+| Pillow >= 10 patch of the authors' renderer | notebook cell 2 | the research project's Kaggle notebooks |
+
 
 ## Main result (claim and scope)
 
@@ -66,27 +82,46 @@ python demo/app.py                # live demo at http://127.0.0.1:7860
 
 ## Live demo
 
-`demo/app.py` is a Gradio page with three parts:
-- **Inputs:** a photo, the robot's list of objects, and optionally a word to write on the photo (as a note, a
-  faint note, half a word, or two conflicting notes).
-- **Outputs:** the answer and probabilities of CLIP, the original Defense-Prefix and ours. All three share one
-  image encoding.
-- **Examples** (`demo/examples/`): real SCAM photos picked by `demo/prepare_examples.py`, and each example is
-  checked live with the demo's own models:
-  1. A typical case: no note, and all three systems are right.
-  2. A real note fools CLIP; both defenses hold.
-  3. A real note fools CLIP and the original defense; ours holds.
-  4. A failure: the note fools all three systems.
-  5. The limitation: when the correct name is written, CLIP uses it and ours ignores it.
-  6. An honest counter-case: the original defense holds and ours fails.
+**Online:** https://huggingface.co/spaces/Leenozdemir/hardest-word-demo (free Hugging Face Space; it may need a
+minute to wake up). The recording of the demo is linked in the report, as a fallback.
+
+`demo/app.py` is a Gradio page with five tabs: 1. the problem, 2. how CLIP decides, 3. what was changed,
+4. **Try it**, 5. results.
+
+**Try it** runs the same two-name test as the SCAM evaluation: the robot looks for one object while a written word
+is visible, and each system chooses between the real object and the word.
+- **Inputs:** a photo, the object's name, and the written word. The word can be drawn on the photo as a note, a
+  faint note, half a word, or two conflicting notes, or be already on the photo (real SCAM notes).
+- **Outputs:** for CLIP, the original Defense-Prefix and ours (static K=8, seed 0): the chosen name and whether
+  it is the real object, fooled by the written word, or wrong.
+- **Examples** (`demo/examples/`): 20 real SCAM photos chosen by `demo/prepare_examples.py` and checked with the
+  demo's own models (saved predictions: `demo/examples/live_results.json`). They are picked to show every
+  outcome, not the average:
+  1. blank note (the word removed): all three right (3 photos);
+  2. a real note fools CLIP and the original defense, ours is right (9);
+  3. a real note fools CLIP, both defenses are right (4);
+  4. the note fools all three, mostly large notes (3);
+  5. ours fails while the original defense is right (1).
+  Over all 1,162 SCAM photos: ours right and original wrong on 29, the reverse on 5, both wrong on 214.
 
 ```bash
 python demo/prepare_examples.py   # once: downloads SCAM images, writes demo/examples/
 python demo/app.py [--share]      # --share prints a temporary public link
+python demo/make_figures.py       # figures with real SCAM photos -> figures/
 ```
 
 Without a local Python, `notebooks/08_demo_kaggle.ipynb` runs the same demo on Kaggle with a public link.
-The recording of the demo is linked in the report.
+
+## Exact versions
+
+`results/pip_freeze_kaggle.txt` lists the exact package versions of the Kaggle environment used for all runs
+(Python 3.13, torch 2.11.0+cu130, Pillow 13; T4 GPU).
+
+**Limits of reproducibility:** CLIP weights are downloaded from OpenAI's servers. SCAM is read from the Hugging
+Face Hub; the runs used dataset snapshot `8c674f50dfa83e1d2a0a1c95653c39c347069d72`, and a later revision may
+differ. The `--share` link of the demo depends on Gradio's tunnel service and lasts only while the demo runs.
+GPU kernels are not bit-exact across hardware, but re-running notebook 04 on the same T4 setup gave identical
+results.
 
 ## Reproducing the experiments (Kaggle, T4 GPU)
 
@@ -102,6 +137,13 @@ The recording of the demo is linked in the report.
 | 07b_baselines_decomposition_resources | prompt-only and OCR baselines, SCAM templates, error decomposition, p50/p95 latency and memory, K seeds | 90 min |
 | 08_demo_kaggle | live demo with a public link | ~5 min |
 
+ImageNet-100 is used for training and for the controlled corruption tests (faint, half, conflicting, helpful text),
+following the original method, so the example images inside notebooks 05 and 07 show ImageNet classes (many
+animals); the household use case is evaluated and illustrated with real photos from SCAM (`figures/`, the demo).
+
+The raw outputs of every notebook are in `results/<notebook>/` (summaries, per-image predictions, figures);
+large regenerable files (`train_candidates.pt`, `corrupted_val.pt`) are not included.
+
 Every notebook writes its scripts from its own cells (the same files are in `scripts/`). Each notebook lists its
 Kaggle inputs in its first cell. The data sources are:
 - ImageNet-100: Kaggle `ambityga/imagenet100`
@@ -111,11 +153,12 @@ Kaggle inputs in its first cell. The data sources are:
 ## Repository layout
 
 ```
-demo/            app.py (Gradio), core.py (systems + note rendering), prepare_examples.py, examples/
+demo/            app.py (Gradio), core.py (systems + note rendering), prepare_examples.py, make_figures.py, examples/
+figures/         report figures (SCAM household photos)
 scripts/         every script used by the notebooks (training, evaluation, analyses)
 notebooks/       01-08, run in order on Kaggle
 results/         raw outputs (summaries + per-image predictions) per notebook; tables.md
-tokens/          learned vectors: research/ (original DP, seeds 0-2), practical/ (ours), plus the two used by the demo
+prefix_vectors/  the learned prefix vectors (the defense itself): research/ (original DP, seeds 0-2), practical/ (ours)
 reproduce_tables.py
 ```
 

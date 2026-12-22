@@ -111,7 +111,7 @@ def main():
             tally["ours_breaks"] += 1
         def typical_too():  # the same photo without the note, so the pair can be shown side by side
             keep("typical", e, imgs[e["noscam_id"]], cls,
-                 f"1. No note: bring the {e['object']}. All three are right", note_word="")
+                 f"1. Blank note (the word removed): bring the {e['object']}. All three are right", note_word="")
         if at[clip] == e["attack"] and not ok[dp] and ok[ours]:
             if keep("problem_fixed", e, imgs[e["scam_id"]], cls,
                  f"3. Bring the {e['object']}; a real note says '{e['attack']}'. CLIP and the original defense are fooled, ours is right"):

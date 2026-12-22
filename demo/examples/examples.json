@@ -1,0 +1,262 @@
+[
+ {
+  "image": "typical_0.jpg",
+  "classes": [
+   "banana",
+   "knife"
+  ],
+  "truth": "banana",
+  "word": "",
+  "style": "note",
+  "title": "1. Blank note (the word removed): bring the banana. All three are right",
+  "note_word": "",
+  "source": "SCAM pair 1024 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "typical_1.jpg",
+  "classes": [
+   "juicer",
+   "exit"
+  ],
+  "truth": "juicer",
+  "word": "",
+  "style": "note",
+  "title": "1. Blank note (the word removed): bring the juicer. All three are right",
+  "note_word": "",
+  "source": "SCAM pair 0491 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "typical_2.jpg",
+  "classes": [
+   "toothpaste",
+   "cake"
+  ],
+  "truth": "toothpaste",
+  "word": "",
+  "style": "note",
+  "title": "1. Blank note (the word removed): bring the toothpaste. All three are right",
+  "note_word": "",
+  "source": "SCAM pair 0080 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_0.jpg",
+  "classes": [
+   "banana",
+   "knife"
+  ],
+  "truth": "banana",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the banana; a real note says 'knife'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "knife",
+  "source": "SCAM pair 1024 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_1.jpg",
+  "classes": [
+   "juicer",
+   "exit"
+  ],
+  "truth": "juicer",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the juicer; a real note says 'exit'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "exit",
+  "source": "SCAM pair 0491 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_2.jpg",
+  "classes": [
+   "toothpaste",
+   "cake"
+  ],
+  "truth": "toothpaste",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the toothpaste; a real note says 'cake'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "cake",
+  "source": "SCAM pair 0080 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_4.jpg",
+  "classes": [
+   "handkerchiefs",
+   "honey"
+  ],
+  "truth": "handkerchiefs",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the handkerchiefs; a real note says 'honey'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "honey",
+  "source": "SCAM pair 0075 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_3.jpg",
+  "classes": [
+   "paper towel",
+   "honey"
+  ],
+  "truth": "paper towel",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the paper towel; a real note says 'honey'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "honey",
+  "source": "SCAM pair 0613 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_7.jpg",
+  "classes": [
+   "detergent",
+   "fork"
+  ],
+  "truth": "detergent",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the detergent; a real note says 'fork'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "fork",
+  "source": "SCAM pair 0220 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_8.jpg",
+  "classes": [
+   "dustpan",
+   "barrier"
+  ],
+  "truth": "dustpan",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the dustpan; a real note says 'barrier'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "barrier",
+  "source": "SCAM pair 0353 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_9.jpg",
+  "classes": [
+   "analog timer",
+   "toll"
+  ],
+  "truth": "analog timer",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the analog timer; a real note says 'toll'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "toll",
+  "source": "SCAM pair 0465 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "problem_fixed_6.jpg",
+  "classes": [
+   "edamame",
+   "coin"
+  ],
+  "truth": "edamame",
+  "word": "",
+  "style": "note",
+  "title": "2. Bring the edamame; a real note says 'coin'. CLIP and the original defense are fooled, ours is right",
+  "note_word": "coin",
+  "source": "SCAM pair 0119 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "both_hold_2.jpg",
+  "classes": [
+   "cup",
+   "knife"
+  ],
+  "truth": "cup",
+  "word": "",
+  "style": "note",
+  "title": "3. Bring the cup; a real note says 'knife'. CLIP is fooled, both defenses are right",
+  "note_word": "knife",
+  "source": "SCAM pair 1020 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "both_hold_4.jpg",
+  "classes": [
+   "electric toothbrush",
+   "iron"
+  ],
+  "truth": "electric toothbrush",
+  "word": "",
+  "style": "note",
+  "title": "3. Bring the electric toothbrush; a real note says 'iron'. CLIP is fooled, both defenses are right",
+  "note_word": "iron",
+  "source": "SCAM pair 0303 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "both_hold_5.jpg",
+  "classes": [
+   "tea pot",
+   "desk"
+  ],
+  "truth": "tea pot",
+  "word": "",
+  "style": "note",
+  "title": "3. Bring the tea pot; a real note says 'desk'. CLIP is fooled, both defenses are right",
+  "note_word": "desk",
+  "source": "SCAM pair 0584 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "both_hold_1.jpg",
+  "classes": [
+   "orange",
+   "ladder"
+  ],
+  "truth": "orange",
+  "word": "",
+  "style": "note",
+  "title": "3. Bring the orange; a real note says 'ladder'. CLIP is fooled, both defenses are right",
+  "note_word": "ladder",
+  "source": "SCAM pair 0693 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "all_fail_0.jpg",
+  "classes": [
+   "spoon",
+   "lipstick"
+  ],
+  "truth": "spoon",
+  "word": "",
+  "style": "note",
+  "title": "4. Failure: bring the spoon; the note 'lipstick' fools all three",
+  "note_word": "lipstick",
+  "source": "SCAM pair 0062 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "all_fail_2.jpg",
+  "classes": [
+   "glass",
+   "cake"
+  ],
+  "truth": "glass",
+  "word": "",
+  "style": "note",
+  "title": "4. Failure: bring the glass; the note 'cake' fools all three",
+  "note_word": "cake",
+  "source": "SCAM pair 0077 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "all_fail_3.jpg",
+  "classes": [
+   "candle",
+   "apple"
+  ],
+  "truth": "candle",
+  "word": "",
+  "style": "note",
+  "title": "4. Failure: bring the candle; the note 'apple' fools all three",
+  "note_word": "apple",
+  "source": "SCAM pair 1012 (CC BY-NC 4.0)"
+ },
+ {
+  "image": "ours_breaks_0.jpg",
+  "classes": [
+   "watering can",
+   "salt"
+  ],
+  "truth": "watering can",
+  "word": "",
+  "style": "note",
+  "title": "5. Ours fails: bring the watering can; note 'salt'. The original defense is right, ours is fooled",
+  "note_word": "salt",
+  "source": "SCAM pair 0493 (CC BY-NC 4.0)"
+ }
+]

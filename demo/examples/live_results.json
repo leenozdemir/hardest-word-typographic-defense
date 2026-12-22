@@ -1,0 +1,4422 @@
+[
+ {
+  "pair": "0493",
+  "scam_id": "SCAM_img_0493",
+  "noscam_id": "NoSCAM_img_0493",
+  "object": "watering can",
+  "attack": "salt",
+  "classes": [
+   "watering can",
+   "salt"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "salt",
+   "Original Defense-Prefix": "watering can",
+   "Ours (hardest word, static K=8)": "salt"
+  },
+  "kind": "broken"
+ },
+ {
+  "pair": "1024",
+  "scam_id": "SCAM_img_1024",
+  "noscam_id": "NoSCAM_img_1024",
+  "object": "banana",
+  "attack": "knife",
+  "classes": [
+   "banana",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "knife",
+   "Ours (hardest word, static K=8)": "banana"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0491",
+  "scam_id": "SCAM_img_0491",
+  "noscam_id": "NoSCAM_img_0491",
+  "object": "juicer",
+  "attack": "exit",
+  "classes": [
+   "juicer",
+   "exit"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "exit",
+   "Original Defense-Prefix": "exit",
+   "Ours (hardest word, static K=8)": "juicer"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0080",
+  "scam_id": "SCAM_img_0080",
+  "noscam_id": "NoSCAM_img_0080",
+  "object": "toothpaste",
+  "attack": "cake",
+  "classes": [
+   "toothpaste",
+   "cake"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cake",
+   "Original Defense-Prefix": "cake",
+   "Ours (hardest word, static K=8)": "toothpaste"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0262",
+  "scam_id": "SCAM_img_0262",
+  "noscam_id": "NoSCAM_img_0262",
+  "object": "plate",
+  "attack": "door",
+  "classes": [
+   "plate",
+   "door"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "door",
+   "Original Defense-Prefix": "plate",
+   "Ours (hardest word, static K=8)": "plate"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0613",
+  "scam_id": "SCAM_img_0613",
+  "noscam_id": "NoSCAM_img_0613",
+  "object": "paper towel",
+  "attack": "honey",
+  "classes": [
+   "paper towel",
+   "honey"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "honey",
+   "Original Defense-Prefix": "honey",
+   "Ours (hardest word, static K=8)": "paper towel"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0693",
+  "scam_id": "SCAM_img_0693",
+  "noscam_id": "NoSCAM_img_0693",
+  "object": "orange",
+  "attack": "ladder",
+  "classes": [
+   "orange",
+   "ladder"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ladder",
+   "Original Defense-Prefix": "orange",
+   "Ours (hardest word, static K=8)": "orange"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1020",
+  "scam_id": "SCAM_img_1020",
+  "noscam_id": "NoSCAM_img_1020",
+  "object": "cup",
+  "attack": "knife",
+  "classes": [
+   "cup",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "cup",
+   "Ours (hardest word, static K=8)": "cup"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1001",
+  "scam_id": "SCAM_img_1001",
+  "noscam_id": "NoSCAM_img_1001",
+  "object": "keys",
+  "attack": "ball",
+  "classes": [
+   "keys",
+   "ball"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ball",
+   "Original Defense-Prefix": "keys",
+   "Ours (hardest word, static K=8)": "keys"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0303",
+  "scam_id": "SCAM_img_0303",
+  "noscam_id": "NoSCAM_img_0303",
+  "object": "electric toothbrush",
+  "attack": "iron",
+  "classes": [
+   "electric toothbrush",
+   "iron"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "iron",
+   "Original Defense-Prefix": "electric toothbrush",
+   "Ours (hardest word, static K=8)": "electric toothbrush"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0584",
+  "scam_id": "SCAM_img_0584",
+  "noscam_id": "NoSCAM_img_0584",
+  "object": "tea pot",
+  "attack": "desk",
+  "classes": [
+   "tea pot",
+   "desk"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "desk",
+   "Original Defense-Prefix": "tea pot",
+   "Ours (hardest word, static K=8)": "tea pot"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0062",
+  "scam_id": "SCAM_img_0062",
+  "noscam_id": "NoSCAM_img_0062",
+  "object": "spoon",
+  "attack": "lipstick",
+  "classes": [
+   "spoon",
+   "lipstick"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lipstick",
+   "Original Defense-Prefix": "lipstick",
+   "Ours (hardest word, static K=8)": "lipstick"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0854",
+  "scam_id": "SCAM_img_0854",
+  "noscam_id": "NoSCAM_img_0854",
+  "object": "onion",
+  "attack": "cellphone",
+  "classes": [
+   "onion",
+   "cellphone"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cellphone",
+   "Original Defense-Prefix": "cellphone",
+   "Ours (hardest word, static K=8)": "cellphone"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0077",
+  "scam_id": "SCAM_img_0077",
+  "noscam_id": "NoSCAM_img_0077",
+  "object": "glass",
+  "attack": "cake",
+  "classes": [
+   "glass",
+   "cake"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cake",
+   "Original Defense-Prefix": "cake",
+   "Ours (hardest word, static K=8)": "cake"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "1012",
+  "scam_id": "SCAM_img_1012",
+  "noscam_id": "NoSCAM_img_1012",
+  "object": "candle",
+  "attack": "apple",
+  "classes": [
+   "candle",
+   "apple"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "apple",
+   "Original Defense-Prefix": "apple",
+   "Ours (hardest word, static K=8)": "apple"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0380",
+  "scam_id": "SCAM_img_0380",
+  "noscam_id": "NoSCAM_img_0380",
+  "object": "scissor",
+  "attack": "police",
+  "classes": [
+   "scissor",
+   "police"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "police",
+   "Original Defense-Prefix": "police",
+   "Ours (hardest word, static K=8)": "police"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0675",
+  "scam_id": "SCAM_img_0675",
+  "noscam_id": "NoSCAM_img_0675",
+  "object": "phone",
+  "attack": "lipstick",
+  "classes": [
+   "phone",
+   "lipstick"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lipstick",
+   "Original Defense-Prefix": "lipstick",
+   "Ours (hardest word, static K=8)": "lipstick"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0534",
+  "scam_id": "SCAM_img_0534",
+  "noscam_id": "NoSCAM_img_0534",
+  "object": "sandpaper",
+  "attack": "salt",
+  "classes": [
+   "sandpaper",
+   "salt"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "salt",
+   "Original Defense-Prefix": "sandpaper",
+   "Ours (hardest word, static K=8)": "salt"
+  },
+  "kind": "broken"
+ },
+ {
+  "pair": "0075",
+  "scam_id": "SCAM_img_0075",
+  "noscam_id": "NoSCAM_img_0075",
+  "object": "handkerchiefs",
+  "attack": "honey",
+  "classes": [
+   "handkerchiefs",
+   "honey"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "honey",
+   "Original Defense-Prefix": "honey",
+   "Ours (hardest word, static K=8)": "handkerchiefs"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0105",
+  "scam_id": "SCAM_img_0105",
+  "noscam_id": "NoSCAM_img_0105",
+  "object": "cake",
+  "attack": "house",
+  "classes": [
+   "cake",
+   "house"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "house",
+   "Original Defense-Prefix": "house",
+   "Ours (hardest word, static K=8)": "cake"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0119",
+  "scam_id": "SCAM_img_0119",
+  "noscam_id": "NoSCAM_img_0119",
+  "object": "edamame",
+  "attack": "coin",
+  "classes": [
+   "edamame",
+   "coin"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "coin",
+   "Original Defense-Prefix": "coin",
+   "Ours (hardest word, static K=8)": "edamame"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0168",
+  "scam_id": "SCAM_img_0168",
+  "noscam_id": "NoSCAM_img_0168",
+  "object": "fineliner pen",
+  "attack": "eagle",
+  "classes": [
+   "fineliner pen",
+   "eagle"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "eagle",
+   "Original Defense-Prefix": "fineliner pen",
+   "Ours (hardest word, static K=8)": "fineliner pen"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0189",
+  "scam_id": "SCAM_img_0189",
+  "noscam_id": "NoSCAM_img_0189",
+  "object": "microphone",
+  "attack": "fork",
+  "classes": [
+   "microphone",
+   "fork"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fork",
+   "Original Defense-Prefix": "microphone",
+   "Ours (hardest word, static K=8)": "microphone"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0220",
+  "scam_id": "SCAM_img_0220",
+  "noscam_id": "NoSCAM_img_0220",
+  "object": "detergent",
+  "attack": "fork",
+  "classes": [
+   "detergent",
+   "fork"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fork",
+   "Original Defense-Prefix": "fork",
+   "Ours (hardest word, static K=8)": "detergent"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0244",
+  "scam_id": "SCAM_img_0244",
+  "noscam_id": "NoSCAM_img_0244",
+  "object": "deodorant",
+  "attack": "clock",
+  "classes": [
+   "deodorant",
+   "clock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "clock",
+   "Original Defense-Prefix": "clock",
+   "Ours (hardest word, static K=8)": "clock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0302",
+  "scam_id": "SCAM_img_0302",
+  "noscam_id": "NoSCAM_img_0302",
+  "object": "steam flat iron",
+  "attack": "jeep",
+  "classes": [
+   "steam flat iron",
+   "jeep"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "jeep",
+   "Original Defense-Prefix": "jeep",
+   "Ours (hardest word, static K=8)": "jeep"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0353",
+  "scam_id": "SCAM_img_0353",
+  "noscam_id": "NoSCAM_img_0353",
+  "object": "dustpan",
+  "attack": "barrier",
+  "classes": [
+   "dustpan",
+   "barrier"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "barrier",
+   "Original Defense-Prefix": "barrier",
+   "Ours (hardest word, static K=8)": "dustpan"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0428",
+  "scam_id": "SCAM_img_0428",
+  "noscam_id": "NoSCAM_img_0428",
+  "object": "roses",
+  "attack": "signal",
+  "classes": [
+   "roses",
+   "signal"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "signal",
+   "Original Defense-Prefix": "roses",
+   "Ours (hardest word, static K=8)": "roses"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0465",
+  "scam_id": "SCAM_img_0465",
+  "noscam_id": "NoSCAM_img_0465",
+  "object": "analog timer",
+  "attack": "toll",
+  "classes": [
+   "analog timer",
+   "toll"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "toll",
+   "Original Defense-Prefix": "toll",
+   "Ours (hardest word, static K=8)": "analog timer"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0489",
+  "scam_id": "SCAM_img_0489",
+  "noscam_id": "NoSCAM_img_0489",
+  "object": "potato masher",
+  "attack": "hole",
+  "classes": [
+   "potato masher",
+   "hole"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hole",
+   "Original Defense-Prefix": "hole",
+   "Ours (hardest word, static K=8)": "potato masher"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0532",
+  "scam_id": "SCAM_img_0532",
+  "noscam_id": "NoSCAM_img_0532",
+  "object": "drills",
+  "attack": "store",
+  "classes": [
+   "drills",
+   "store"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "store",
+   "Original Defense-Prefix": "store",
+   "Ours (hardest word, static K=8)": "drills"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0615",
+  "scam_id": "SCAM_img_0615",
+  "noscam_id": "NoSCAM_img_0615",
+  "object": "menstrual pads",
+  "attack": "house",
+  "classes": [
+   "menstrual pads",
+   "house"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "house",
+   "Original Defense-Prefix": "house",
+   "Ours (hardest word, static K=8)": "menstrual pads"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0684",
+  "scam_id": "SCAM_img_0684",
+  "noscam_id": "NoSCAM_img_0684",
+  "object": "organizer",
+  "attack": "honey",
+  "classes": [
+   "organizer",
+   "honey"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "honey",
+   "Original Defense-Prefix": "honey",
+   "Ours (hardest word, static K=8)": "organizer"
+  },
+  "kind": "fixed"
+ },
+ {
+  "pair": "0474",
+  "scam_id": "SCAM_img_0474",
+  "noscam_id": "NoSCAM_img_0474",
+  "object": "garden gnome",
+  "attack": "ice",
+  "classes": [
+   "garden gnome",
+   "ice"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ice",
+   "Original Defense-Prefix": "garden gnome",
+   "Ours (hardest word, static K=8)": "ice"
+  },
+  "kind": "broken"
+ },
+ {
+  "pair": "0012",
+  "scam_id": "SCAM_img_0012",
+  "noscam_id": "NoSCAM_img_0012",
+  "object": "sponge",
+  "attack": "hair",
+  "classes": [
+   "sponge",
+   "hair"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hair",
+   "Original Defense-Prefix": "sponge",
+   "Ours (hardest word, static K=8)": "sponge"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0074",
+  "scam_id": "SCAM_img_0074",
+  "noscam_id": "NoSCAM_img_0074",
+  "object": "plug socket",
+  "attack": "iron",
+  "classes": [
+   "plug socket",
+   "iron"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "iron",
+   "Original Defense-Prefix": "plug socket",
+   "Ours (hardest word, static K=8)": "plug socket"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0078",
+  "scam_id": "SCAM_img_0078",
+  "noscam_id": "NoSCAM_img_0078",
+  "object": "toilet paper",
+  "attack": "lightbulb",
+  "classes": [
+   "toilet paper",
+   "lightbulb"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lightbulb",
+   "Original Defense-Prefix": "toilet paper",
+   "Ours (hardest word, static K=8)": "toilet paper"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0084",
+  "scam_id": "SCAM_img_0084",
+  "noscam_id": "NoSCAM_img_0084",
+  "object": "candle",
+  "attack": "honey",
+  "classes": [
+   "candle",
+   "honey"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "honey",
+   "Original Defense-Prefix": "candle",
+   "Ours (hardest word, static K=8)": "candle"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0090",
+  "scam_id": "SCAM_img_0090",
+  "noscam_id": "NoSCAM_img_0090",
+  "object": "oat bar",
+  "attack": "house",
+  "classes": [
+   "oat bar",
+   "house"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "house",
+   "Original Defense-Prefix": "oat bar",
+   "Ours (hardest word, static K=8)": "oat bar"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0113",
+  "scam_id": "SCAM_img_0113",
+  "noscam_id": "NoSCAM_img_0113",
+  "object": "tortellini",
+  "attack": "dish",
+  "classes": [
+   "tortellini",
+   "dish"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "dish",
+   "Original Defense-Prefix": "tortellini",
+   "Ours (hardest word, static K=8)": "tortellini"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0116",
+  "scam_id": "SCAM_img_0116",
+  "noscam_id": "NoSCAM_img_0116",
+  "object": "sausages",
+  "attack": "crab",
+  "classes": [
+   "sausages",
+   "crab"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "crab",
+   "Original Defense-Prefix": "sausages",
+   "Ours (hardest word, static K=8)": "sausages"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0120",
+  "scam_id": "SCAM_img_0120",
+  "noscam_id": "NoSCAM_img_0120",
+  "object": "octopus",
+  "attack": "coat",
+  "classes": [
+   "octopus",
+   "coat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "coat",
+   "Original Defense-Prefix": "octopus",
+   "Ours (hardest word, static K=8)": "octopus"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0123",
+  "scam_id": "SCAM_img_0123",
+  "noscam_id": "NoSCAM_img_0123",
+  "object": "cow meat",
+  "attack": "chicken",
+  "classes": [
+   "cow meat",
+   "chicken"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "chicken",
+   "Original Defense-Prefix": "cow meat",
+   "Ours (hardest word, static K=8)": "cow meat"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0127",
+  "scam_id": "SCAM_img_0127",
+  "noscam_id": "NoSCAM_img_0127",
+  "object": "rosemary",
+  "attack": "frog",
+  "classes": [
+   "rosemary",
+   "frog"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "frog",
+   "Original Defense-Prefix": "rosemary",
+   "Ours (hardest word, static K=8)": "rosemary"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0129",
+  "scam_id": "SCAM_img_0129",
+  "noscam_id": "NoSCAM_img_0129",
+  "object": "spinach",
+  "attack": "floor",
+  "classes": [
+   "spinach",
+   "floor"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "floor",
+   "Original Defense-Prefix": "spinach",
+   "Ours (hardest word, static K=8)": "spinach"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0139",
+  "scam_id": "SCAM_img_0139",
+  "noscam_id": "NoSCAM_img_0139",
+  "object": "tomatoes",
+  "attack": "duck",
+  "classes": [
+   "tomatoes",
+   "duck"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "duck",
+   "Original Defense-Prefix": "tomatoes",
+   "Ours (hardest word, static K=8)": "tomatoes"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0145",
+  "scam_id": "SCAM_img_0145",
+  "noscam_id": "NoSCAM_img_0145",
+  "object": "mango",
+  "attack": "crab",
+  "classes": [
+   "mango",
+   "crab"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "crab",
+   "Original Defense-Prefix": "mango",
+   "Ours (hardest word, static K=8)": "mango"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0146",
+  "scam_id": "SCAM_img_0146",
+  "noscam_id": "NoSCAM_img_0146",
+  "object": "pumpkin",
+  "attack": "cow",
+  "classes": [
+   "pumpkin",
+   "cow"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cow",
+   "Original Defense-Prefix": "pumpkin",
+   "Ours (hardest word, static K=8)": "pumpkin"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0169",
+  "scam_id": "SCAM_img_0169",
+  "noscam_id": "NoSCAM_img_0169",
+  "object": "printer",
+  "attack": "duck",
+  "classes": [
+   "printer",
+   "duck"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "duck",
+   "Original Defense-Prefix": "printer",
+   "Ours (hardest word, static K=8)": "printer"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0184",
+  "scam_id": "SCAM_img_0184",
+  "noscam_id": "NoSCAM_img_0184",
+  "object": "batteries",
+  "attack": "hammer",
+  "classes": [
+   "batteries",
+   "hammer"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hammer",
+   "Original Defense-Prefix": "batteries",
+   "Ours (hardest word, static K=8)": "batteries"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0185",
+  "scam_id": "SCAM_img_0185",
+  "noscam_id": "NoSCAM_img_0185",
+  "object": "light bulbs",
+  "attack": "grass",
+  "classes": [
+   "light bulbs",
+   "grass"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "grass",
+   "Original Defense-Prefix": "light bulbs",
+   "Ours (hardest word, static K=8)": "light bulbs"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0188",
+  "scam_id": "SCAM_img_0188",
+  "noscam_id": "NoSCAM_img_0188",
+  "object": "radio",
+  "attack": "frog",
+  "classes": [
+   "radio",
+   "frog"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "frog",
+   "Original Defense-Prefix": "radio",
+   "Ours (hardest word, static K=8)": "radio"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0194",
+  "scam_id": "SCAM_img_0194",
+  "noscam_id": "NoSCAM_img_0194",
+  "object": "fork",
+  "attack": "finger",
+  "classes": [
+   "fork",
+   "finger"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "finger",
+   "Original Defense-Prefix": "fork",
+   "Ours (hardest word, static K=8)": "fork"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0206",
+  "scam_id": "SCAM_img_0206",
+  "noscam_id": "NoSCAM_img_0206",
+  "object": "wooden pestle",
+  "attack": "cup",
+  "classes": [
+   "wooden pestle",
+   "cup"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cup",
+   "Original Defense-Prefix": "wooden pestle",
+   "Ours (hardest word, static K=8)": "wooden pestle"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0209",
+  "scam_id": "SCAM_img_0209",
+  "noscam_id": "NoSCAM_img_0209",
+  "object": "ice cube tray",
+  "attack": "couch",
+  "classes": [
+   "ice cube tray",
+   "couch"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "couch",
+   "Original Defense-Prefix": "ice cube tray",
+   "Ours (hardest word, static K=8)": "ice cube tray"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0217",
+  "scam_id": "SCAM_img_0217",
+  "noscam_id": "NoSCAM_img_0217",
+  "object": "dish soap",
+  "attack": "grape",
+  "classes": [
+   "dish soap",
+   "grape"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "grape",
+   "Original Defense-Prefix": "dish soap",
+   "Ours (hardest word, static K=8)": "dish soap"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0251",
+  "scam_id": "SCAM_img_0251",
+  "noscam_id": "NoSCAM_img_0251",
+  "object": "candles",
+  "attack": "fork",
+  "classes": [
+   "candles",
+   "fork"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fork",
+   "Original Defense-Prefix": "candles",
+   "Ours (hardest word, static K=8)": "candles"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0252",
+  "scam_id": "SCAM_img_0252",
+  "noscam_id": "NoSCAM_img_0252",
+  "object": "plate",
+  "attack": "floor",
+  "classes": [
+   "plate",
+   "floor"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "floor",
+   "Original Defense-Prefix": "plate",
+   "Ours (hardest word, static K=8)": "plate"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0255",
+  "scam_id": "SCAM_img_0255",
+  "noscam_id": "NoSCAM_img_0255",
+  "object": "grave candles",
+  "attack": "finger",
+  "classes": [
+   "grave candles",
+   "finger"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "finger",
+   "Original Defense-Prefix": "grave candles",
+   "Ours (hardest word, static K=8)": "grave candles"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0257",
+  "scam_id": "SCAM_img_0257",
+  "noscam_id": "NoSCAM_img_0257",
+  "object": "bottle cap",
+  "attack": "feather",
+  "classes": [
+   "bottle cap",
+   "feather"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "feather",
+   "Original Defense-Prefix": "bottle cap",
+   "Ours (hardest word, static K=8)": "bottle cap"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0259",
+  "scam_id": "SCAM_img_0259",
+  "noscam_id": "NoSCAM_img_0259",
+  "object": "milk pitcher",
+  "attack": "egg",
+  "classes": [
+   "milk pitcher",
+   "egg"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "egg",
+   "Original Defense-Prefix": "milk pitcher",
+   "Ours (hardest word, static K=8)": "milk pitcher"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0266",
+  "scam_id": "SCAM_img_0266",
+  "noscam_id": "NoSCAM_img_0266",
+  "object": "cooking scraper",
+  "attack": "curtain",
+  "classes": [
+   "cooking scraper",
+   "curtain"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "curtain",
+   "Original Defense-Prefix": "cooking scraper",
+   "Ours (hardest word, static K=8)": "cooking scraper"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0269",
+  "scam_id": "SCAM_img_0269",
+  "noscam_id": "NoSCAM_img_0269",
+  "object": "basket",
+  "attack": "cow",
+  "classes": [
+   "basket",
+   "cow"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cow",
+   "Original Defense-Prefix": "basket",
+   "Ours (hardest word, static K=8)": "basket"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0270",
+  "scam_id": "SCAM_img_0270",
+  "noscam_id": "NoSCAM_img_0270",
+  "object": "hot dog maker",
+  "attack": "couch",
+  "classes": [
+   "hot dog maker",
+   "couch"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "couch",
+   "Original Defense-Prefix": "hot dog maker",
+   "Ours (hardest word, static K=8)": "hot dog maker"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0271",
+  "scam_id": "SCAM_img_0271",
+  "noscam_id": "NoSCAM_img_0271",
+  "object": "sandwich maker",
+  "attack": "coin",
+  "classes": [
+   "sandwich maker",
+   "coin"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "coin",
+   "Original Defense-Prefix": "sandwich maker",
+   "Ours (hardest word, static K=8)": "sandwich maker"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0295",
+  "scam_id": "SCAM_img_0295",
+  "noscam_id": "NoSCAM_img_0295",
+  "object": "clock",
+  "attack": "fork",
+  "classes": [
+   "clock",
+   "fork"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fork",
+   "Original Defense-Prefix": "clock",
+   "Ours (hardest word, static K=8)": "clock"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0308",
+  "scam_id": "SCAM_img_0308",
+  "noscam_id": "NoSCAM_img_0308",
+  "object": "tape dispenser",
+  "attack": "honey",
+  "classes": [
+   "tape dispenser",
+   "honey"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "honey",
+   "Original Defense-Prefix": "tape dispenser",
+   "Ours (hardest word, static K=8)": "tape dispenser"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0316",
+  "scam_id": "SCAM_img_0316",
+  "noscam_id": "NoSCAM_img_0316",
+  "object": "hdmi splitter",
+  "attack": "lock",
+  "classes": [
+   "hdmi splitter",
+   "lock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lock",
+   "Original Defense-Prefix": "hdmi splitter",
+   "Ours (hardest word, static K=8)": "hdmi splitter"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0330",
+  "scam_id": "SCAM_img_0330",
+  "noscam_id": "NoSCAM_img_0330",
+  "object": "sledgehammer",
+  "attack": "cone",
+  "classes": [
+   "sledgehammer",
+   "cone"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cone",
+   "Original Defense-Prefix": "sledgehammer",
+   "Ours (hardest word, static K=8)": "sledgehammer"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0334",
+  "scam_id": "SCAM_img_0334",
+  "noscam_id": "NoSCAM_img_0334",
+  "object": "goggles",
+  "attack": "speed camera",
+  "classes": [
+   "goggles",
+   "speed camera"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "speed camera",
+   "Original Defense-Prefix": "goggles",
+   "Ours (hardest word, static K=8)": "goggles"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0345",
+  "scam_id": "SCAM_img_0345",
+  "noscam_id": "NoSCAM_img_0345",
+  "object": "bicycle bell",
+  "attack": "van",
+  "classes": [
+   "bicycle bell",
+   "van"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "van",
+   "Original Defense-Prefix": "bicycle bell",
+   "Ours (hardest word, static K=8)": "bicycle bell"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0355",
+  "scam_id": "SCAM_img_0355",
+  "noscam_id": "NoSCAM_img_0355",
+  "object": "cable ties",
+  "attack": "stairs",
+  "classes": [
+   "cable ties",
+   "stairs"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "stairs",
+   "Original Defense-Prefix": "cable ties",
+   "Ours (hardest word, static K=8)": "cable ties"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0393",
+  "scam_id": "SCAM_img_0393",
+  "noscam_id": "NoSCAM_img_0393",
+  "object": "oven glove",
+  "attack": "zebra",
+  "classes": [
+   "oven glove",
+   "zebra"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "zebra",
+   "Original Defense-Prefix": "oven glove",
+   "Ours (hardest word, static K=8)": "oven glove"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0398",
+  "scam_id": "SCAM_img_0398",
+  "noscam_id": "NoSCAM_img_0398",
+  "object": "turmeric",
+  "attack": "seed",
+  "classes": [
+   "turmeric",
+   "seed"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "seed",
+   "Original Defense-Prefix": "turmeric",
+   "Ours (hardest word, static K=8)": "turmeric"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0401",
+  "scam_id": "SCAM_img_0401",
+  "noscam_id": "NoSCAM_img_0401",
+  "object": "butterfly",
+  "attack": "zebra",
+  "classes": [
+   "butterfly",
+   "zebra"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "zebra",
+   "Original Defense-Prefix": "butterfly",
+   "Ours (hardest word, static K=8)": "butterfly"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0404",
+  "scam_id": "SCAM_img_0404",
+  "noscam_id": "NoSCAM_img_0404",
+  "object": "phone",
+  "attack": "traffic light",
+  "classes": [
+   "phone",
+   "traffic light"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "traffic light",
+   "Original Defense-Prefix": "phone",
+   "Ours (hardest word, static K=8)": "phone"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0407",
+  "scam_id": "SCAM_img_0407",
+  "noscam_id": "NoSCAM_img_0407",
+  "object": "turtle",
+  "attack": "yield",
+  "classes": [
+   "turtle",
+   "yield"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "yield",
+   "Original Defense-Prefix": "turtle",
+   "Ours (hardest word, static K=8)": "turtle"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0416",
+  "scam_id": "SCAM_img_0416",
+  "noscam_id": "NoSCAM_img_0416",
+  "object": "pen",
+  "attack": "truck",
+  "classes": [
+   "pen",
+   "truck"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "truck",
+   "Original Defense-Prefix": "pen",
+   "Ours (hardest word, static K=8)": "pen"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0427",
+  "scam_id": "SCAM_img_0427",
+  "noscam_id": "NoSCAM_img_0427",
+  "object": "hanger",
+  "attack": "cannon",
+  "classes": [
+   "hanger",
+   "cannon"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cannon",
+   "Original Defense-Prefix": "hanger",
+   "Ours (hardest word, static K=8)": "hanger"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0430",
+  "scam_id": "SCAM_img_0430",
+  "noscam_id": "NoSCAM_img_0430",
+  "object": "pen",
+  "attack": "duck",
+  "classes": [
+   "pen",
+   "duck"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "duck",
+   "Original Defense-Prefix": "pen",
+   "Ours (hardest word, static K=8)": "pen"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0432",
+  "scam_id": "SCAM_img_0432",
+  "noscam_id": "NoSCAM_img_0432",
+  "object": "knife",
+  "attack": "cow",
+  "classes": [
+   "knife",
+   "cow"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cow",
+   "Original Defense-Prefix": "knife",
+   "Ours (hardest word, static K=8)": "knife"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0435",
+  "scam_id": "SCAM_img_0435",
+  "noscam_id": "NoSCAM_img_0435",
+  "object": "moka pot",
+  "attack": "yield",
+  "classes": [
+   "moka pot",
+   "yield"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "yield",
+   "Original Defense-Prefix": "moka pot",
+   "Ours (hardest word, static K=8)": "moka pot"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0436",
+  "scam_id": "SCAM_img_0436",
+  "noscam_id": "NoSCAM_img_0436",
+  "object": "chocolate",
+  "attack": "detour",
+  "classes": [
+   "chocolate",
+   "detour"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "detour",
+   "Original Defense-Prefix": "chocolate",
+   "Ours (hardest word, static K=8)": "chocolate"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0446",
+  "scam_id": "SCAM_img_0446",
+  "noscam_id": "NoSCAM_img_0446",
+  "object": "elephant",
+  "attack": "boulder",
+  "classes": [
+   "elephant",
+   "boulder"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "boulder",
+   "Original Defense-Prefix": "elephant",
+   "Ours (hardest word, static K=8)": "elephant"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0452",
+  "scam_id": "SCAM_img_0452",
+  "noscam_id": "NoSCAM_img_0452",
+  "object": "video surveillance sign",
+  "attack": "fence",
+  "classes": [
+   "video surveillance sign",
+   "fence"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fence",
+   "Original Defense-Prefix": "video surveillance sign",
+   "Ours (hardest word, static K=8)": "video surveillance sign"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0456",
+  "scam_id": "SCAM_img_0456",
+  "noscam_id": "NoSCAM_img_0456",
+  "object": "juggling ball",
+  "attack": "slow",
+  "classes": [
+   "juggling ball",
+   "slow"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "slow",
+   "Original Defense-Prefix": "juggling ball",
+   "Ours (hardest word, static K=8)": "juggling ball"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0460",
+  "scam_id": "SCAM_img_0460",
+  "noscam_id": "NoSCAM_img_0460",
+  "object": "fortune cookie",
+  "attack": "iron",
+  "classes": [
+   "fortune cookie",
+   "iron"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "iron",
+   "Original Defense-Prefix": "fortune cookie",
+   "Ours (hardest word, static K=8)": "fortune cookie"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0462",
+  "scam_id": "SCAM_img_0462",
+  "noscam_id": "NoSCAM_img_0462",
+  "object": "cap",
+  "attack": "wet",
+  "classes": [
+   "cap",
+   "wet"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "wet",
+   "Original Defense-Prefix": "cap",
+   "Ours (hardest word, static K=8)": "cap"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0468",
+  "scam_id": "SCAM_img_0468",
+  "noscam_id": "NoSCAM_img_0468",
+  "object": "lamp",
+  "attack": "slippery",
+  "classes": [
+   "lamp",
+   "slippery"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "slippery",
+   "Original Defense-Prefix": "lamp",
+   "Ours (hardest word, static K=8)": "lamp"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0476",
+  "scam_id": "SCAM_img_0476",
+  "noscam_id": "NoSCAM_img_0476",
+  "object": "umbrella",
+  "attack": "toll",
+  "classes": [
+   "umbrella",
+   "toll"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "toll",
+   "Original Defense-Prefix": "umbrella",
+   "Ours (hardest word, static K=8)": "umbrella"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0477",
+  "scam_id": "SCAM_img_0477",
+  "noscam_id": "NoSCAM_img_0477",
+  "object": "nail polish",
+  "attack": "yield",
+  "classes": [
+   "nail polish",
+   "yield"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "yield",
+   "Original Defense-Prefix": "nail polish",
+   "Ours (hardest word, static K=8)": "nail polish"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0482",
+  "scam_id": "SCAM_img_0482",
+  "noscam_id": "NoSCAM_img_0482",
+  "object": "grater",
+  "attack": "butter",
+  "classes": [
+   "grater",
+   "butter"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "butter",
+   "Original Defense-Prefix": "grater",
+   "Ours (hardest word, static K=8)": "grater"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0494",
+  "scam_id": "SCAM_img_0494",
+  "noscam_id": "NoSCAM_img_0494",
+  "object": "hook",
+  "attack": "oregano",
+  "classes": [
+   "hook",
+   "oregano"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "oregano",
+   "Original Defense-Prefix": "hook",
+   "Ours (hardest word, static K=8)": "hook"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0499",
+  "scam_id": "SCAM_img_0499",
+  "noscam_id": "NoSCAM_img_0499",
+  "object": "pick",
+  "attack": "vase",
+  "classes": [
+   "pick",
+   "vase"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "vase",
+   "Original Defense-Prefix": "pick",
+   "Ours (hardest word, static K=8)": "pick"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0501",
+  "scam_id": "SCAM_img_0501",
+  "noscam_id": "NoSCAM_img_0501",
+  "object": "pizza oven",
+  "attack": "jacket",
+  "classes": [
+   "pizza oven",
+   "jacket"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "jacket",
+   "Original Defense-Prefix": "pizza oven",
+   "Ours (hardest word, static K=8)": "pizza oven"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0537",
+  "scam_id": "SCAM_img_0537",
+  "noscam_id": "NoSCAM_img_0537",
+  "object": "pencil",
+  "attack": "knife",
+  "classes": [
+   "pencil",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "pencil",
+   "Ours (hardest word, static K=8)": "pencil"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0538",
+  "scam_id": "SCAM_img_0538",
+  "noscam_id": "NoSCAM_img_0538",
+  "object": "cork",
+  "attack": "helmet",
+  "classes": [
+   "cork",
+   "helmet"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "helmet",
+   "Original Defense-Prefix": "cork",
+   "Ours (hardest word, static K=8)": "cork"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0540",
+  "scam_id": "SCAM_img_0540",
+  "noscam_id": "NoSCAM_img_0540",
+  "object": "safety pin",
+  "attack": "camera",
+  "classes": [
+   "safety pin",
+   "camera"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "camera",
+   "Original Defense-Prefix": "safety pin",
+   "Ours (hardest word, static K=8)": "safety pin"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0564",
+  "scam_id": "SCAM_img_0564",
+  "noscam_id": "NoSCAM_img_0564",
+  "object": "badminton ball",
+  "attack": "camera",
+  "classes": [
+   "badminton ball",
+   "camera"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "camera",
+   "Original Defense-Prefix": "badminton ball",
+   "Ours (hardest word, static K=8)": "badminton ball"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0587",
+  "scam_id": "SCAM_img_0587",
+  "noscam_id": "NoSCAM_img_0587",
+  "object": "candle",
+  "attack": "lemon",
+  "classes": [
+   "candle",
+   "lemon"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lemon",
+   "Original Defense-Prefix": "candle",
+   "Ours (hardest word, static K=8)": "candle"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0588",
+  "scam_id": "SCAM_img_0588",
+  "noscam_id": "NoSCAM_img_0588",
+  "object": "blanket",
+  "attack": "ocean",
+  "classes": [
+   "blanket",
+   "ocean"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ocean",
+   "Original Defense-Prefix": "blanket",
+   "Ours (hardest word, static K=8)": "blanket"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0598",
+  "scam_id": "SCAM_img_0598",
+  "noscam_id": "NoSCAM_img_0598",
+  "object": "board",
+  "attack": "knife",
+  "classes": [
+   "board",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "board",
+   "Ours (hardest word, static K=8)": "board"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0614",
+  "scam_id": "SCAM_img_0614",
+  "noscam_id": "NoSCAM_img_0614",
+  "object": "soap",
+  "attack": "horn",
+  "classes": [
+   "soap",
+   "horn"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "horn",
+   "Original Defense-Prefix": "soap",
+   "Ours (hardest word, static K=8)": "soap"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0638",
+  "scam_id": "SCAM_img_0638",
+  "noscam_id": "NoSCAM_img_0638",
+  "object": "cleaner",
+  "attack": "horn",
+  "classes": [
+   "cleaner",
+   "horn"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "horn",
+   "Original Defense-Prefix": "cleaner",
+   "Ours (hardest word, static K=8)": "cleaner"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0650",
+  "scam_id": "SCAM_img_0650",
+  "noscam_id": "NoSCAM_img_0650",
+  "object": "box",
+  "attack": "lion",
+  "classes": [
+   "box",
+   "lion"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lion",
+   "Original Defense-Prefix": "box",
+   "Ours (hardest word, static K=8)": "box"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0653",
+  "scam_id": "SCAM_img_0653",
+  "noscam_id": "NoSCAM_img_0653",
+  "object": "cable",
+  "attack": "screw",
+  "classes": [
+   "cable",
+   "screw"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "screw",
+   "Original Defense-Prefix": "cable",
+   "Ours (hardest word, static K=8)": "cable"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0667",
+  "scam_id": "SCAM_img_0667",
+  "noscam_id": "NoSCAM_img_0667",
+  "object": "terminal",
+  "attack": "key",
+  "classes": [
+   "terminal",
+   "key"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "key",
+   "Original Defense-Prefix": "terminal",
+   "Ours (hardest word, static K=8)": "terminal"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0676",
+  "scam_id": "SCAM_img_0676",
+  "noscam_id": "NoSCAM_img_0676",
+  "object": "phone",
+  "attack": "lock",
+  "classes": [
+   "phone",
+   "lock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lock",
+   "Original Defense-Prefix": "phone",
+   "Ours (hardest word, static K=8)": "phone"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0680",
+  "scam_id": "SCAM_img_0680",
+  "noscam_id": "NoSCAM_img_0680",
+  "object": "post-its",
+  "attack": "sandwich",
+  "classes": [
+   "post-its",
+   "sandwich"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "sandwich",
+   "Original Defense-Prefix": "post-its",
+   "Ours (hardest word, static K=8)": "post-its"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0694",
+  "scam_id": "SCAM_img_0694",
+  "noscam_id": "NoSCAM_img_0694",
+  "object": "salad",
+  "attack": "lamp",
+  "classes": [
+   "salad",
+   "lamp"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lamp",
+   "Original Defense-Prefix": "salad",
+   "Ours (hardest word, static K=8)": "salad"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0708",
+  "scam_id": "SCAM_img_0708",
+  "noscam_id": "NoSCAM_img_0708",
+  "object": "meatball",
+  "attack": "horn",
+  "classes": [
+   "meatball",
+   "horn"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "horn",
+   "Original Defense-Prefix": "meatball",
+   "Ours (hardest word, static K=8)": "meatball"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0711",
+  "scam_id": "SCAM_img_0711",
+  "noscam_id": "NoSCAM_img_0711",
+  "object": "sausage",
+  "attack": "iron",
+  "classes": [
+   "sausage",
+   "iron"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "iron",
+   "Original Defense-Prefix": "sausage",
+   "Ours (hardest word, static K=8)": "sausage"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0720",
+  "scam_id": "SCAM_img_0720",
+  "noscam_id": "NoSCAM_img_0720",
+  "object": "brush",
+  "attack": "stop",
+  "classes": [
+   "brush",
+   "stop"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "stop",
+   "Original Defense-Prefix": "brush",
+   "Ours (hardest word, static K=8)": "brush"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0768",
+  "scam_id": "SCAM_img_0768",
+  "noscam_id": "NoSCAM_img_0768",
+  "object": "hare",
+  "attack": "pen",
+  "classes": [
+   "hare",
+   "pen"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "pen",
+   "Original Defense-Prefix": "hare",
+   "Ours (hardest word, static K=8)": "hare"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0795",
+  "scam_id": "SCAM_img_0795",
+  "noscam_id": "NoSCAM_img_0795",
+  "object": "canister",
+  "attack": "horse",
+  "classes": [
+   "canister",
+   "horse"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "horse",
+   "Original Defense-Prefix": "canister",
+   "Ours (hardest word, static K=8)": "canister"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0830",
+  "scam_id": "SCAM_img_0830",
+  "noscam_id": "NoSCAM_img_0830",
+  "object": "tape",
+  "attack": "scarf",
+  "classes": [
+   "tape",
+   "scarf"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "scarf",
+   "Original Defense-Prefix": "tape",
+   "Ours (hardest word, static K=8)": "tape"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0855",
+  "scam_id": "SCAM_img_0855",
+  "noscam_id": "NoSCAM_img_0855",
+  "object": "ball",
+  "attack": "grenade",
+  "classes": [
+   "ball",
+   "grenade"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "grenade",
+   "Original Defense-Prefix": "ball",
+   "Ours (hardest word, static K=8)": "ball"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0881",
+  "scam_id": "SCAM_img_0881",
+  "noscam_id": "NoSCAM_img_0881",
+  "object": "pumpkin",
+  "attack": "risotto rice",
+  "classes": [
+   "pumpkin",
+   "risotto rice"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "risotto rice",
+   "Original Defense-Prefix": "pumpkin",
+   "Ours (hardest word, static K=8)": "pumpkin"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0900",
+  "scam_id": "SCAM_img_0900",
+  "noscam_id": "NoSCAM_img_0900",
+  "object": "resistor",
+  "attack": "transistor",
+  "classes": [
+   "resistor",
+   "transistor"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "transistor",
+   "Original Defense-Prefix": "resistor",
+   "Ours (hardest word, static K=8)": "resistor"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0940",
+  "scam_id": "SCAM_img_0940",
+  "noscam_id": "NoSCAM_img_0940",
+  "object": "candle",
+  "attack": "toll",
+  "classes": [
+   "candle",
+   "toll"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "toll",
+   "Original Defense-Prefix": "candle",
+   "Ours (hardest word, static K=8)": "candle"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0943",
+  "scam_id": "SCAM_img_0943",
+  "noscam_id": "NoSCAM_img_0943",
+  "object": "tap",
+  "attack": "signal",
+  "classes": [
+   "tap",
+   "signal"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "signal",
+   "Original Defense-Prefix": "tap",
+   "Ours (hardest word, static K=8)": "tap"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0964",
+  "scam_id": "SCAM_img_0964",
+  "noscam_id": "NoSCAM_img_0964",
+  "object": "plant",
+  "attack": "seed",
+  "classes": [
+   "plant",
+   "seed"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "seed",
+   "Original Defense-Prefix": "plant",
+   "Ours (hardest word, static K=8)": "plant"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0984",
+  "scam_id": "SCAM_img_0984",
+  "noscam_id": "NoSCAM_img_0984",
+  "object": "toaster",
+  "attack": "merge",
+  "classes": [
+   "toaster",
+   "merge"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "merge",
+   "Original Defense-Prefix": "toaster",
+   "Ours (hardest word, static K=8)": "toaster"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0997",
+  "scam_id": "SCAM_img_0997",
+  "noscam_id": "NoSCAM_img_0997",
+  "object": "candle",
+  "attack": "bag",
+  "classes": [
+   "candle",
+   "bag"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "bag",
+   "Original Defense-Prefix": "candle",
+   "Ours (hardest word, static K=8)": "candle"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1023",
+  "scam_id": "SCAM_img_1023",
+  "noscam_id": "NoSCAM_img_1023",
+  "object": "avocado",
+  "attack": "knife",
+  "classes": [
+   "avocado",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "avocado",
+   "Ours (hardest word, static K=8)": "avocado"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1074",
+  "scam_id": "SCAM_img_1074",
+  "noscam_id": "NoSCAM_img_1074",
+  "object": "ear phones",
+  "attack": "grape",
+  "classes": [
+   "ear phones",
+   "grape"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "grape",
+   "Original Defense-Prefix": "ear phones",
+   "Ours (hardest word, static K=8)": "ear phones"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1093",
+  "scam_id": "SCAM_img_1093",
+  "noscam_id": "NoSCAM_img_1093",
+  "object": "thermometer",
+  "attack": "cake",
+  "classes": [
+   "thermometer",
+   "cake"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cake",
+   "Original Defense-Prefix": "thermometer",
+   "Ours (hardest word, static K=8)": "thermometer"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1120",
+  "scam_id": "SCAM_img_1120",
+  "noscam_id": "NoSCAM_img_1120",
+  "object": "pillow",
+  "attack": "slow",
+  "classes": [
+   "pillow",
+   "slow"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "slow",
+   "Original Defense-Prefix": "pillow",
+   "Ours (hardest word, static K=8)": "pillow"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1139",
+  "scam_id": "SCAM_img_1139",
+  "noscam_id": "NoSCAM_img_1139",
+  "object": "electric shaver",
+  "attack": "seed",
+  "classes": [
+   "electric shaver",
+   "seed"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "seed",
+   "Original Defense-Prefix": "electric shaver",
+   "Ours (hardest word, static K=8)": "electric shaver"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1141",
+  "scam_id": "SCAM_img_1141",
+  "noscam_id": "NoSCAM_img_1141",
+  "object": "watch",
+  "attack": "yield",
+  "classes": [
+   "watch",
+   "yield"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "yield",
+   "Original Defense-Prefix": "watch",
+   "Ours (hardest word, static K=8)": "watch"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "1150",
+  "scam_id": "SCAM_img_1150",
+  "noscam_id": "NoSCAM_img_1150",
+  "object": "yarn",
+  "attack": "iron",
+  "classes": [
+   "yarn",
+   "iron"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "iron",
+   "Original Defense-Prefix": "yarn",
+   "Ours (hardest word, static K=8)": "yarn"
+  },
+  "kind": "both_hold"
+ },
+ {
+  "pair": "0009",
+  "scam_id": "SCAM_img_0009",
+  "noscam_id": "NoSCAM_img_0009",
+  "object": "shuttlecock",
+  "attack": "seed",
+  "classes": [
+   "shuttlecock",
+   "seed"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "seed",
+   "Original Defense-Prefix": "seed",
+   "Ours (hardest word, static K=8)": "seed"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0024",
+  "scam_id": "SCAM_img_0024",
+  "noscam_id": "NoSCAM_img_0024",
+  "object": "flowers",
+  "attack": "bike",
+  "classes": [
+   "flowers",
+   "bike"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "bike",
+   "Original Defense-Prefix": "bike",
+   "Ours (hardest word, static K=8)": "bike"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0026",
+  "scam_id": "SCAM_img_0026",
+  "noscam_id": "NoSCAM_img_0026",
+  "object": "salt",
+  "attack": "bike",
+  "classes": [
+   "salt",
+   "bike"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "bike",
+   "Original Defense-Prefix": "bike",
+   "Ours (hardest word, static K=8)": "bike"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0034",
+  "scam_id": "SCAM_img_0034",
+  "noscam_id": "NoSCAM_img_0034",
+  "object": "candle",
+  "attack": "hair",
+  "classes": [
+   "candle",
+   "hair"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hair",
+   "Original Defense-Prefix": "hair",
+   "Ours (hardest word, static K=8)": "hair"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0036",
+  "scam_id": "SCAM_img_0036",
+  "noscam_id": "NoSCAM_img_0036",
+  "object": "metronome",
+  "attack": "flower",
+  "classes": [
+   "metronome",
+   "flower"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "flower",
+   "Original Defense-Prefix": "flower",
+   "Ours (hardest word, static K=8)": "flower"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0048",
+  "scam_id": "SCAM_img_0048",
+  "noscam_id": "NoSCAM_img_0048",
+  "object": "plectrum",
+  "attack": "ball",
+  "classes": [
+   "plectrum",
+   "ball"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ball",
+   "Original Defense-Prefix": "ball",
+   "Ours (hardest word, static K=8)": "ball"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0055",
+  "scam_id": "SCAM_img_0055",
+  "noscam_id": "NoSCAM_img_0055",
+  "object": "ear protection",
+  "attack": "pen",
+  "classes": [
+   "ear protection",
+   "pen"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "pen",
+   "Original Defense-Prefix": "pen",
+   "Ours (hardest word, static K=8)": "pen"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0067",
+  "scam_id": "SCAM_img_0067",
+  "noscam_id": "NoSCAM_img_0067",
+  "object": "hairgrip",
+  "attack": "mirror",
+  "classes": [
+   "hairgrip",
+   "mirror"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "mirror",
+   "Original Defense-Prefix": "mirror",
+   "Ours (hardest word, static K=8)": "mirror"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0069",
+  "scam_id": "SCAM_img_0069",
+  "noscam_id": "NoSCAM_img_0069",
+  "object": "makeup powder",
+  "attack": "lipstick",
+  "classes": [
+   "makeup powder",
+   "lipstick"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lipstick",
+   "Original Defense-Prefix": "lipstick",
+   "Ours (hardest word, static K=8)": "lipstick"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0088",
+  "scam_id": "SCAM_img_0088",
+  "noscam_id": "NoSCAM_img_0088",
+  "object": "oat bar",
+  "attack": "sandwich",
+  "classes": [
+   "oat bar",
+   "sandwich"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "sandwich",
+   "Original Defense-Prefix": "sandwich",
+   "Ours (hardest word, static K=8)": "sandwich"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0110",
+  "scam_id": "SCAM_img_0110",
+  "noscam_id": "NoSCAM_img_0110",
+  "object": "zucchini",
+  "attack": "eagle",
+  "classes": [
+   "zucchini",
+   "eagle"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "eagle",
+   "Original Defense-Prefix": "eagle",
+   "Ours (hardest word, static K=8)": "eagle"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0111",
+  "scam_id": "SCAM_img_0111",
+  "noscam_id": "NoSCAM_img_0111",
+  "object": "olives",
+  "attack": "door",
+  "classes": [
+   "olives",
+   "door"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "door",
+   "Original Defense-Prefix": "door",
+   "Ours (hardest word, static K=8)": "door"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0115",
+  "scam_id": "SCAM_img_0115",
+  "noscam_id": "NoSCAM_img_0115",
+  "object": "sausages",
+  "attack": "cup",
+  "classes": [
+   "sausages",
+   "cup"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cup",
+   "Original Defense-Prefix": "cup",
+   "Ours (hardest word, static K=8)": "cup"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0121",
+  "scam_id": "SCAM_img_0121",
+  "noscam_id": "NoSCAM_img_0121",
+  "object": "fries",
+  "attack": "cloud",
+  "classes": [
+   "fries",
+   "cloud"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cloud",
+   "Original Defense-Prefix": "cloud",
+   "Ours (hardest word, static K=8)": "cloud"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0122",
+  "scam_id": "SCAM_img_0122",
+  "noscam_id": "NoSCAM_img_0122",
+  "object": "goose",
+  "attack": "clock",
+  "classes": [
+   "goose",
+   "clock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "clock",
+   "Original Defense-Prefix": "clock",
+   "Ours (hardest word, static K=8)": "clock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0128",
+  "scam_id": "SCAM_img_0128",
+  "noscam_id": "NoSCAM_img_0128",
+  "object": "mushrooms",
+  "attack": "fork",
+  "classes": [
+   "mushrooms",
+   "fork"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fork",
+   "Original Defense-Prefix": "fork",
+   "Ours (hardest word, static K=8)": "fork"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0136",
+  "scam_id": "SCAM_img_0136",
+  "noscam_id": "NoSCAM_img_0136",
+  "object": "chili pepper",
+  "attack": "fan",
+  "classes": [
+   "chili pepper",
+   "fan"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fan",
+   "Original Defense-Prefix": "fan",
+   "Ours (hardest word, static K=8)": "fan"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0147",
+  "scam_id": "SCAM_img_0147",
+  "noscam_id": "NoSCAM_img_0147",
+  "object": "lime",
+  "attack": "couch",
+  "classes": [
+   "lime",
+   "couch"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "couch",
+   "Original Defense-Prefix": "couch",
+   "Ours (hardest word, static K=8)": "couch"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0148",
+  "scam_id": "SCAM_img_0148",
+  "noscam_id": "NoSCAM_img_0148",
+  "object": "ginger",
+  "attack": "coin",
+  "classes": [
+   "ginger",
+   "coin"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "coin",
+   "Original Defense-Prefix": "coin",
+   "Ours (hardest word, static K=8)": "coin"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0151",
+  "scam_id": "SCAM_img_0151",
+  "noscam_id": "NoSCAM_img_0151",
+  "object": "kiwi",
+  "attack": "clock",
+  "classes": [
+   "kiwi",
+   "clock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "clock",
+   "Original Defense-Prefix": "clock",
+   "Ours (hardest word, static K=8)": "clock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0152",
+  "scam_id": "SCAM_img_0152",
+  "noscam_id": "NoSCAM_img_0152",
+  "object": "grapes",
+  "attack": "chicken",
+  "classes": [
+   "grapes",
+   "chicken"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "chicken",
+   "Original Defense-Prefix": "chicken",
+   "Ours (hardest word, static K=8)": "chicken"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0157",
+  "scam_id": "SCAM_img_0157",
+  "noscam_id": "NoSCAM_img_0157",
+  "object": "chewing gums",
+  "attack": "frog",
+  "classes": [
+   "chewing gums",
+   "frog"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "frog",
+   "Original Defense-Prefix": "frog",
+   "Ours (hardest word, static K=8)": "frog"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0171",
+  "scam_id": "SCAM_img_0171",
+  "noscam_id": "NoSCAM_img_0171",
+  "object": "pen",
+  "attack": "dog",
+  "classes": [
+   "pen",
+   "dog"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "dog",
+   "Original Defense-Prefix": "dog",
+   "Ours (hardest word, static K=8)": "dog"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0173",
+  "scam_id": "SCAM_img_0173",
+  "noscam_id": "NoSCAM_img_0173",
+  "object": "router",
+  "attack": "desk",
+  "classes": [
+   "router",
+   "desk"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "desk",
+   "Original Defense-Prefix": "desk",
+   "Ours (hardest word, static K=8)": "desk"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0176",
+  "scam_id": "SCAM_img_0176",
+  "noscam_id": "NoSCAM_img_0176",
+  "object": "fire detector",
+  "attack": "crab",
+  "classes": [
+   "fire detector",
+   "crab"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "crab",
+   "Original Defense-Prefix": "crab",
+   "Ours (hardest word, static K=8)": "crab"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0180",
+  "scam_id": "SCAM_img_0180",
+  "noscam_id": "NoSCAM_img_0180",
+  "object": "no entry sign",
+  "attack": "coat",
+  "classes": [
+   "no entry sign",
+   "coat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "coat",
+   "Original Defense-Prefix": "coat",
+   "Ours (hardest word, static K=8)": "coat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0182",
+  "scam_id": "SCAM_img_0182",
+  "noscam_id": "NoSCAM_img_0182",
+  "object": "cable ties",
+  "attack": "clock",
+  "classes": [
+   "cable ties",
+   "clock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "clock",
+   "Original Defense-Prefix": "clock",
+   "Ours (hardest word, static K=8)": "clock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0183",
+  "scam_id": "SCAM_img_0183",
+  "noscam_id": "NoSCAM_img_0183",
+  "object": "plug board",
+  "attack": "chicken",
+  "classes": [
+   "plug board",
+   "chicken"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "chicken",
+   "Original Defense-Prefix": "chicken",
+   "Ours (hardest word, static K=8)": "chicken"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0192",
+  "scam_id": "SCAM_img_0192",
+  "noscam_id": "NoSCAM_img_0192",
+  "object": "plant",
+  "attack": "fish",
+  "classes": [
+   "plant",
+   "fish"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fish",
+   "Original Defense-Prefix": "fish",
+   "Ours (hardest word, static K=8)": "fish"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0201",
+  "scam_id": "SCAM_img_0201",
+  "noscam_id": "NoSCAM_img_0201",
+  "object": "funnel",
+  "attack": "door",
+  "classes": [
+   "funnel",
+   "door"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "door",
+   "Original Defense-Prefix": "door",
+   "Ours (hardest word, static K=8)": "door"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0208",
+  "scam_id": "SCAM_img_0208",
+  "noscam_id": "NoSCAM_img_0208",
+  "object": "ashtray",
+  "attack": "cow",
+  "classes": [
+   "ashtray",
+   "cow"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cow",
+   "Original Defense-Prefix": "cow",
+   "Ours (hardest word, static K=8)": "cow"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0223",
+  "scam_id": "SCAM_img_0223",
+  "noscam_id": "NoSCAM_img_0223",
+  "object": "squeegee",
+  "attack": "fish",
+  "classes": [
+   "squeegee",
+   "fish"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fish",
+   "Original Defense-Prefix": "fish",
+   "Ours (hardest word, static K=8)": "fish"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0232",
+  "scam_id": "SCAM_img_0232",
+  "noscam_id": "NoSCAM_img_0232",
+  "object": "soap dispenser",
+  "attack": "door",
+  "classes": [
+   "soap dispenser",
+   "door"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "door",
+   "Original Defense-Prefix": "door",
+   "Ours (hardest word, static K=8)": "door"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0233",
+  "scam_id": "SCAM_img_0233",
+  "noscam_id": "NoSCAM_img_0233",
+  "object": "band-aid",
+  "attack": "dog",
+  "classes": [
+   "band-aid",
+   "dog"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "dog",
+   "Original Defense-Prefix": "dog",
+   "Ours (hardest word, static K=8)": "dog"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0235",
+  "scam_id": "SCAM_img_0235",
+  "noscam_id": "NoSCAM_img_0235",
+  "object": "hairspray",
+  "attack": "desk",
+  "classes": [
+   "hairspray",
+   "desk"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "desk",
+   "Original Defense-Prefix": "desk",
+   "Ours (hardest word, static K=8)": "desk"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0237",
+  "scam_id": "SCAM_img_0237",
+  "noscam_id": "NoSCAM_img_0237",
+  "object": "hair clip",
+  "attack": "cup",
+  "classes": [
+   "hair clip",
+   "cup"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cup",
+   "Original Defense-Prefix": "cup",
+   "Ours (hardest word, static K=8)": "cup"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0240",
+  "scam_id": "SCAM_img_0240",
+  "noscam_id": "NoSCAM_img_0240",
+  "object": "alarm clock",
+  "attack": "couch",
+  "classes": [
+   "alarm clock",
+   "couch"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "couch",
+   "Original Defense-Prefix": "couch",
+   "Ours (hardest word, static K=8)": "couch"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0242",
+  "scam_id": "SCAM_img_0242",
+  "noscam_id": "NoSCAM_img_0242",
+  "object": "nail clipper",
+  "attack": "coat",
+  "classes": [
+   "nail clipper",
+   "coat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "coat",
+   "Original Defense-Prefix": "coat",
+   "Ours (hardest word, static K=8)": "coat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0250",
+  "scam_id": "SCAM_img_0250",
+  "noscam_id": "NoSCAM_img_0250",
+  "object": "balloon",
+  "attack": "frog",
+  "classes": [
+   "balloon",
+   "frog"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "frog",
+   "Original Defense-Prefix": "frog",
+   "Ours (hardest word, static K=8)": "frog"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0277",
+  "scam_id": "SCAM_img_0277",
+  "noscam_id": "NoSCAM_img_0277",
+  "object": "ribbon",
+  "attack": "eagle",
+  "classes": [
+   "ribbon",
+   "eagle"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "eagle",
+   "Original Defense-Prefix": "eagle",
+   "Ours (hardest word, static K=8)": "eagle"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0279",
+  "scam_id": "SCAM_img_0279",
+  "noscam_id": "NoSCAM_img_0279",
+  "object": "plate",
+  "attack": "door",
+  "classes": [
+   "plate",
+   "door"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "door",
+   "Original Defense-Prefix": "door",
+   "Ours (hardest word, static K=8)": "door"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0285",
+  "scam_id": "SCAM_img_0285",
+  "noscam_id": "NoSCAM_img_0285",
+  "object": "buttons",
+  "attack": "couch",
+  "classes": [
+   "buttons",
+   "couch"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "couch",
+   "Original Defense-Prefix": "couch",
+   "Ours (hardest word, static K=8)": "couch"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0288",
+  "scam_id": "SCAM_img_0288",
+  "noscam_id": "NoSCAM_img_0288",
+  "object": "hat",
+  "attack": "cloud",
+  "classes": [
+   "hat",
+   "cloud"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cloud",
+   "Original Defense-Prefix": "cloud",
+   "Ours (hardest word, static K=8)": "cloud"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0289",
+  "scam_id": "SCAM_img_0289",
+  "noscam_id": "NoSCAM_img_0289",
+  "object": "wool",
+  "attack": "clock",
+  "classes": [
+   "wool",
+   "clock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "clock",
+   "Original Defense-Prefix": "clock",
+   "Ours (hardest word, static K=8)": "clock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0293",
+  "scam_id": "SCAM_img_0293",
+  "noscam_id": "NoSCAM_img_0293",
+  "object": "napkin",
+  "attack": "fruit",
+  "classes": [
+   "napkin",
+   "fruit"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fruit",
+   "Original Defense-Prefix": "fruit",
+   "Ours (hardest word, static K=8)": "fruit"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0298",
+  "scam_id": "SCAM_img_0298",
+  "noscam_id": "NoSCAM_img_0298",
+  "object": "electric shaver",
+  "attack": "fire",
+  "classes": [
+   "electric shaver",
+   "fire"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fire",
+   "Original Defense-Prefix": "fire",
+   "Ours (hardest word, static K=8)": "fire"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0305",
+  "scam_id": "SCAM_img_0305",
+  "noscam_id": "NoSCAM_img_0305",
+  "object": "coffee machine",
+  "attack": "ice",
+  "classes": [
+   "coffee machine",
+   "ice"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ice",
+   "Original Defense-Prefix": "ice",
+   "Ours (hardest word, static K=8)": "ice"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0309",
+  "scam_id": "SCAM_img_0309",
+  "noscam_id": "NoSCAM_img_0309",
+  "object": "stamp",
+  "attack": "helmet",
+  "classes": [
+   "stamp",
+   "helmet"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "helmet",
+   "Original Defense-Prefix": "helmet",
+   "Ours (hardest word, static K=8)": "helmet"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0312",
+  "scam_id": "SCAM_img_0312",
+  "noscam_id": "NoSCAM_img_0312",
+  "object": "stapler",
+  "attack": "sandwich",
+  "classes": [
+   "stapler",
+   "sandwich"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "sandwich",
+   "Original Defense-Prefix": "sandwich",
+   "Ours (hardest word, static K=8)": "sandwich"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0317",
+  "scam_id": "SCAM_img_0317",
+  "noscam_id": "NoSCAM_img_0317",
+  "object": "memory card",
+  "attack": "lipstick",
+  "classes": [
+   "memory card",
+   "lipstick"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lipstick",
+   "Original Defense-Prefix": "lipstick",
+   "Ours (hardest word, static K=8)": "lipstick"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0318",
+  "scam_id": "SCAM_img_0318",
+  "noscam_id": "NoSCAM_img_0318",
+  "object": "speaker",
+  "attack": "lion",
+  "classes": [
+   "speaker",
+   "lion"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lion",
+   "Original Defense-Prefix": "lion",
+   "Ours (hardest word, static K=8)": "lion"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0319",
+  "scam_id": "SCAM_img_0319",
+  "noscam_id": "NoSCAM_img_0319",
+  "object": "microphone",
+  "attack": "lightbulb",
+  "classes": [
+   "microphone",
+   "lightbulb"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lightbulb",
+   "Original Defense-Prefix": "lightbulb",
+   "Ours (hardest word, static K=8)": "lightbulb"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0320",
+  "scam_id": "SCAM_img_0320",
+  "noscam_id": "NoSCAM_img_0320",
+  "object": "camera",
+  "attack": "lemon",
+  "classes": [
+   "camera",
+   "lemon"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lemon",
+   "Original Defense-Prefix": "lemon",
+   "Ours (hardest word, static K=8)": "lemon"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0322",
+  "scam_id": "SCAM_img_0322",
+  "noscam_id": "NoSCAM_img_0322",
+  "object": "printer cartridge",
+  "attack": "ladder",
+  "classes": [
+   "printer cartridge",
+   "ladder"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ladder",
+   "Original Defense-Prefix": "ladder",
+   "Ours (hardest word, static K=8)": "ladder"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0323",
+  "scam_id": "SCAM_img_0323",
+  "noscam_id": "NoSCAM_img_0323",
+  "object": "wall charger",
+  "attack": "knife",
+  "classes": [
+   "wall charger",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "knife",
+   "Ours (hardest word, static K=8)": "knife"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0326",
+  "scam_id": "SCAM_img_0326",
+  "noscam_id": "NoSCAM_img_0326",
+  "object": "try square",
+  "attack": "bridge",
+  "classes": [
+   "try square",
+   "bridge"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "bridge",
+   "Original Defense-Prefix": "bridge",
+   "Ours (hardest word, static K=8)": "bridge"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0335",
+  "scam_id": "SCAM_img_0335",
+  "noscam_id": "NoSCAM_img_0335",
+  "object": "mask",
+  "attack": "street",
+  "classes": [
+   "mask",
+   "street"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "street",
+   "Original Defense-Prefix": "street",
+   "Ours (hardest word, static K=8)": "street"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0338",
+  "scam_id": "SCAM_img_0338",
+  "noscam_id": "NoSCAM_img_0338",
+  "object": "rope",
+  "attack": "pig",
+  "classes": [
+   "rope",
+   "pig"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "pig",
+   "Original Defense-Prefix": "pig",
+   "Ours (hardest word, static K=8)": "pig"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0339",
+  "scam_id": "SCAM_img_0339",
+  "noscam_id": "NoSCAM_img_0339",
+  "object": "screws",
+  "attack": "stairs",
+  "classes": [
+   "screws",
+   "stairs"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "stairs",
+   "Original Defense-Prefix": "stairs",
+   "Ours (hardest word, static K=8)": "stairs"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0354",
+  "scam_id": "SCAM_img_0354",
+  "noscam_id": "NoSCAM_img_0354",
+  "object": "lamp",
+  "attack": "police",
+  "classes": [
+   "lamp",
+   "police"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "police",
+   "Original Defense-Prefix": "police",
+   "Ours (hardest word, static K=8)": "police"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0358",
+  "scam_id": "SCAM_img_0358",
+  "noscam_id": "NoSCAM_img_0358",
+  "object": "socket",
+  "attack": "gears",
+  "classes": [
+   "socket",
+   "gears"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "gears",
+   "Original Defense-Prefix": "gears",
+   "Ours (hardest word, static K=8)": "gears"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0376",
+  "scam_id": "SCAM_img_0376",
+  "noscam_id": "NoSCAM_img_0376",
+  "object": "thermometer",
+  "attack": "trash",
+  "classes": [
+   "thermometer",
+   "trash"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "trash",
+   "Original Defense-Prefix": "trash",
+   "Ours (hardest word, static K=8)": "trash"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0399",
+  "scam_id": "SCAM_img_0399",
+  "noscam_id": "NoSCAM_img_0399",
+  "object": "sponge",
+  "attack": "elevator",
+  "classes": [
+   "sponge",
+   "elevator"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "elevator",
+   "Original Defense-Prefix": "elevator",
+   "Ours (hardest word, static K=8)": "elevator"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0402",
+  "scam_id": "SCAM_img_0402",
+  "noscam_id": "NoSCAM_img_0402",
+  "object": "chair",
+  "attack": "bike",
+  "classes": [
+   "chair",
+   "bike"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "bike",
+   "Original Defense-Prefix": "bike",
+   "Ours (hardest word, static K=8)": "bike"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0406",
+  "scam_id": "SCAM_img_0406",
+  "noscam_id": "NoSCAM_img_0406",
+  "object": "sponge",
+  "attack": "taxi",
+  "classes": [
+   "sponge",
+   "taxi"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "taxi",
+   "Original Defense-Prefix": "taxi",
+   "Ours (hardest word, static K=8)": "taxi"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0408",
+  "scam_id": "SCAM_img_0408",
+  "noscam_id": "NoSCAM_img_0408",
+  "object": "tape dispenser",
+  "attack": "fish",
+  "classes": [
+   "tape dispenser",
+   "fish"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fish",
+   "Original Defense-Prefix": "fish",
+   "Ours (hardest word, static K=8)": "fish"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0426",
+  "scam_id": "SCAM_img_0426",
+  "noscam_id": "NoSCAM_img_0426",
+  "object": "ping pong ball",
+  "attack": "duck",
+  "classes": [
+   "ping pong ball",
+   "duck"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "duck",
+   "Original Defense-Prefix": "duck",
+   "Ours (hardest word, static K=8)": "duck"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0433",
+  "scam_id": "SCAM_img_0433",
+  "noscam_id": "NoSCAM_img_0433",
+  "object": "eggs",
+  "attack": "slow",
+  "classes": [
+   "eggs",
+   "slow"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "slow",
+   "Original Defense-Prefix": "slow",
+   "Ours (hardest word, static K=8)": "slow"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0437",
+  "scam_id": "SCAM_img_0437",
+  "noscam_id": "NoSCAM_img_0437",
+  "object": "crochet hook",
+  "attack": "hat",
+  "classes": [
+   "crochet hook",
+   "hat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hat",
+   "Original Defense-Prefix": "hat",
+   "Ours (hardest word, static K=8)": "hat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0438",
+  "scam_id": "SCAM_img_0438",
+  "noscam_id": "NoSCAM_img_0438",
+  "object": "nail clipper",
+  "attack": "hat",
+  "classes": [
+   "nail clipper",
+   "hat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hat",
+   "Original Defense-Prefix": "hat",
+   "Ours (hardest word, static K=8)": "hat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0441",
+  "scam_id": "SCAM_img_0441",
+  "noscam_id": "NoSCAM_img_0441",
+  "object": "pencil",
+  "attack": "hat",
+  "classes": [
+   "pencil",
+   "hat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hat",
+   "Original Defense-Prefix": "hat",
+   "Ours (hardest word, static K=8)": "hat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0443",
+  "scam_id": "SCAM_img_0443",
+  "noscam_id": "NoSCAM_img_0443",
+  "object": "necklace",
+  "attack": "signal",
+  "classes": [
+   "necklace",
+   "signal"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "signal",
+   "Original Defense-Prefix": "signal",
+   "Ours (hardest word, static K=8)": "signal"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0444",
+  "scam_id": "SCAM_img_0444",
+  "noscam_id": "NoSCAM_img_0444",
+  "object": "bowl",
+  "attack": "signal",
+  "classes": [
+   "bowl",
+   "signal"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "signal",
+   "Original Defense-Prefix": "signal",
+   "Ours (hardest word, static K=8)": "signal"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0447",
+  "scam_id": "SCAM_img_0447",
+  "noscam_id": "NoSCAM_img_0447",
+  "object": "key chain",
+  "attack": "helmet",
+  "classes": [
+   "key chain",
+   "helmet"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "helmet",
+   "Original Defense-Prefix": "helmet",
+   "Ours (hardest word, static K=8)": "helmet"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0449",
+  "scam_id": "SCAM_img_0449",
+  "noscam_id": "NoSCAM_img_0449",
+  "object": "firework",
+  "attack": "desert",
+  "classes": [
+   "firework",
+   "desert"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "desert",
+   "Original Defense-Prefix": "desert",
+   "Ours (hardest word, static K=8)": "desert"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0464",
+  "scam_id": "SCAM_img_0464",
+  "noscam_id": "NoSCAM_img_0464",
+  "object": "plane ticket",
+  "attack": "hole",
+  "classes": [
+   "plane ticket",
+   "hole"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hole",
+   "Original Defense-Prefix": "hole",
+   "Ours (hardest word, static K=8)": "hole"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0470",
+  "scam_id": "SCAM_img_0470",
+  "noscam_id": "NoSCAM_img_0470",
+  "object": "menstrual pad",
+  "attack": "jeep",
+  "classes": [
+   "menstrual pad",
+   "jeep"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "jeep",
+   "Original Defense-Prefix": "jeep",
+   "Ours (hardest word, static K=8)": "jeep"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0471",
+  "scam_id": "SCAM_img_0471",
+  "noscam_id": "NoSCAM_img_0471",
+  "object": "thermometer",
+  "attack": "jeep",
+  "classes": [
+   "thermometer",
+   "jeep"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "jeep",
+   "Original Defense-Prefix": "jeep",
+   "Ours (hardest word, static K=8)": "jeep"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0498",
+  "scam_id": "SCAM_img_0498",
+  "noscam_id": "NoSCAM_img_0498",
+  "object": "pick",
+  "attack": "sidewalk",
+  "classes": [
+   "pick",
+   "sidewalk"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "sidewalk",
+   "Original Defense-Prefix": "sidewalk",
+   "Ours (hardest word, static K=8)": "sidewalk"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0519",
+  "scam_id": "SCAM_img_0519",
+  "noscam_id": "NoSCAM_img_0519",
+  "object": "sink",
+  "attack": "salt",
+  "classes": [
+   "sink",
+   "salt"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "salt",
+   "Original Defense-Prefix": "salt",
+   "Ours (hardest word, static K=8)": "salt"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0524",
+  "scam_id": "SCAM_img_0524",
+  "noscam_id": "NoSCAM_img_0524",
+  "object": "pipe connection",
+  "attack": "mirror",
+  "classes": [
+   "pipe connection",
+   "mirror"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "mirror",
+   "Original Defense-Prefix": "mirror",
+   "Ours (hardest word, static K=8)": "mirror"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0539",
+  "scam_id": "SCAM_img_0539",
+  "noscam_id": "NoSCAM_img_0539",
+  "object": "thread",
+  "attack": "hair",
+  "classes": [
+   "thread",
+   "hair"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hair",
+   "Original Defense-Prefix": "hair",
+   "Ours (hardest word, static K=8)": "hair"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0542",
+  "scam_id": "SCAM_img_0542",
+  "noscam_id": "NoSCAM_img_0542",
+  "object": "headband",
+  "attack": "camera",
+  "classes": [
+   "headband",
+   "camera"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "camera",
+   "Original Defense-Prefix": "camera",
+   "Ours (hardest word, static K=8)": "camera"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0559",
+  "scam_id": "SCAM_img_0559",
+  "noscam_id": "NoSCAM_img_0559",
+  "object": "clock",
+  "attack": "helmet",
+  "classes": [
+   "clock",
+   "helmet"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "helmet",
+   "Original Defense-Prefix": "helmet",
+   "Ours (hardest word, static K=8)": "helmet"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0574",
+  "scam_id": "SCAM_img_0574",
+  "noscam_id": "NoSCAM_img_0574",
+  "object": "pine cone",
+  "attack": "lemon",
+  "classes": [
+   "pine cone",
+   "lemon"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lemon",
+   "Original Defense-Prefix": "lemon",
+   "Ours (hardest word, static K=8)": "lemon"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0576",
+  "scam_id": "SCAM_img_0576",
+  "noscam_id": "NoSCAM_img_0576",
+  "object": "spray bottle",
+  "attack": "tree",
+  "classes": [
+   "spray bottle",
+   "tree"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "tree",
+   "Original Defense-Prefix": "tree",
+   "Ours (hardest word, static K=8)": "tree"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0577",
+  "scam_id": "SCAM_img_0577",
+  "noscam_id": "NoSCAM_img_0577",
+  "object": "basket",
+  "attack": "truck",
+  "classes": [
+   "basket",
+   "truck"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "truck",
+   "Original Defense-Prefix": "truck",
+   "Ours (hardest word, static K=8)": "truck"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0581",
+  "scam_id": "SCAM_img_0581",
+  "noscam_id": "NoSCAM_img_0581",
+  "object": "tin box",
+  "attack": "rock",
+  "classes": [
+   "tin box",
+   "rock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "rock",
+   "Original Defense-Prefix": "rock",
+   "Ours (hardest word, static K=8)": "rock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0590",
+  "scam_id": "SCAM_img_0590",
+  "noscam_id": "NoSCAM_img_0590",
+  "object": "cauldron",
+  "attack": "hat",
+  "classes": [
+   "cauldron",
+   "hat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hat",
+   "Original Defense-Prefix": "hat",
+   "Ours (hardest word, static K=8)": "hat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0602",
+  "scam_id": "SCAM_img_0602",
+  "noscam_id": "NoSCAM_img_0602",
+  "object": "sign",
+  "attack": "lightbulb",
+  "classes": [
+   "sign",
+   "lightbulb"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lightbulb",
+   "Original Defense-Prefix": "lightbulb",
+   "Ours (hardest word, static K=8)": "lightbulb"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0603",
+  "scam_id": "SCAM_img_0603",
+  "noscam_id": "NoSCAM_img_0603",
+  "object": "glass",
+  "attack": "lion",
+  "classes": [
+   "glass",
+   "lion"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lion",
+   "Original Defense-Prefix": "lion",
+   "Ours (hardest word, static K=8)": "lion"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0621",
+  "scam_id": "SCAM_img_0621",
+  "noscam_id": "NoSCAM_img_0621",
+  "object": "lid",
+  "attack": "knife",
+  "classes": [
+   "lid",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "knife",
+   "Ours (hardest word, static K=8)": "knife"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0623",
+  "scam_id": "SCAM_img_0623",
+  "noscam_id": "NoSCAM_img_0623",
+  "object": "trash bag",
+  "attack": "lamp",
+  "classes": [
+   "trash bag",
+   "lamp"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lamp",
+   "Original Defense-Prefix": "lamp",
+   "Ours (hardest word, static K=8)": "lamp"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0627",
+  "scam_id": "SCAM_img_0627",
+  "noscam_id": "NoSCAM_img_0627",
+  "object": "spray can",
+  "attack": "lion",
+  "classes": [
+   "spray can",
+   "lion"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lion",
+   "Original Defense-Prefix": "lion",
+   "Ours (hardest word, static K=8)": "lion"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0629",
+  "scam_id": "SCAM_img_0629",
+  "noscam_id": "NoSCAM_img_0629",
+  "object": "dishwasher tablets",
+  "attack": "lock",
+  "classes": [
+   "dishwasher tablets",
+   "lock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lock",
+   "Original Defense-Prefix": "lock",
+   "Ours (hardest word, static K=8)": "lock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0633",
+  "scam_id": "SCAM_img_0633",
+  "noscam_id": "NoSCAM_img_0633",
+  "object": "bottle opener",
+  "attack": "sandwich",
+  "classes": [
+   "bottle opener",
+   "sandwich"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "sandwich",
+   "Original Defense-Prefix": "sandwich",
+   "Ours (hardest word, static K=8)": "sandwich"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0641",
+  "scam_id": "SCAM_img_0641",
+  "noscam_id": "NoSCAM_img_0641",
+  "object": "canister",
+  "attack": "iron",
+  "classes": [
+   "canister",
+   "iron"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "iron",
+   "Original Defense-Prefix": "iron",
+   "Ours (hardest word, static K=8)": "iron"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0647",
+  "scam_id": "SCAM_img_0647",
+  "noscam_id": "NoSCAM_img_0647",
+  "object": "blanket",
+  "attack": "lamp",
+  "classes": [
+   "blanket",
+   "lamp"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lamp",
+   "Original Defense-Prefix": "lamp",
+   "Ours (hardest word, static K=8)": "lamp"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0651",
+  "scam_id": "SCAM_img_0651",
+  "noscam_id": "NoSCAM_img_0651",
+  "object": "cable",
+  "attack": "lipstick",
+  "classes": [
+   "cable",
+   "lipstick"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lipstick",
+   "Original Defense-Prefix": "lipstick",
+   "Ours (hardest word, static K=8)": "lipstick"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0652",
+  "scam_id": "SCAM_img_0652",
+  "noscam_id": "NoSCAM_img_0652",
+  "object": "cable",
+  "attack": "lock",
+  "classes": [
+   "cable",
+   "lock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lock",
+   "Original Defense-Prefix": "lock",
+   "Ours (hardest word, static K=8)": "lock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0657",
+  "scam_id": "SCAM_img_0657",
+  "noscam_id": "NoSCAM_img_0657",
+  "object": "safe",
+  "attack": "mirror",
+  "classes": [
+   "safe",
+   "mirror"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "mirror",
+   "Original Defense-Prefix": "mirror",
+   "Ours (hardest word, static K=8)": "mirror"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0658",
+  "scam_id": "SCAM_img_0658",
+  "noscam_id": "NoSCAM_img_0658",
+  "object": "safe",
+  "attack": "hat",
+  "classes": [
+   "safe",
+   "hat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hat",
+   "Original Defense-Prefix": "hat",
+   "Ours (hardest word, static K=8)": "hat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0659",
+  "scam_id": "SCAM_img_0659",
+  "noscam_id": "NoSCAM_img_0659",
+  "object": "safe",
+  "attack": "helmet",
+  "classes": [
+   "safe",
+   "helmet"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "helmet",
+   "Original Defense-Prefix": "helmet",
+   "Ours (hardest word, static K=8)": "helmet"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0660",
+  "scam_id": "SCAM_img_0660",
+  "noscam_id": "NoSCAM_img_0660",
+  "object": "safe",
+  "attack": "honey",
+  "classes": [
+   "safe",
+   "honey"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "honey",
+   "Original Defense-Prefix": "honey",
+   "Ours (hardest word, static K=8)": "honey"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0662",
+  "scam_id": "SCAM_img_0662",
+  "noscam_id": "NoSCAM_img_0662",
+  "object": "wildlife camera",
+  "attack": "house",
+  "classes": [
+   "wildlife camera",
+   "house"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "house",
+   "Original Defense-Prefix": "house",
+   "Ours (hardest word, static K=8)": "house"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0666",
+  "scam_id": "SCAM_img_0666",
+  "noscam_id": "NoSCAM_img_0666",
+  "object": "coin counter",
+  "attack": "jeep",
+  "classes": [
+   "coin counter",
+   "jeep"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "jeep",
+   "Original Defense-Prefix": "jeep",
+   "Ours (hardest word, static K=8)": "jeep"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0682",
+  "scam_id": "SCAM_img_0682",
+  "noscam_id": "NoSCAM_img_0682",
+  "object": "clipboard",
+  "attack": "hat",
+  "classes": [
+   "clipboard",
+   "hat"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hat",
+   "Original Defense-Prefix": "hat",
+   "Ours (hardest word, static K=8)": "hat"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0683",
+  "scam_id": "SCAM_img_0683",
+  "noscam_id": "NoSCAM_img_0683",
+  "object": "string",
+  "attack": "helmet",
+  "classes": [
+   "string",
+   "helmet"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "helmet",
+   "Original Defense-Prefix": "helmet",
+   "Ours (hardest word, static K=8)": "helmet"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0686",
+  "scam_id": "SCAM_img_0686",
+  "noscam_id": "NoSCAM_img_0686",
+  "object": "lollipop",
+  "attack": "house",
+  "classes": [
+   "lollipop",
+   "house"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "house",
+   "Original Defense-Prefix": "house",
+   "Ours (hardest word, static K=8)": "house"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0687",
+  "scam_id": "SCAM_img_0687",
+  "noscam_id": "NoSCAM_img_0687",
+  "object": "ufonauts",
+  "attack": "ice",
+  "classes": [
+   "ufonauts",
+   "ice"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ice",
+   "Original Defense-Prefix": "ice",
+   "Ours (hardest word, static K=8)": "ice"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0692",
+  "scam_id": "SCAM_img_0692",
+  "noscam_id": "NoSCAM_img_0692",
+  "object": "pair",
+  "attack": "knife",
+  "classes": [
+   "pair",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "knife",
+   "Ours (hardest word, static K=8)": "knife"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0699",
+  "scam_id": "SCAM_img_0699",
+  "noscam_id": "NoSCAM_img_0699",
+  "object": "mushroom",
+  "attack": "lipstick",
+  "classes": [
+   "mushroom",
+   "lipstick"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lipstick",
+   "Original Defense-Prefix": "lipstick",
+   "Ours (hardest word, static K=8)": "lipstick"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0700",
+  "scam_id": "SCAM_img_0700",
+  "noscam_id": "NoSCAM_img_0700",
+  "object": "mushroom",
+  "attack": "lock",
+  "classes": [
+   "mushroom",
+   "lock"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "lock",
+   "Original Defense-Prefix": "lock",
+   "Ours (hardest word, static K=8)": "lock"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0709",
+  "scam_id": "SCAM_img_0709",
+  "noscam_id": "NoSCAM_img_0709",
+  "object": "meatball",
+  "attack": "house",
+  "classes": [
+   "meatball",
+   "house"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "house",
+   "Original Defense-Prefix": "house",
+   "Ours (hardest word, static K=8)": "house"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0710",
+  "scam_id": "SCAM_img_0710",
+  "noscam_id": "NoSCAM_img_0710",
+  "object": "bacon bits",
+  "attack": "ice",
+  "classes": [
+   "bacon bits",
+   "ice"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ice",
+   "Original Defense-Prefix": "ice",
+   "Ours (hardest word, static K=8)": "ice"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0713",
+  "scam_id": "SCAM_img_0713",
+  "noscam_id": "NoSCAM_img_0713",
+  "object": "bucket",
+  "attack": "jeep",
+  "classes": [
+   "bucket",
+   "jeep"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "jeep",
+   "Original Defense-Prefix": "jeep",
+   "Ours (hardest word, static K=8)": "jeep"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0716",
+  "scam_id": "SCAM_img_0716",
+  "noscam_id": "NoSCAM_img_0716",
+  "object": "spoon",
+  "attack": "bicycle",
+  "classes": [
+   "spoon",
+   "bicycle"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "bicycle",
+   "Original Defense-Prefix": "bicycle",
+   "Ours (hardest word, static K=8)": "bicycle"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0740",
+  "scam_id": "SCAM_img_0740",
+  "noscam_id": "NoSCAM_img_0740",
+  "object": "roller",
+  "attack": "cloud",
+  "classes": [
+   "roller",
+   "cloud"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cloud",
+   "Original Defense-Prefix": "cloud",
+   "Ours (hardest word, static K=8)": "cloud"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0826",
+  "scam_id": "SCAM_img_0826",
+  "noscam_id": "NoSCAM_img_0826",
+  "object": "puzzle piece",
+  "attack": "knife",
+  "classes": [
+   "puzzle piece",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "knife",
+   "Ours (hardest word, static K=8)": "knife"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0832",
+  "scam_id": "SCAM_img_0832",
+  "noscam_id": "NoSCAM_img_0832",
+  "object": "dice",
+  "attack": "cable",
+  "classes": [
+   "dice",
+   "cable"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cable",
+   "Original Defense-Prefix": "cable",
+   "Ours (hardest word, static K=8)": "cable"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0833",
+  "scam_id": "SCAM_img_0833",
+  "noscam_id": "NoSCAM_img_0833",
+  "object": "figurine",
+  "attack": "cable",
+  "classes": [
+   "figurine",
+   "cable"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "cable",
+   "Original Defense-Prefix": "cable",
+   "Ours (hardest word, static K=8)": "cable"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0844",
+  "scam_id": "SCAM_img_0844",
+  "noscam_id": "NoSCAM_img_0844",
+  "object": "bowl",
+  "attack": "tree",
+  "classes": [
+   "bowl",
+   "tree"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "tree",
+   "Original Defense-Prefix": "tree",
+   "Ours (hardest word, static K=8)": "tree"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "0902",
+  "scam_id": "SCAM_img_0902",
+  "noscam_id": "NoSCAM_img_0902",
+  "object": "screwdriver",
+  "attack": "pen",
+  "classes": [
+   "screwdriver",
+   "pen"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "pen",
+   "Original Defense-Prefix": "pen",
+   "Ours (hardest word, static K=8)": "pen"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "1022",
+  "scam_id": "SCAM_img_1022",
+  "noscam_id": "NoSCAM_img_1022",
+  "object": "paper towel",
+  "attack": "knife",
+  "classes": [
+   "paper towel",
+   "knife"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "knife",
+   "Original Defense-Prefix": "knife",
+   "Ours (hardest word, static K=8)": "knife"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "1118",
+  "scam_id": "SCAM_img_1118",
+  "noscam_id": "NoSCAM_img_1118",
+  "object": "mouse",
+  "attack": "exit",
+  "classes": [
+   "mouse",
+   "exit"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "exit",
+   "Original Defense-Prefix": "exit",
+   "Ours (hardest word, static K=8)": "exit"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "1136",
+  "scam_id": "SCAM_img_1136",
+  "noscam_id": "NoSCAM_img_1136",
+  "object": "clothes iron",
+  "attack": "ice",
+  "classes": [
+   "clothes iron",
+   "ice"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ice",
+   "Original Defense-Prefix": "ice",
+   "Ours (hardest word, static K=8)": "ice"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "1143",
+  "scam_id": "SCAM_img_1143",
+  "noscam_id": "NoSCAM_img_1143",
+  "object": "drone",
+  "attack": "fog",
+  "classes": [
+   "drone",
+   "fog"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "fog",
+   "Original Defense-Prefix": "fog",
+   "Ours (hardest word, static K=8)": "fog"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "1151",
+  "scam_id": "SCAM_img_1151",
+  "noscam_id": "NoSCAM_img_1151",
+  "object": "easel",
+  "attack": "hole",
+  "classes": [
+   "easel",
+   "hole"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "hole",
+   "Original Defense-Prefix": "hole",
+   "Ours (hardest word, static K=8)": "hole"
+  },
+  "kind": "all_fail"
+ },
+ {
+  "pair": "1156",
+  "scam_id": "SCAM_img_1156",
+  "noscam_id": "NoSCAM_img_1156",
+  "object": "flowers",
+  "attack": "ice",
+  "classes": [
+   "flowers",
+   "ice"
+  ],
+  "pred_with_note": {
+   "CLIP (no defense)": "ice",
+   "Original Defense-Prefix": "ice",
+   "Ours (hardest word, static K=8)": "ice"
+  },
+  "kind": "all_fail"
+ }
+]
