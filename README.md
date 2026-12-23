@@ -20,7 +20,7 @@ the same 512 numbers and the same cost per image.
 | | |
 |---|---|
 | **Live demo** (Hugging Face Space) | https://huggingface.co/spaces/Leenozdemir/hardest-word-demo |
-| **Report** | `Ozdemir_YZM5110_Practical.pdf` (submitted separately); LaTeX source in `report/` |
+| **Report** | `Ozdemir_YZM5110_Practical.pdf` (submitted separately) |
 | **Research project** this builds on | https://github.com/leenozdemir/defense-prefix-reproduction (tag `v1.0-report`) |
 | **Submitted version** of this repository | tag `v1.0-practical` |
 
@@ -146,9 +146,6 @@ cd report && latexmk -pdf main.tex      # -> report/main.pdf
 
 ## Exact versions
 
-`results/pip_freeze_kaggle.txt` lists the exact package versions of the Kaggle environment used for all runs
-(Python 3.13, torch 2.11.0+cu130, Pillow 13; T4 GPU).
-
 **Limits of reproducibility:** CLIP weights are downloaded from OpenAI's servers. SCAM is read from the Hugging
 Face Hub; the runs used dataset snapshot `8c674f50dfa83e1d2a0a1c95653c39c347069d72`, and a later revision may
 differ. The `--share` link of the demo depends on Gradio's tunnel service and lasts only while the demo runs.
@@ -210,10 +207,4 @@ reproduce_tables.py
 - Hardest-word selection (static and adaptive).
 - The premise check.
 - All evaluations in notebooks 04–07b.
-- The demo.
 
-## Licence
-
-The code in this repository is released under the MIT licence. The SCAM images in `demo/examples/` remain under
-CC BY-NC 4.0 (BLISS e.V.). The authors' Defense-Prefix code is not redistributed here; it is downloaded from its
-original repository.
