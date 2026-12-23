@@ -131,18 +131,6 @@ python demo/make_figures.py       # figures with real SCAM photos -> figures/
 
 Without a local Python, `notebooks/08_demo_kaggle.ipynb` runs the same demo on Kaggle with a public link.
 
-## Report: LaTeX source, figures and tables
-
-`report/` holds the LaTeX source of `Ozdemir_YZM5110_Practical.pdf` (IEEE-style two columns). Every figure and
-the two appendix tables are made by code from the saved results, so they can be checked and rebuilt:
-
-```bash
-python scripts/make_report_figures.py   # -> report/figures/ (PDF for the report, PNG to look at); CPU, ~20 s
-python scripts/make_report_tables.py    # -> report/tables/
-cd report && latexmk -pdf main.tex      # -> report/main.pdf
-```
-
-`notebooks/09_results_analysis_plots.ipynb` runs the two scripts and shows every figure with its data source.
 
 ## Exact versions
 
@@ -164,7 +152,7 @@ results.
 | 06_final_analyses | real-world error types, fair image-only comparison, word-level bootstrap | ~10 min |
 | 07_scam_latency_examples | first Defense-Prefix evaluation on SCAM, latency | ~30 min |
 | 07b_baselines_decomposition_resources | prompt-only and OCR baselines, SCAM templates, error decomposition, p50/p95 latency and memory, K seeds | 90 min |
-| 08_demo_kaggle | live demo with a public link | ~5 min |
+| 08_demo | live demo with a public link | ~5 min |
 
 ImageNet-100 is used for training and for the controlled corruption tests (faint, half, conflicting, helpful text),
 following the original method, so the example images inside notebooks 05 and 07 show ImageNet classes (many
