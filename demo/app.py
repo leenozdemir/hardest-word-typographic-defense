@@ -126,7 +126,7 @@ def pick(evt: gr.SelectData):
     return [*fields, f"**Example:** {e['title']}", *run(*fields)]
 
 
-with gr.Blocks(title="Can a written word fool the robot?") as demo:
+with gr.Blocks(title="Can a written word make a home robot bring the wrong object?") as demo:
     gr.HTML(f"<style>{story.CSS}</style>{story.TITLE}")
     with gr.Tabs() as tabs:
         with gr.Tab("1 · The problem", id=0):
@@ -175,7 +175,8 @@ with gr.Blocks(title="Can a written word fool the robot?") as demo:
             FIG = next((d for d in (os.path.join(HERE, "figures"), os.path.join(os.path.dirname(HERE), "figures"))
                         if os.path.exists(os.path.join(d, "fig_note_size.png"))), "")
             gr.HTML(story.results_html(b64(os.path.join(FIG, "fig_note_size.png"), 1100) if FIG else "",
-                                       b64(os.path.join(FIG, "fig_k.png"), 1100) if FIG else ""))
+                                       b64(os.path.join(FIG, "fig_k.png"), 1100) if FIG else "",
+                                       b64(os.path.join(FIG, "fig_scam_pairs.png"), 1400) if FIG else ""))
     for b, k in ((n1, 1), (n2, 2), (n3, 3), (n4, 4)):
         b.click(lambda k=k: gr.Tabs(selected=k), None, tabs)
 

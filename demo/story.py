@@ -116,6 +116,7 @@ table.res tr.ours td {font-weight: 700; background: rgba(37,99,235,.07);}
 """
 
 TITLE = """<div id="title"><h1>Can a written word make a home robot bring the wrong object?</h1>
+<p style="font-size:1.15em;opacity:.9;margin-bottom:2px"><b>Training CLIP's typographic defense on the hardest word</b></p>
 <p>YZM5110 Multimodal Learning · practical project · Leen Özdemir</p></div>"""
 
 
@@ -195,12 +196,18 @@ It is trained on images with <b>one random word</b> written on them.</p>
   <div class="box hl"><b>train the vector</b></div></div>
   <p class="muted">Nothing changes at use time: same 512 numbers, same speed (about 12 ms per photo on a GPU).</p></div>
 </div>
+<div class="panel hl" style="max-width:980px;margin:14px auto;text-align:left"><h3 style="text-align:center">What is new, and what is not</h3><ul style="display:block">
+<li><b>New:</b> the written word used to train a typographic defense is <b>chosen per image by the model</b> — the
+hardest of 8 — instead of at random. Existing work picks hard words only to <i>attack</i> or to <i>evaluate</i>.</li>
+<li><b>Not new:</b> training on hard examples in general (OHEM, MaxUp). We apply it to written words.</li>
+<li><b>Why multimodal:</b> the attack is text hidden inside the image; the fix changes how the names (text) are
+matched to the photo (image).</li></ul></div>
 <p class="lead">Control: picking one of the same 8 words <b>at random</b> gives no gain, so the gain comes from
 choosing the hardest word, not from seeing more words. More candidates give more robustness (2 → 4 → 8).</p>
 </div>"""
 
 
-def results_html(fig_size, fig_k):
+def results_html(fig_size, fig_k, fig_pairs=""):
     figs = ""
     if fig_size and fig_k:
         figs = f"""<div class="grid2" style="max-width:1100px;margin:14px auto 0 auto">
@@ -208,6 +215,12 @@ def results_html(fig_size, fig_k):
     note's share of the photo). Data: <code>results/07/scam_per_image.json</code>.</p></div>
   <div class="fig"><img src="{fig_k}"><p class="muted">Gain over the original defense as the number of candidate
     words grows (adaptive version, 3 seeds each, 95% CI). Data: <code>results/07b/scam_k_results.json</code>.</p></div></div>"""
+    pairs = ""
+    if fig_pairs:
+        pairs = f"""<h3 style="margin-top:18px">The same scene, with and without the word</h3>
+<div class="fig" style="max-width:1100px"><img src="{fig_pairs}"><p class="muted">Real SCAM photos: left of each
+pair the word removed, right the real note. Here each system chooses among all 797 SCAM names (open test), and
+"ours" is the adaptive version (seed 0), as saved by notebook 07 (<code>results/07/examples_scam.png</code>).</p></div>"""
     return f"""<div class="slide">
 <div class="kicker">5 · Results (3 training seeds; paired bootstrap 95% confidence intervals)</div>
 <h2>SCAM: 1,162 real photos, two-way test (real object vs written word)</h2>
@@ -225,6 +238,7 @@ def results_html(fig_size, fig_k):
 <li><b>No cost:</b> clean photos unchanged (within 1 point); same speed and size as the original defense.</li>
 </ul>
 {figs}
+{pairs}
 <h3 style="margin-top:18px">Limits (stated openly)</h3>
 <ul>
 <li>The gain is small: about 2 points on real notes. On 18% of photos the note fools both defenses.</li>

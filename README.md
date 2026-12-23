@@ -1,4 +1,6 @@
-# Training Defense-Prefix on the hardest written word per image
+# Can a written word make a home robot bring the wrong object?
+
+**Training CLIP's typographic defense on the hardest word**
 
 YZM5110 Multimodal Learning, practical project. Leen Özdemir.
 
@@ -12,6 +14,23 @@ ignore such text. It is trained on images with one random word written on them.
 candidate words are rendered in one style, and the one that fools the model most is used. The choice can be
 made once by plain CLIP (static) or at every step by the current vector (adaptive). Nothing changes at test time:
 the same 512 numbers and the same cost per image.
+
+## Links
+
+| | |
+|---|---|
+| **Live demo** (Hugging Face Space) | https://huggingface.co/spaces/Leenozdemir/hardest-word-demo |
+| **Report** | `Ozdemir_YZM5110_Practical.pdf` (submitted separately); LaTeX source in `report/` |
+| **Research project** this builds on | https://github.com/leenozdemir/defense-prefix-reproduction (tag `v1.0-report`) |
+| **Submitted version** of this repository | tag `v1.0-practical` |
+
+**The home robots behind the use case** (the TidyBot and OK-Robot pages have videos of the robots in real homes):
+
+| Work | What it shows | Link |
+|---|---|---|
+| TidyBot (Wu et al., Autonomous Robots 2023) | a robot that tidies a home and uses CLIP to recognise the object in front of it; videos of real-world trials | https://tidybot.cs.princeton.edu |
+| OK-Robot (Liu et al., RSS 2024) | a robot that picks and drops objects named by a user, built on open models such as CLIP; videos from 10 real homes | https://ok-robot.github.io |
+| Iranmanesh & Liu, 2026 | a sticker with the goal name misleads a simulated home robot (HomeRobot in Habitat) in 40 of 59 trials; paper only, no video | https://arxiv.org/abs/2605.18593 |
 
 ## Builds on the research project
 
@@ -83,7 +102,7 @@ python demo/app.py                # live demo at http://127.0.0.1:7860
 ## Live demo
 
 **Online:** https://huggingface.co/spaces/Leenozdemir/hardest-word-demo (free Hugging Face Space; it may need a
-minute to wake up). The recording of the demo is linked in the report, as a fallback.
+minute to wake up). A screen recording of the demo was sent to the instructor as a fallback.
 
 `demo/app.py` is a Gradio page with five tabs: 1. the problem, 2. how CLIP decides, 3. what was changed,
 4. **Try it**, 5. results.
@@ -111,6 +130,19 @@ python demo/make_figures.py       # figures with real SCAM photos -> figures/
 ```
 
 Without a local Python, `notebooks/08_demo_kaggle.ipynb` runs the same demo on Kaggle with a public link.
+
+## Report: LaTeX source, figures and tables
+
+`report/` holds the LaTeX source of `Ozdemir_YZM5110_Practical.pdf` (IEEE-style two columns). Every figure and
+the two appendix tables are made by code from the saved results, so they can be checked and rebuilt:
+
+```bash
+python scripts/make_report_figures.py   # -> report/figures/ (PDF for the report, PNG to look at); CPU, ~20 s
+python scripts/make_report_tables.py    # -> report/tables/
+cd report && latexmk -pdf main.tex      # -> report/main.pdf
+```
+
+`notebooks/09_results_analysis_plots.ipynb` runs the two scripts and shows every figure with its data source.
 
 ## Exact versions
 
